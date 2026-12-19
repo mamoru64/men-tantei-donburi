@@ -117,9 +117,10 @@ const awardLink=(pref,year=2026)=>'https://award.tabelog.com/hyakumeiten/ramen_'
 function fact(s){
  const host=new URL(s.url).hostname.replace(/^www\./,'');
  const routes=rail.filter(([name])=>bank.get('rail'+name).hit.has(s.id)).map(([name,,,url])=>link(url,name)).join(' ・ ');
+ const local=factByName.get(s.name);
  const source=/wanderlog|restaurantguru|susurulab/.test(host)?'Google口コミ掲載（'+host+'）':host;
  const tryurl=s.award?'https://tokyoramenoftheyear.com/ja/article/26th-try-ramen-award-'+String(s.award[2]).padStart(3,'0'):'';
- return '<p>'+encode(address(s))+'</p>'+(routes?'<p>'+routes+'</p>':'')+'<p>'+s.t.slice(0,7).map(encode).join(' ・ ')+'</p><h3>どんぶりくんの手がかり</h3><p>'+encode(s.q)+'</p><p>'+link(s.url,source)+'</p><h3>収録基準・受賞歴</h3>'+(s.top?link(s.url,'食べログ 全ジャンル TOP'+s.top)+'（2026年12月確認）':link(awardLink(s.pref),'ラーメン百名店 2026'+(s.pref==='千葉県'?' EAST':'')+(s.new?'（初選出）':'')))+(s.prev?'<br>'+link(awardLink(s.pref,2025),'ラーメン百名店 2025'):'')+(s.award?'<br>'+link(tryurl,'第26回TRY '+s.award[0]+' '+s.award[1]+'位'):'');
+ return '<p>'+encode(address(s))+'</p>'+(routes?'<p>'+routes+'</p>':'')+'<p>'+s.t.slice(0,7).map(encode).join(' ・ ')+'</p><h3>どんぶりくんの手がかり</h3><p>'+encode(s.q)+'</p><p>'+link(s.url,source)+'</p><h3>収録基準・受賞歴</h3>'+(s.top?link(s.url,'食べログ 全ジャンル TOP'+s.top)+'（2026年12月確認）':link(awardLink(s.pref),'ラーメン百名店 2026'+(s.pref==='千葉県'?' EAST':'')+(s.new?'（初選出）':'')))+(s.prev?'<br>'+link(awardLink(s.pref,2025),'ラーメン百名店 2025'):'')+(local?'<br>'+link(local.source,'系譜・製麺の参照先'):'')+(s.award?'<br>'+link(tryurl,'第26回TRY '+s.award[0]+' '+s.award[1]+'位'):'');
 }
 function openDialog(title,html){
  $('#dialogTitle').textContent=title;bodyUI.innerHTML=html;bodyUI.scrollTop=0;

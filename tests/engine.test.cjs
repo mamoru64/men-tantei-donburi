@@ -37,3 +37,16 @@ for(const s of stores){
 console.log(JSON.stringify({...stats,wrong:stats.wrong.slice(0,20),redundant:stats.redundant.slice(0,10),average:stats.sum/stats.total}));
 assert.equal(stats.redundant.length,0);
 assert.equal(stats.correct,stats.total);
+
+// Nearby Iekei shops should receive a distinguishing question before a guess.
+for(const id of [147,183]){
+ const history=[];
+ for(let i=0;i<20;i++){
+  const state=next(history);
+  if(state.done){assert.equal(state.list[0].s.id,id);break}
+  history.push({id:state.q.id,a:state.q.hit.has(id)?2:-2});
+ }
+ assert(history.some(h=>h.id==='lineYoshimura'||h.id==='lineOdo'||h.id==='noodleSakai'||h.id==='st東白楽駅'||h.id==='st白楽駅'));
+}
+const unknown=rank([{id:'lineYoshimura',a:2}]).find(v=>v.s.id===1);
+assert.equal(unknown.score,0,'unknown lineage should remain neutral');

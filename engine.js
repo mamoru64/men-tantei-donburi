@@ -108,6 +108,28 @@ for(const s of stores){
  }
 }
 
+// Verified local facts. Unrecorded shops remain unknown for these questions.
+// Sources are also shown in the shop catalogue.
+const localFacts=[
+ {name:'家系総本山 吉村家',line:'本家',source:'https://www.kanagawa-kankou.or.jp/spot/6382'},
+ {name:'とらきち家 光',line:'王道家',noodle:'王道家製麺',source:'https://www.timeout.jp/tokyo/ja/レストラン/torakichiya-hikari'},
+ {name:'ラーメン 末廣家',line:'吉村家直系',noodle:'酒井製麺',source:'https://tabelog.com/kanagawa/A1401/A140205/14051496/'},
+ {name:'ラーメン 環2家',line:'吉村家直系',source:'https://kan2ya.com/'},
+ {name:'ラーメン 杉田家 本店',line:'吉村家直系',noodle:'酒井製麺',source:'https://ramensugitaya.com/shopinfo/'}
+];
+const factByName=new Map(localFacts.map(f=>[f.name,f]));
+for(const [id,field,value,text] of [
+ ['lineYoshimura','line','吉村家直系','現在、吉村家の直系店として知られるお店？'],
+ ['lineOdo','line','王道家','王道家の系譜に連なるお店？'],
+ ['lineOrigin','line','本家','家系ラーメンの総本山・吉村家そのもの？'],
+ ['noodleSakai','noodle','酒井製麺','麺は酒井製麺のものが使われている？']
+]){
+ const known=stores.filter(s=>factByName.get(s.name)?.[field]);
+ if(!known.some(s=>factByName.get(s.name)[field]===value))continue;
+ const q=question(id,'local',text,s=>factByName.get(s.name)?.[field]===value,3.5,1);
+ q.known=new Set(known.map(s=>s.id));
+}
+// Station questions already exist in the bank and can distinguish nearby shops.
 const broadClues=[
  ['魚の香りを追いかけたくなる、煮干しや貝が印象的な一杯？','煮干し 貝'],
  ['今日は麺を主役にしたい！ つけ麺や汁なしも選べる？','つけ麺 汁なし'],
@@ -153,7 +175,10 @@ function rank(history,excluded=[],pool=stores){
   const q=bank.get(id);
   if(!q||!a)continue;
   const w=(Math.abs(a)===2?1:.38)*Math.sign(a)*q.power;
-  for(const v of list)if(q.hit.has(v.s.id))v.score+=w;
+  for(const v of list){
+   if(q.known){if(q.known.has(v.s.id))v.score+=(q.hit.has(v.s.id)?1:-1)*w/2}
+   else if(q.hit.has(v.s.id))v.score+=w;
+  }
  }
  list.sort((a,b)=>b.score-a.score||a.s.id-b.s.id);
  if(!list.length)return list;
@@ -213,6 +238,28 @@ function next(history,excluded=[],pool=stores,start=0){
   const q=best(['genre','wide','tag']);if(q)return use(q.id);
  }
  const secret='secret'+s.id;
+ // When similar shops remain in the same city, ask a fact that separates
+ // them before trying a shop-specific clue. Unknown facts do not count as no.
+ if(n>=4&&count('local')<2&&!recent.includes('local')){
+  const nearby=list.filter(v=>v.s.city===s.city&&v.s.g===s.g).slice(0,6);
+  const candidates=general.filter(q=>q.kind==='local'&&!has(q.id));
+  for(const loc of new Set(nearby.map(v=>v.s.loc))){
+   const q=bank.get('st'+loc);
+   if(q&&!has(q.id)&&!recent.includes('station'))candidates.push(q);
+  }
+  let choice,quality=0;
+  for(const q of candidates){
+   let yes=0,no=0;
+   for(const v of nearby){
+    if(q.known&&!q.known.has(v.s.id))continue;
+    if(q.hit.has(v.s.id))yes+=v.w;else no+=v.w;
+   }
+   // Both sides need meaningful probability within the nearby group.
+   const value=yes+no?4*yes*no/(yes+no):0;
+   if(value>quality&&yes>.025&&no>.025){choice=q;quality=value}
+  }
+  if(choice&&quality>.06)return use(choice.id);
+ }
  // A shop-specific clue is useful once a small set of shops remains.
  if(!has(secret)&&(lead.w>.40||n>=10&&lead.w>.16||start&&round>0||round===limit-1)
     &&!recent.includes('secret'))return use(secret);
