@@ -8,7 +8,7 @@ function question(id,kind,text,match,power,priority=1,focus=''){
  if(!['secret','award','station','city'].includes(kind))general.push(q);
  return q;
 }
-const prefectures=['東京都','神奈川県','埼玉県'];
+const prefectures=['東京都','神奈川県','埼玉県','千葉県'];
 prefectures.forEach((p,i)=>question('pref'+i,'pref','そのお店は、\n'+p+'にある？',s=>s.pref===p,7,1,p));
 function area(id,text,regex,focus){question('area'+id,'area',text,s=>regex.test(s.city),4.2,1,focus)}
 area(0,'都内でも、\n東京23区内にある？',/^[^市]+区$/,'東京23区内');
@@ -33,12 +33,20 @@ area(18,'小江戸の川越か、飛行機の街・所沢にある？',/川越�
 area(19,'越谷・草加・八潮の３市に絞ってもよさそう？',/越谷市|草加市|八潮市/,'越谷・草加・八潮');
 area(20,'横浜の中心部、中区か西区にある？',/^横浜市(中|西)区/,'中区か西区');
 area(21,'大宮駅や鉄道博物館のある、大宮区・北区のどちらか？',/^さいたま市(大宮|北)区/,'大宮区・北区');
-const rail=[["小田急江ノ島線","海に向かって走る小田急江ノ島線。最寄り駅はその沿線？","相模大野 南林間 鶴間 大和 桜ケ丘 藤沢 本鵠沼","https://www.odakyu.jp/station/timetables-download.html"],["京王線","新宿から京王八王子へ。京王線の駅が最寄り？","桜上水 上北沢 八幡山 芦花公園 つつじケ丘 柴崎 分倍河原 京王八王子","https://www.keio.co.jp/company/corporate/summary/corporate_manual/pdf/2023/2023_p133_p134.pdf"],["東武スカイツリーライン","草加や春日部を通る東武スカイツリーラインが最寄り路線？","草加 獨協大学前 新越谷 越谷 大袋 武里 一ノ割 春日部","https://www.tobu.co.jp/railway/guide/line/isesaki_line.html/"],["ブルーライン","横浜の地下を走るブルーラインで最寄り駅まで行ける？","中田 戸塚 下永谷 港南中央 上大岡 弘明寺（横浜市営） 吉野町 阪東橋 伊勢佐木長者町 関内 桜木町 横浜 新横浜 センター北 あざみ野","https://www.city.yokohama.lg.jp/city-info/yokohamashi/gaiyo/kiroku/shiseikiroku2023.files/0268_20240214.pdf"],["西武池袋線","池袋と所沢を結ぶ西武池袋線。最寄り駅はその沿線？","池袋 江古田 東久留米 所沢 小手指 狭山ケ丘","https://www.seiburailway.jp/company/youran/file/2025youran.pdf"]];
+area(22,'千葉市内のお店かな？',/^千葉市/,'千葉市内');
+area(23,'松戸・柏・流山・野田のどこかにある？',/^(松戸|柏|流山|野田)市$/,'松戸・柏・流山・野田');
+area(24,'船橋・市川・八千代のどこかにある？',/^(船橋|市川|八千代)市$/,'船橋・市川・八千代');
+area(25,'松戸駅や新松戸駅のある松戸市のお店？',/^松戸市$/,'松戸市');
+area(26,'豊島区・新宿区・渋谷区・中野区・杉並区のどこか？',/^(豊島|新宿|渋谷|中野|杉並)区$/,'豊島区・新宿区・渋谷区・中野区・杉並区');
+area(27,'北区・文京区・台東区・豊島区・板橋区・練馬区のどこか？',/^(北|文京|台東|豊島|板橋|練馬)区$/,'');
+area(28,'中央線沿いの武蔵野・三鷹・小金井・国分寺・立川・八王子のどこか？',/^(武蔵野|三鷹|小金井|国分寺|立川|八王子)市$/,'中央線沿い');
+const rail=[["小田急江ノ島線","海に向かって走る小田急江ノ島線。最寄り駅はその沿線？","相模大野 高座渋谷 南林間 鶴間 大和 桜ケ丘 藤沢 本鵠沼","https://www.odakyu.jp/station/timetables-download.html"],["京王線","新宿から京王八王子へ。京王線の駅が最寄り？","千歳烏山 調布 府中 桜上水 上北沢 八幡山 芦花公園 つつじケ丘 柴崎 分倍河原 京王八王子","https://www.keio.co.jp/company/corporate/summary/corporate_manual/pdf/2023/2023_p133_p134.pdf"],["東武スカイツリーライン","草加や春日部を通る東武スカイツリーラインが最寄り路線？","草加 獨協大学前 新越谷 越谷 大袋 武里 一ノ割 春日部","https://www.tobu.co.jp/railway/guide/line/isesaki_line.html/"],["ブルーライン","横浜の地下を走るブルーラインで最寄り駅まで行ける？","中田 戸塚 下永谷 港南中央 上大岡 弘明寺（横浜市営） 吉野町 阪東橋 伊勢佐木長者町 関内 桜木町 横浜 新横浜 センター北 あざみ野","https://www.city.yokohama.lg.jp/city-info/yokohamashi/gaiyo/kiroku/shiseikiroku2023.files/0268_20240214.pdf"],["西武池袋線","池袋と所沢を結ぶ西武池袋線。最寄り駅はその沿線？","池袋 練馬 中村橋 ひばりケ丘 江古田 東久留米 所沢 小手指 狭山ケ丘","https://www.seiburailway.jp/company/youran/file/2025youran.pdf"]];
 for (const [name,text,stations] of rail){
  const stops=stations.split(' ').map(v=>v+'駅');
  question('rail'+name,'rail',text,s=>stops.includes(s.loc),2.85,1.32,name);
 }
 const genres={
+ 油そば:'スープのない油そばが看板のお店？',
  家系:'海苔をスープに浸して、ご飯を巻きたい！ 家系ラーメンのお店？',
  二郎系:'「ニンニク入れますか？」が似合う、二郎系のお店？',
  豚骨:'豚骨の白く濁ったスープが看板？（家系・二郎系は除くよ）',
@@ -87,6 +95,7 @@ for(const [id,t,pattern,focus] of [
  ['china','「中華」の２文字が店名に入ってる？',/中華/,'「中華」'],
  ['jiro','看板に大きく「二郎」と書いてある？',/二郎/,'「二郎」']
 ])question('n'+id,'name',t,s=>pattern.test(s.name.normalize('NFKC')),3.25,.86,focus);
+question('hundred','award','食べログのラーメン百名店 2026に選ばれた？',s=>!s.top,4,1,'百名店 2026');
 question('first','award','2026年に食べログのラーメン百名店に初選出されたお店？',s=>s.new,2.4,1,'初選出');
 question('prev','award','2025年と2026年、２年続けてラーメン百名店に選ばれた？',s=>s.prev,2,1,'２年続けて');
 for(const s of stores){
@@ -147,6 +156,7 @@ function next(history,excluded=[],pool=stores,start=0){
  const answered=history.filter(x=>x.a).length;
  const recent=history.slice(-2).map(x=>bank.get(x.id).kind);
  const kindCount=k=>history.filter(x=>bank.get(x.id)?.kind===k).length;
+ const awardHint=list.some(v=>v.s.top)&&list.some(v=>!v.s.top)?'hundred':s.new?'first':'prev';
  const limit=start?5:20;
  const secret='secret'+s.id, city='city'+s.city,station='st'+s.loc;
  const solid=yes(secret)||yes(station)||yes(city)||yes('try'+s.id);
@@ -160,7 +170,8 @@ function next(history,excluded=[],pool=stores,start=0){
  if(!start&&n===0)return use('pref0');
  if(n===1&&!yes('pref0'))return use('pref1');
  if(n===1&&seen.get('pref0')===2)return use('area0');
- if(n===2&&!yes('pref0')&&!yes('pref1')&&(seen.get('pref0')===0||seen.get('pref1')===0))return use('pref2');
+ if(n===2&&!yes('pref0')&&!yes('pref1'))return use('pref2');
+ if(n===3&&has('pref2')&&!yes('pref2')&&list.some(v=>v.s.pref==='千葉県')&&list.some(v=>v.s.pref!=='千葉県'))return use('pref3');
  }
  const freq=q=>list.reduce((p,x)=>p+(q.hit.has(x.s.id)?x.w:0),0);
  
@@ -173,7 +184,7 @@ function next(history,excluded=[],pool=stores,start=0){
    if(q.kind==='wide'&&q.fields.some(f=>has('t'+f)||yes('g'+f)||history.some(h=>bank.get(h.id).fields?.includes(f))))continue;
    if(q.kind==='tag'&&history.some(h=>{let prev=bank.get(h.id);return prev.fields?.includes(q.id.slice(1))&&(Math.abs(h.a)===2&&(prev.both?h.a>0:h.a<0)||h===history.at(-1))}))continue;
    if(q.id==='t濃厚'&&has('wide6')||q.id==='wide6'&&has('t濃厚'))continue;
-   if(q.kind==='area'&&kindCount('area')>=1)continue;
+   if(q.kind==='area'&&kindCount('area')>=2)continue;
    if(q.kind==='rail'&&kindCount('area')&&n<6)continue;
    if(q.kind==='tag'&&yes('g'+q.id.slice(1)))continue;
    if(q.id==='t細麺'&&yes('t太麺')||q.id==='t太麺'&&yes('t細麺'))continue;
@@ -191,36 +202,57 @@ function next(history,excluded=[],pool=stores,start=0){
   }
   return pick;
  }
+ if(n===4&&!start&&!kindCount('award')&&freq(bank.get('hundred'))>.08&&freq(bank.get('hundred'))<.92)return use('hundred');
  if(n<4&&!fixedArea){
   if(!has('t濃厚'))return use('t濃厚');
   let broad=best(['genre','wide']);if(broad)return use(broad.id);
+ }
+ // Split closely related branches by places that are still possible.
+ if(n>=5 && kindCount('area')<4 && !recent.includes('area') &&
+    list.filter(v=>v.w>.025&&v.s.g===s.g).length>=3 && lead.w<.48){
+   const weights=new Map();
+   for(const {s:x,w} of list)weights.set(x.city,(weights.get(x.city)||0)+w);
+   const places=[...weights].filter(([,w])=>w>.035).sort((a,b)=>b[1]-a[1]);
+   if(places.length>=3&&places[0][1]<.48){
+     const subset=[];let sum=0;
+     for(const [city,w] of places){
+       if(subset.length>=4||sum>=.43)break;
+       if(sum+w<=.65){subset.push(city);sum+=w}
+     }
+     const key='group:'+subset.slice().sort().join('/');
+     if(subset.length>=2&&sum>.15&&!has(key)){
+       if(!bank.has(key))bank.set(key,{id:key,kind:'area',text:'この中にお店のある場所はある？\n'+subset.join('・'),hit:new Set(stores.filter(x=>subset.includes(x.city)).map(x=>x.id)),power:4.2});
+       return use(key)
+     }
+   }
  }
  const late=(start||n>=7);
  const tries=history.slice(start).filter(h=>h.id.startsWith('secret')).length;
  let extras=[city,station].filter(id=>bank.has(id)&&!has(id)&&list.some(x=>!bank.get(id).hit.has(x.s.id))&&kindCount('station')+kindCount('city')<1);
  if(late){
+  if(!has(station)&&bank.has(station)&&list.length>1&&list.slice(0,4).filter(v=>v.s.g===s.g&&v.s.city===s.city).length>=2&&lead.w>.2&&extras.includes(station))return use(station);
   if(!has(secret)&&(lead.w>.29||n>=10&&lead.w>.11||start&&round>0||round===limit-1)&&!recent.includes('secret'))return use(secret);
   if(has(secret)&&seen.get(secret)>=0){
    if(s.award&&!has('try'+s.id)&&!s.q.includes('TRY'))return use('try'+s.id);
-   if(!kindCount('award')&&!s.q.includes('TRY')&&(s.new||s.prev)&&n<13&&!start)return use(s.new?'first':'prev');
+   if(!kindCount('award')&&!s.q.includes('TRY')&&(s.new||s.prev)&&n<13&&!start)return use(awardHint);
    if(extras.length)return use(extras.at(-1));
   }
   if(!has(secret)&&lead.w>.60&&!tries)return use(secret);
   if((n>=9||start)&&extras.length&&lead.w>.14&&!recent.some(k=>k==='city'||k==='station'))return use(extras[0]);
-  if(n>=9&&!kindCount('award')&&answered>4&&!start)return use(s.new?'first':'prev');
+  if(n>=9&&!s.top&&!kindCount('award')&&answered>4&&!start)return use(awardHint);
  }
  if(n>=5&&n<8&&!genreConfirmed&&genres[s.g]&&!has('g'+s.g)&&freq(bank.get('g'+s.g))>.33)return use('g'+s.g);
  if(n>=9&&extras.includes(city)&&freq(bank.get(city))>.4&&!recent.includes('area'))return use(city);
  let options=['tag','genre'];if(kindCount('wide')<4&&!recent.slice(-1).includes('wide'))options.push('wide');
- if(!recent.includes('area')&&kindCount('area')<1)options.push('area');
+ if(!recent.includes('area')&&kindCount('area')<2)options.push('area');
  if(kindCount('rail')===0&&n>=4&&n<11)options.push('rail');
- if(n>=8&&kindCount('name')<2)options.push('name');
+ if(n>=7&&kindCount('name')<3)options.push('name');
  if((n===6||fixedArea&&n===0)&&kindCount('area')===0&&best(['area','rail']))return use(best(['area','rail']).id);
  let pick=best(options);
  if(pick)return use(pick.id);
  if(extras.length)return use(extras[0]);
  if(!has(secret))return use(secret);
- if(!kindCount('award'))return use(s.new?'first':'prev');
+ if(!kindCount('award')&&(!s.top||awardHint==='hundred'))return use(awardHint);
  if(n<10&&!start){
   let extra=general.find(q=>!has(q.id)&&q.kind==='tag'&&q.hit.has(s.id))||general.find(q=>!has(q.id)&&q.kind==='name');
   if(extra)return use(extra.id);
