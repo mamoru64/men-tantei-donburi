@@ -1,0 +1,5533 @@
+{
+  "checked": "2026-12-20",
+  "status": "調査中・既存登録との最終照合前",
+  "verified": [
+    {
+      "name": "家系ラーメン 近藤家 本店",
+      "pref": "神奈川県",
+      "city": "横浜市都筑区",
+      "loc": "北山田駅",
+      "score": 3.67,
+      "url": "https://tabelog.com/kanagawa/A1401/A140203/14000707/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "日吉 大勝軒",
+      "pref": "神奈川県",
+      "city": "横浜市港北区",
+      "loc": "日吉駅",
+      "score": 3.67,
+      "url": "https://tabelog.com/kanagawa/A1401/A140204/14033593/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "中華そば ナトリ",
+      "pref": "神奈川県",
+      "city": "伊勢原市",
+      "loc": "伊勢原駅",
+      "score": 3.67,
+      "url": "https://tabelog.com/kanagawa/A1408/A140803/14101556/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "担々麺 麺山椒",
+      "pref": "神奈川県",
+      "city": "横須賀市",
+      "loc": "追浜駅",
+      "score": 3.66,
+      "url": "https://tabelog.com/kanagawa/A1406/A140601/14078991/",
+      "genre": "担々麺、ラーメン"
+    },
+    {
+      "name": "らぁ麺 秀登",
+      "pref": "神奈川県",
+      "city": "座間市",
+      "loc": "小田急相模原駅",
+      "score": 3.66,
+      "url": "https://tabelog.com/kanagawa/A1407/A140703/14091709/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺楽 軽波氏",
+      "pref": "神奈川県",
+      "city": "川崎市高津区",
+      "loc": "武蔵新城駅",
+      "score": 3.65,
+      "url": "https://tabelog.com/kanagawa/A1405/A140504/14094059/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "支那蕎麦屋 藤花",
+      "pref": "神奈川県",
+      "city": "横浜市都筑区",
+      "loc": "仲町台駅",
+      "score": 3.65,
+      "url": "https://tabelog.com/kanagawa/A1401/A140203/14099192/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華そば やなぎや",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "川崎市川崎区",
+      "score": 3.65,
+      "url": "https://tabelog.com/kanagawa/A1405/A140502/14088134/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "しあわせ中華そば食堂 にこり",
+      "pref": "神奈川県",
+      "city": "足柄下郡湯河原町",
+      "loc": "湯河原駅",
+      "score": 3.64,
+      "url": "https://tabelog.com/kanagawa/A1410/A141002/14051010/",
+      "genre": "ラーメン、食堂"
+    },
+    {
+      "name": "六角家1994+",
+      "pref": "神奈川県",
+      "city": "横浜市港北区",
+      "loc": "新横浜駅",
+      "score": 3.64,
+      "url": "https://tabelog.com/kanagawa/A1401/A140206/14094339/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "くまもとらーめん ブッダガヤ",
+      "pref": "神奈川県",
+      "city": "小田原市",
+      "loc": "緑町駅",
+      "score": 3.64,
+      "url": "https://tabelog.com/kanagawa/A1409/A140901/14002222/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "焼きあご煮干しらぁめん とびうお",
+      "pref": "神奈川県",
+      "city": "大和市",
+      "loc": "南林間駅",
+      "score": 3.64,
+      "url": "https://tabelog.com/kanagawa/A1407/A140702/14079478/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華そば とり木瓜",
+      "pref": "神奈川県",
+      "city": "平塚市",
+      "loc": "平塚駅",
+      "score": 3.64,
+      "url": "https://tabelog.com/kanagawa/A1404/A140407/14097865/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "たまがった 横浜西口店",
+      "pref": "神奈川県",
+      "city": "横浜市西区",
+      "loc": "横浜駅",
+      "score": 3.63,
+      "url": "https://tabelog.com/kanagawa/A1401/A140101/14011478/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺や勝治",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "関内駅",
+      "score": 3.63,
+      "url": "https://tabelog.com/kanagawa/A1401/A140104/14049734/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華そば みかわ",
+      "pref": "神奈川県",
+      "city": "横浜市鶴見区",
+      "loc": "京急鶴見駅",
+      "score": 3.63,
+      "url": "https://tabelog.com/kanagawa/A1401/A140210/14090597/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "とらきち家",
+      "pref": "神奈川県",
+      "city": "平塚市",
+      "loc": "平塚駅",
+      "score": 3.63,
+      "url": "https://tabelog.com/kanagawa/A1404/A140407/14098007/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "横浜淡麗らぁ麺 川上",
+      "pref": "神奈川県",
+      "city": "横浜市港北区",
+      "loc": "小机駅",
+      "score": 3.63,
+      "url": "https://tabelog.com/kanagawa/A1401/A140207/14092400/",
+      "genre": "ラーメン、つけ麺、担々麺"
+    },
+    {
+      "name": "中華そば光",
+      "pref": "神奈川県",
+      "city": "川崎市中原区",
+      "loc": "武蔵中原駅",
+      "score": 3.63,
+      "url": "https://tabelog.com/kanagawa/A1405/A140504/14100541/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "せい麺 カドワキ",
+      "pref": "神奈川県",
+      "city": "平塚市",
+      "loc": "平塚駅",
+      "score": 3.63,
+      "url": "https://tabelog.com/kanagawa/A1404/A140407/14096079/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "煮干らぁめん瀧川",
+      "pref": "神奈川県",
+      "city": "厚木市",
+      "loc": "本厚木駅",
+      "score": 3.63,
+      "url": "https://tabelog.com/kanagawa/A1408/A140802/14099166/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華そば ひら井 たまプラーザ店",
+      "pref": "神奈川県",
+      "city": "横浜市青葉区",
+      "loc": "たまプラーザ駅",
+      "score": 3.62,
+      "url": "https://tabelog.com/kanagawa/A1401/A140201/14097826/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "豚らーめん ミドリカワ",
+      "pref": "神奈川県",
+      "city": "海老名市",
+      "loc": "海老名駅",
+      "score": 3.62,
+      "url": "https://tabelog.com/kanagawa/A1408/A140801/14084688/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らぁ麺 桃の屋",
+      "pref": "神奈川県",
+      "city": "小田原市",
+      "loc": "小田原駅",
+      "score": 3.62,
+      "url": "https://tabelog.com/kanagawa/A1409/A140901/14076449/",
+      "genre": "ラーメン、カレー"
+    },
+    {
+      "name": "ラーメン六角家",
+      "pref": "神奈川県",
+      "city": "横浜市戸塚区",
+      "loc": "戸塚駅",
+      "score": 3.62,
+      "url": "https://tabelog.com/kanagawa/A1401/A140305/14099336/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺屋M",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "阪東橋駅",
+      "score": 3.62,
+      "url": "https://tabelog.com/kanagawa/A1401/A140306/14061682/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "十人十色",
+      "pref": "神奈川県",
+      "city": "横浜市緑区",
+      "loc": "長津田駅",
+      "score": 3.62,
+      "url": "https://tabelog.com/kanagawa/A1401/A140208/14077117/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "自家製麺250",
+      "pref": "神奈川県",
+      "city": "横浜市保土ケ谷区",
+      "loc": "和田町駅",
+      "score": 3.62,
+      "url": "https://tabelog.com/kanagawa/A1401/A140302/14097828/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "ラーメンLab ろじっく",
+      "pref": "神奈川県",
+      "city": "相模原市南区",
+      "loc": "小田急相模原駅",
+      "score": 3.62,
+      "url": "https://tabelog.com/kanagawa/A1407/A140701/14098910/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "すず鬼直伝スタミナらーめんかわさ鬼",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "川崎駅",
+      "score": 3.61,
+      "url": "https://tabelog.com/kanagawa/A1405/A140501/14099590/",
+      "genre": "ラーメン、油そば・まぜそば"
+    },
+    {
+      "name": "らーめん おおはし",
+      "pref": "神奈川県",
+      "city": "横浜市神奈川区",
+      "loc": "神奈川駅",
+      "score": 3.61,
+      "url": "https://tabelog.com/kanagawa/A1401/A140212/14058757/",
+      "genre": "ラーメン、つけ麺、汁なし担々麺"
+    },
+    {
+      "name": "二代目南州ラーメン",
+      "pref": "神奈川県",
+      "city": "相模原市中央区",
+      "loc": "淵野辺駅",
+      "score": 3.61,
+      "url": "https://tabelog.com/kanagawa/A1407/A140701/14103057/",
+      "genre": "ラーメン、担々麺"
+    },
+    {
+      "name": "麺rabo万歳",
+      "pref": "神奈川県",
+      "city": "藤沢市",
+      "loc": "藤沢駅",
+      "score": 3.61,
+      "url": "https://tabelog.com/kanagawa/A1404/A140404/14099325/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "新橋ニューともちんラーメン 川崎駅前店",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "京急川崎駅",
+      "score": 3.6,
+      "url": "https://tabelog.com/kanagawa/A1405/A140501/14094453/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "極楽汁麺 らすた",
+      "pref": "神奈川県",
+      "city": "横浜市港北区",
+      "loc": "日吉駅",
+      "score": 3.6,
+      "url": "https://tabelog.com/kanagawa/A1401/A140204/14000095/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "中華そば さとう",
+      "pref": "神奈川県",
+      "city": "鎌倉市",
+      "loc": "大船駅",
+      "score": 3.6,
+      "url": "https://tabelog.com/kanagawa/A1404/A140401/14067636/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "花水ラオシャン 本店",
+      "pref": "神奈川県",
+      "city": "平塚市",
+      "loc": "平塚市",
+      "score": 3.6,
+      "url": "https://tabelog.com/kanagawa/A1404/A140407/14009705/",
+      "genre": "ラーメン、餃子"
+    },
+    {
+      "name": "麻婆まぜそば 麻ぜろう",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "京急川崎駅",
+      "score": 3.6,
+      "url": "https://tabelog.com/kanagawa/A1405/A140501/14065401/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "長岡食堂 横浜西口店",
+      "pref": "神奈川県",
+      "city": "横浜市西区",
+      "loc": "横浜駅",
+      "score": 3.59,
+      "url": "https://tabelog.com/kanagawa/A1401/A140101/14085433/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "横浜家系らーめん 雷家",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "八丁畷駅",
+      "score": 3.59,
+      "url": "https://tabelog.com/kanagawa/A1405/A140502/14009777/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメン処 よなかそば",
+      "pref": "神奈川県",
+      "city": "藤沢市",
+      "loc": "藤沢市",
+      "score": 3.59,
+      "url": "https://tabelog.com/kanagawa/A1404/A140404/14029341/",
+      "genre": "ラーメン、食堂、餃子"
+    },
+    {
+      "name": "横浜ラーメン 北村家",
+      "pref": "神奈川県",
+      "city": "横浜市青葉区",
+      "loc": "青葉台駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1401/A140202/14068078/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "どんとこい家",
+      "pref": "神奈川県",
+      "city": "横浜市保土ケ谷区",
+      "loc": "和田町駅",
+      "score": 3.6,
+      "url": "https://tabelog.com/kanagawa/A1401/A140302/14058957/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "湘南の手前",
+      "pref": "神奈川県",
+      "city": "横浜市戸塚区",
+      "loc": "横浜市戸塚区",
+      "score": 3.59,
+      "url": "https://tabelog.com/kanagawa/A1401/A140305/14088498/",
+      "genre": "ラーメン、つけ麺、油そば・まぜそば"
+    },
+    {
+      "name": "大﨑家",
+      "pref": "神奈川県",
+      "city": "川崎市幸区",
+      "loc": "鹿島田駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1405/A140503/14085780/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "味の古久家 藤沢店",
+      "pref": "神奈川県",
+      "city": "藤沢市",
+      "loc": "藤沢駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1404/A140404/14002904/",
+      "genre": "ラーメン、餃子"
+    },
+    {
+      "name": "らぁ麺はやし田 武蔵小杉店",
+      "pref": "神奈川県",
+      "city": "川崎市中原区",
+      "loc": "武蔵小杉駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1405/A140504/14079045/",
+      "genre": "ラーメン、つけ麺、汁なし担々麺"
+    },
+    {
+      "name": "荻窪中華そば 春木屋 ラゾーナ川崎プラザ店",
+      "pref": "神奈川県",
+      "city": "川崎市幸区",
+      "loc": "川崎駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1405/A140501/14086404/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "鴨と蟹 中華そば 燈",
+      "pref": "神奈川県",
+      "city": "川崎市多摩区",
+      "loc": "登戸駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1405/A140506/14089926/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "ハイパーファットン",
+      "pref": "神奈川県",
+      "city": "横浜市港北区",
+      "loc": "新羽駅",
+      "score": 3.59,
+      "url": "https://tabelog.com/kanagawa/A1401/A140206/14068605/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "鴨そば さわ田 ヨドバシ横浜店",
+      "pref": "神奈川県",
+      "city": "横浜市西区",
+      "loc": "横浜駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1401/A140101/14088072/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "横浜家系ラーメン 中島家",
+      "pref": "神奈川県",
+      "city": "横浜市神奈川区",
+      "loc": "反町駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1401/A140205/14064765/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "八雲",
+      "pref": "神奈川県",
+      "city": "平塚市",
+      "loc": "平塚駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1404/A140407/14009403/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "中華そば おかべ",
+      "pref": "神奈川県",
+      "city": "川崎市幸区",
+      "loc": "京急川崎駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/kanagawa/A1405/A140501/14009481/",
+      "genre": "ラーメン、つけ麺、担々麺"
+    },
+    {
+      "name": "横浜ラーメン 斎藤家 根岸店",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "根岸駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1401/A140308/14087964/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "横浜ラーメン 渡来武 総本店",
+      "pref": "神奈川県",
+      "city": "川崎市中原区",
+      "loc": "武蔵小杉駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1405/A140504/14078446/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "横浜ラーメン厨房 うえむらや",
+      "pref": "神奈川県",
+      "city": "横浜市都筑区",
+      "loc": "横浜市都筑区",
+      "score": 3.57,
+      "url": "https://tabelog.com/kanagawa/A1401/A140207/14013582/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "三幸苑 野毛店",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "日ノ出町駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1401/A140102/14066531/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ハマカゼ拉麺店",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "関内駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1401/A140104/14070920/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "鴨だしらぁ麺 轟",
+      "pref": "神奈川県",
+      "city": "川崎市高津区",
+      "loc": "溝の口駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/kanagawa/A1405/A140505/14081841/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華そば 麺や食堂 246号店",
+      "pref": "神奈川県",
+      "city": "厚木市",
+      "loc": "厚木市",
+      "score": 3.57,
+      "url": "https://tabelog.com/kanagawa/A1408/A140802/14060558/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華そば うめや",
+      "pref": "神奈川県",
+      "city": "横浜市金沢区",
+      "loc": "金沢文庫駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/kanagawa/A1401/A140310/14006795/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "中華そば 水嶋",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "関内駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1401/A140104/14083768/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺や太華 横浜橋店",
+      "pref": "神奈川県",
+      "city": "横浜市南区",
+      "loc": "阪東橋駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1401/A140306/14072633/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "いしとみ",
+      "pref": "神奈川県",
+      "city": "小田原市",
+      "loc": "鴨宮駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/kanagawa/A1409/A140901/14018232/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "川崎家 榎町店",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "京急川崎駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/kanagawa/A1405/A140502/14013754/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "家系ラーメン大ちゃん",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "鈴木町駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1405/A140502/14096374/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華そば くらむ 相模大野店",
+      "pref": "神奈川県",
+      "city": "相模原市南区",
+      "loc": "相模大野駅",
+      "score": 3.6,
+      "url": "https://tabelog.com/kanagawa/A1407/A140701/14094598/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "横濱中華そば 上星商店",
+      "pref": "神奈川県",
+      "city": "横浜市保土ケ谷区",
+      "loc": "上星川駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/kanagawa/A1401/A140302/14086257/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "横浜家系ラーメン 山崎家",
+      "pref": "神奈川県",
+      "city": "横浜市西区",
+      "loc": "平沼橋駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/kanagawa/A1401/A140102/14073639/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメン 光家",
+      "pref": "神奈川県",
+      "city": "横浜市西区",
+      "loc": "西横浜駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/kanagawa/A1401/A140301/14000397/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "札幌焼き味噌ラーメン みずき",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "伊勢佐木長者町駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/kanagawa/A1401/A140104/14042953/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "千家 本店",
+      "pref": "神奈川県",
+      "city": "横浜市南区",
+      "loc": "吉野町駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/kanagawa/A1401/A140306/14000566/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "横浜中華そば 維新商店 みなとみらい店",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "馬車道駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1401/A140104/14080195/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華 のんち",
+      "pref": "神奈川県",
+      "city": "茅ヶ崎市",
+      "loc": "北茅ケ崎駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/kanagawa/A1404/A140406/14066908/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "横浜 らぁ麵 めだか堂",
+      "pref": "神奈川県",
+      "city": "横浜市西区",
+      "loc": "横浜駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/kanagawa/A1401/A140101/14094474/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメン 登良治郎",
+      "pref": "神奈川県",
+      "city": "横浜市神奈川区",
+      "loc": "白楽駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1401/A140205/14067226/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "本牧家 横須賀店",
+      "pref": "神奈川県",
+      "city": "横須賀市",
+      "loc": "汐入駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/kanagawa/A1406/A140601/14010561/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "吉田食堂",
+      "pref": "神奈川県",
+      "city": "横浜市鶴見区",
+      "loc": "京急鶴見駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1401/A140210/14063138/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "らーめん 麺の月",
+      "pref": "神奈川県",
+      "city": "藤沢市",
+      "loc": "湘南台駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/kanagawa/A1404/A140405/14043456/",
+      "genre": "ラーメン、担々麺"
+    },
+    {
+      "name": "煮干らーめん 紫乱",
+      "pref": "神奈川県",
+      "city": "横浜市港南区",
+      "loc": "上大岡駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1401/A140307/14076232/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ブリキの木こり",
+      "pref": "神奈川県",
+      "city": "高座郡寒川町",
+      "loc": "寒川駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/kanagawa/A1404/A140406/14071369/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "なか乃中華そば",
+      "pref": "神奈川県",
+      "city": "大和市",
+      "loc": "中央林間駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1407/A140702/14084518/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "紬",
+      "pref": "神奈川県",
+      "city": "横浜市神奈川区",
+      "loc": "白楽駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/kanagawa/A1401/A140205/14077941/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "野々家",
+      "pref": "神奈川県",
+      "city": "横浜市港北区",
+      "loc": "北新横浜駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1401/A140204/14100032/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "神の海老天ラーメン",
+      "pref": "神奈川県",
+      "city": "横浜市保土ケ谷区",
+      "loc": "星川駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1401/A140301/14088846/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "こむらさき 新横浜店",
+      "pref": "神奈川県",
+      "city": "横浜市港北区",
+      "loc": "新横浜駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1401/A140206/14000087/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "風雲児 横浜店",
+      "pref": "神奈川県",
+      "city": "横浜市神奈川区",
+      "loc": "横浜駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1401/A140101/14095273/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "ラーメン まるとも",
+      "pref": "神奈川県",
+      "city": "藤沢市",
+      "loc": "湘南台駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1404/A140405/14003733/",
+      "genre": "ラーメン、中華料理"
+    },
+    {
+      "name": "ぼっけもん",
+      "pref": "神奈川県",
+      "city": "横浜市青葉区",
+      "loc": "あざみ野駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1401/A140201/14060367/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "中華そば 髙野 ベイサイド店",
+      "pref": "神奈川県",
+      "city": "横浜市金沢区",
+      "loc": "鳥浜駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1401/A140310/14093899/",
+      "genre": "ラーメン、つけ麺、油そば・まぜそば"
+    },
+    {
+      "name": "家系ラーメン大輝家 日吉店",
+      "pref": "神奈川県",
+      "city": "横浜市港北区",
+      "loc": "日吉駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1401/A140204/14090003/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "鶏そば 一文",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "京急川崎駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1405/A140501/14085865/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "北里家",
+      "pref": "神奈川県",
+      "city": "横浜市港南区",
+      "loc": "上大岡駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1401/A140307/14080327/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメンショップ 大師店",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "川崎大師駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1405/A140502/14036626/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "邪道家",
+      "pref": "神奈川県",
+      "city": "川崎市幸区",
+      "loc": "川崎市幸区",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1405/A140503/14101325/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "家系ラーメン 近藤家 川崎店",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "大師橋駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1405/A140502/14002878/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "豚骨オタク!",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "日ノ出町駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1401/A140104/14096021/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "いんなみ家",
+      "pref": "神奈川県",
+      "city": "横浜市港南区",
+      "loc": "上大岡駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1401/A140307/14097885/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "味の大西 小田原店",
+      "pref": "神奈川県",
+      "city": "小田原市",
+      "loc": "緑町駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1409/A140901/14029481/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "オダサガ味噌",
+      "pref": "神奈川県",
+      "city": "相模原市南区",
+      "loc": "小田急相模原駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1407/A140701/14097916/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "手打ち中華そば酒田 河原町店",
+      "pref": "神奈川県",
+      "city": "川崎市幸区",
+      "loc": "川崎市幸区",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1405/A140503/14090105/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "北海道ラーメン 来々軒 本店",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "関内駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1401/A140104/14029208/",
+      "genre": "ラーメン、餃子"
+    },
+    {
+      "name": "そばじん",
+      "pref": "神奈川県",
+      "city": "茅ヶ崎市",
+      "loc": "辻堂駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1404/A140404/14050721/",
+      "genre": "ラーメン、担々麺"
+    },
+    {
+      "name": "つけめん 章",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "馬車道駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1401/A140104/14094088/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "タンメン亭 新百合ヶ丘店",
+      "pref": "神奈川県",
+      "city": "川崎市麻生区",
+      "loc": "新百合ケ丘駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1405/A140508/14081558/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "北ノ麺 もりうち",
+      "pref": "神奈川県",
+      "city": "横浜市鶴見区",
+      "loc": "京急鶴見駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1401/A140210/14082694/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメン 大西",
+      "pref": "神奈川県",
+      "city": "足柄上郡松田町",
+      "loc": "新松田駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1409/A140902/14003350/",
+      "genre": "ラーメン、かつ丼"
+    },
+    {
+      "name": "麺屋 貝夢",
+      "pref": "神奈川県",
+      "city": "横浜市都筑区",
+      "loc": "鴨居駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1401/A140207/14091764/",
+      "genre": "ラーメン、油そば・まぜそば"
+    },
+    {
+      "name": "鶴亀",
+      "pref": "神奈川県",
+      "city": "横浜市港北区",
+      "loc": "大倉山駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1401/A140204/14049031/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "大公タンタン",
+      "pref": "神奈川県",
+      "city": "横浜市港南区",
+      "loc": "上大岡駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1401/A140307/14093023/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "林家",
+      "pref": "神奈川県",
+      "city": "横浜市神奈川区",
+      "loc": "反町駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1401/A140205/14104467/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "小さな野はらの木の下で",
+      "pref": "神奈川県",
+      "city": "横浜市青葉区",
+      "loc": "藤が丘駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1401/A140202/14084823/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "中華そば ふとし屋",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "京急川崎駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1405/A140501/14100383/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らぁ麺すみれ堂",
+      "pref": "神奈川県",
+      "city": "横浜市都筑区",
+      "loc": "北山田駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1401/A140203/14086769/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "コハクノトキ",
+      "pref": "神奈川県",
+      "city": "川崎市多摩区",
+      "loc": "稲田堤駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1405/A140506/14067699/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "淡麗醤油らぁ麺 鶏松",
+      "pref": "神奈川県",
+      "city": "足柄上郡大井町",
+      "loc": "相模金子駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1409/A140901/14085634/",
+      "genre": "ラーメン、つけ麺、餃子"
+    },
+    {
+      "name": "鶏ふじ",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "馬車道駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1401/A140104/14070470/",
+      "genre": "ラーメン、油そば・まぜそば"
+    },
+    {
+      "name": "ら～めん 村田屋",
+      "pref": "神奈川県",
+      "city": "相模原市中央区",
+      "loc": "相模原駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1407/A140701/14004589/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "らーめん勇",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "八丁畷駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1405/A140501/14043831/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "たまがった 神奈川新町本店",
+      "pref": "神奈川県",
+      "city": "横浜市神奈川区",
+      "loc": "神奈川新町駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1401/A140212/14002351/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "しらいし",
+      "pref": "神奈川県",
+      "city": "横浜市都筑区",
+      "loc": "北山田駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1401/A140203/14002303/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "赤ひげラーメン",
+      "pref": "神奈川県",
+      "city": "横浜市磯子区",
+      "loc": "新杉田駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1401/A140308/14040624/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "かわむら家",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "関内駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1401/A140104/14071656/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺屋 づかちゃん",
+      "pref": "神奈川県",
+      "city": "横浜市磯子区",
+      "loc": "新杉田駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1401/A140308/14071733/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺や ふくわらい",
+      "pref": "神奈川県",
+      "city": "横浜市鶴見区",
+      "loc": "矢向駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1401/A140210/14069930/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "味噌麺処 花道庵 川崎平間店",
+      "pref": "神奈川県",
+      "city": "川崎市中原区",
+      "loc": "平間駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1405/A140504/14094643/",
+      "genre": "ラーメン、つけ麺、油そば・まぜそば"
+    },
+    {
+      "name": "麺屋 七利屋",
+      "pref": "神奈川県",
+      "city": "藤沢市",
+      "loc": "藤沢市",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1404/A140405/14074823/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメンショップ 沼目店",
+      "pref": "神奈川県",
+      "city": "伊勢原市",
+      "loc": "伊勢原駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1408/A140803/14075922/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "種実担々麺 菊川",
+      "pref": "神奈川県",
+      "city": "横浜市南区",
+      "loc": "井土ケ谷駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1401/A140306/14092376/",
+      "genre": "ラーメン、担々麺、中華料理"
+    },
+    {
+      "name": "湘南 しんば",
+      "pref": "神奈川県",
+      "city": "平塚市",
+      "loc": "平塚市",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1404/A140407/14082321/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "つけめん さく間",
+      "pref": "神奈川県",
+      "city": "横浜市磯子区",
+      "loc": "杉田駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1401/A140308/14092658/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "中華そば 麺や 六助",
+      "pref": "神奈川県",
+      "city": "相模原市中央区",
+      "loc": "相模原駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1407/A140701/14079535/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らぁ麺 SUNGO",
+      "pref": "神奈川県",
+      "city": "横須賀市",
+      "loc": "ＹＲＰ野比駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1406/A140601/14081643/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメンどん",
+      "pref": "神奈川県",
+      "city": "横浜市港北区",
+      "loc": "日吉駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1401/A140204/14014795/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "らぁ麺 ふじ松",
+      "pref": "神奈川県",
+      "city": "横浜市戸塚区",
+      "loc": "戸塚駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1401/A140305/14077887/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らーめん家 せんだい 鶴ヶ峰本店",
+      "pref": "神奈川県",
+      "city": "横浜市保土ケ谷区",
+      "loc": "横浜市保土ケ谷区",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1401/A140302/14012360/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "元祖焼豚センター うる寅商店 横浜店",
+      "pref": "神奈川県",
+      "city": "横浜市西区",
+      "loc": "横浜駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1401/A140101/14101782/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "横浜家系ラーメン すずき家 子安本店",
+      "pref": "神奈川県",
+      "city": "横浜市神奈川区",
+      "loc": "子安駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1401/A140211/14040782/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ザ･ラーメン屋",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "日本大通り駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1401/A140104/14008330/",
+      "genre": "ラーメン、餃子"
+    },
+    {
+      "name": "麺場 絆1048",
+      "pref": "神奈川県",
+      "city": "横浜市戸塚区",
+      "loc": "戸塚駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1401/A140305/14064931/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "小田原城下町 鶏松",
+      "pref": "神奈川県",
+      "city": "小田原市",
+      "loc": "小田原駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1409/A140901/14092105/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "横浜家系ラーメン 駒岡家",
+      "pref": "神奈川県",
+      "city": "横浜市鶴見区",
+      "loc": "横浜市鶴見区",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1401/A140210/14093860/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "横浜家系ラーメン 黄金家 鴨居店",
+      "pref": "神奈川県",
+      "city": "横浜市緑区",
+      "loc": "鴨居駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1401/A140207/14092420/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺 五六",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "小田栄駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1405/A140502/14067692/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメン246亭",
+      "pref": "神奈川県",
+      "city": "横浜市青葉区",
+      "loc": "青葉台駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1401/A140202/14048002/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "大公",
+      "pref": "神奈川県",
+      "city": "横浜市金沢区",
+      "loc": "金沢文庫駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1401/A140310/14006784/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "大幸",
+      "pref": "神奈川県",
+      "city": "南足柄市",
+      "loc": "和田河原駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1409/A140902/14018342/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "大磯 海そば",
+      "pref": "神奈川県",
+      "city": "中郡大磯町",
+      "loc": "大磯駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1404/A140408/14081927/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "せんだい 味噌部",
+      "pref": "神奈川県",
+      "city": "横浜市保土ケ谷区",
+      "loc": "横浜市保土ケ谷区",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1401/A140302/14093944/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "元祖ニュータンタン酒場 川崎東口",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "京急川崎駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1405/A140501/14071094/",
+      "genre": "ラーメン、居酒屋、中華料理"
+    },
+    {
+      "name": "ら～めん ありがた家",
+      "pref": "神奈川県",
+      "city": "横浜市西区",
+      "loc": "高島町駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1401/A140102/14008798/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華そば みやざき",
+      "pref": "神奈川県",
+      "city": "川崎市多摩区",
+      "loc": "向ケ丘遊園駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1405/A140506/14071661/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "鶴松富士",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "関内駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1401/A140104/14086057/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "煮干しらーめん 波乃にぼる",
+      "pref": "神奈川県",
+      "city": "藤沢市",
+      "loc": "藤沢駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1404/A140404/14090251/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "まえたん",
+      "pref": "神奈川県",
+      "city": "横浜市南区",
+      "loc": "弘明寺（横浜市営）駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1401/A140306/14051259/",
+      "genre": "ラーメン、担々麺、汁なし担々麺"
+    },
+    {
+      "name": "北海道ラーメン おやじ 本店",
+      "pref": "神奈川県",
+      "city": "相模原市中央区",
+      "loc": "相模原駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1407/A140701/14062826/",
+      "genre": "ラーメン、つけ麺、餃子"
+    },
+    {
+      "name": "らぁ麺 椿",
+      "pref": "神奈川県",
+      "city": "高座郡寒川町",
+      "loc": "倉見駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1404/A140406/14099579/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "麺屋 和光",
+      "pref": "神奈川県",
+      "city": "横浜市磯子区",
+      "loc": "横浜市磯子区",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1401/A140308/14012321/",
+      "genre": "ラーメン、餃子"
+    },
+    {
+      "name": "味噌らーめん くまおやじ",
+      "pref": "神奈川県",
+      "city": "厚木市",
+      "loc": "厚木市",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1408/A140802/14085497/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "自家製麺 らーめん工房 縁",
+      "pref": "神奈川県",
+      "city": "藤沢市",
+      "loc": "藤沢市",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1404/A140405/14063555/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "あまつかぜ",
+      "pref": "神奈川県",
+      "city": "横浜市鶴見区",
+      "loc": "鶴見市場駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1401/A140210/14092025/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "博多豚骨 たかくら",
+      "pref": "神奈川県",
+      "city": "川崎市中原区",
+      "loc": "武蔵小杉駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1405/A140504/14078137/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華蕎麦なか野",
+      "pref": "神奈川県",
+      "city": "鎌倉市",
+      "loc": "大船駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1404/A140401/14098558/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "鶴一家neo",
+      "pref": "神奈川県",
+      "city": "横浜市神奈川区",
+      "loc": "横浜駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1401/A140101/14098625/",
+      "genre": "ラーメン、つけ麺、油そば・まぜそば"
+    },
+    {
+      "name": "銀座 篝 鎌倉店",
+      "pref": "神奈川県",
+      "city": "鎌倉市",
+      "loc": "鎌倉駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1404/A140402/14074370/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "横浜ラーメン 新横家",
+      "pref": "神奈川県",
+      "city": "横浜市港北区",
+      "loc": "新横浜駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1401/A140206/14085804/",
+      "genre": "ラーメン、油そば・まぜそば、餃子"
+    },
+    {
+      "name": "つけめん桜の如く",
+      "pref": "神奈川県",
+      "city": "横浜市保土ケ谷区",
+      "loc": "天王町駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1401/A140301/14050969/",
+      "genre": "つけ麺、ラーメン、油そば・まぜそば"
+    },
+    {
+      "name": "ラーメンショップ さつまっ子 スペシャル21",
+      "pref": "神奈川県",
+      "city": "横浜市緑区",
+      "loc": "中山駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1401/A140207/14003486/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメンショップ 石川店",
+      "pref": "神奈川県",
+      "city": "藤沢市",
+      "loc": "藤沢市",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1404/A140405/14030197/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "濃厚煮干そば 丸にたちばな",
+      "pref": "神奈川県",
+      "city": "相模原市緑区",
+      "loc": "橋本駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1407/A140701/14081850/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らぁ麺 まる鈴 本厚木店",
+      "pref": "神奈川県",
+      "city": "厚木市",
+      "loc": "本厚木駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1408/A140802/14087455/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "しら鳥",
+      "pref": "神奈川県",
+      "city": "小田原市",
+      "loc": "富水駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1409/A140901/14013950/",
+      "genre": "ラーメン、カレー"
+    },
+    {
+      "name": "麺創研 紅 武蔵新城",
+      "pref": "神奈川県",
+      "city": "川崎市中原区",
+      "loc": "武蔵新城駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1405/A140504/14089622/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "湘南丿貫",
+      "pref": "神奈川県",
+      "city": "平塚市",
+      "loc": "平塚駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1404/A140407/14096067/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "自家製麺 浜一",
+      "pref": "神奈川県",
+      "city": "横浜市鶴見区",
+      "loc": "矢向駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1401/A140210/14077795/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "横浜家系ラーメン こう",
+      "pref": "神奈川県",
+      "city": "横浜市磯子区",
+      "loc": "新杉田駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1401/A140308/14101630/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "横浜ラーメン 斎藤家 日野店",
+      "pref": "神奈川県",
+      "city": "横浜市港南区",
+      "loc": "港南台駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1401/A140309/14096275/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺や横丁 縁日",
+      "pref": "神奈川県",
+      "city": "高座郡寒川町",
+      "loc": "高座郡寒川町",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1404/A140406/14062107/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺や一峯",
+      "pref": "神奈川県",
+      "city": "藤沢市",
+      "loc": "藤沢市",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1404/A140404/14065770/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中海岸 大勝軒",
+      "pref": "神奈川県",
+      "city": "茅ヶ崎市",
+      "loc": "茅ヶ崎市",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1404/A140406/14092064/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "食堂ミサ 八潮店",
+      "pref": "埼玉県",
+      "city": "八潮市",
+      "loc": "八潮市",
+      "score": 3.61,
+      "url": "https://tabelog.com/saitama/A1102/A110205/11067531/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "大勝軒 一ノ割店",
+      "pref": "埼玉県",
+      "city": "春日部市",
+      "loc": "一ノ割駅",
+      "score": 3.6,
+      "url": "https://tabelog.com/saitama/A1102/A110204/11005569/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺や旬香",
+      "pref": "埼玉県",
+      "city": "草加市",
+      "loc": "獨協大学前駅",
+      "score": 3.6,
+      "url": "https://tabelog.com/saitama/A1102/A110203/11060466/",
+      "genre": "ラーメン、つけ麺、油そば・まぜそば"
+    },
+    {
+      "name": "武蔵家 大宮店",
+      "pref": "埼玉県",
+      "city": "さいたま市大宮区",
+      "loc": "大宮駅",
+      "score": 3.59,
+      "url": "https://tabelog.com/saitama/A1101/A110101/11053307/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "親鶏中華そば 綾川 大成店",
+      "pref": "埼玉県",
+      "city": "さいたま市北区",
+      "loc": "鉄道博物館駅",
+      "score": 3.59,
+      "url": "https://tabelog.com/saitama/A1101/A110101/11062562/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "つけめん 蕾 本家",
+      "pref": "埼玉県",
+      "city": "さいたま市大宮区",
+      "loc": "大宮駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/saitama/A1101/A110101/11034877/",
+      "genre": "ラーメン、つけ麺、油そば・まぜそば"
+    },
+    {
+      "name": "川口トラちゃんラーメン",
+      "pref": "埼玉県",
+      "city": "川口市",
+      "loc": "川口駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/saitama/A1102/A110201/11060868/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "貝出汁らぁ麺 みぎわ",
+      "pref": "埼玉県",
+      "city": "さいたま市大宮区",
+      "loc": "大宮駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/saitama/A1101/A110101/11055321/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "めんや 正明",
+      "pref": "埼玉県",
+      "city": "志木市",
+      "loc": "志木駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/saitama/A1103/A110302/11032129/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメンショップ椿 上彦川戸店",
+      "pref": "埼玉県",
+      "city": "三郷市",
+      "loc": "三郷市",
+      "score": 3.58,
+      "url": "https://tabelog.com/saitama/A1102/A110205/11046837/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "トーフラーメン 幸楊",
+      "pref": "埼玉県",
+      "city": "さいたま市桜区",
+      "loc": "西浦和駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/saitama/A1101/A110102/11000797/",
+      "genre": "ラーメン、つけ麺、担々麺"
+    },
+    {
+      "name": "煮干中華そば無双",
+      "pref": "埼玉県",
+      "city": "さいたま市大宮区",
+      "loc": "大宮駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/saitama/A1101/A110101/11062013/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "手揉み中華そば いしま",
+      "pref": "埼玉県",
+      "city": "さいたま市中央区",
+      "loc": "与野本町駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/saitama/A1101/A110101/11061065/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "まぐろラーメン大門",
+      "pref": "埼玉県",
+      "city": "川越市",
+      "loc": "川越駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/saitama/A1103/A110303/11007663/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "中華そば 田家 本店",
+      "pref": "埼玉県",
+      "city": "川越市",
+      "loc": "川越市",
+      "score": 3.57,
+      "url": "https://tabelog.com/saitama/A1103/A110303/11004163/",
+      "genre": "ラーメン、つけ麺、餃子"
+    },
+    {
+      "name": "熊本らーめん 育元 滑川本店",
+      "pref": "埼玉県",
+      "city": "比企郡滑川町",
+      "loc": "比企郡滑川町",
+      "score": 3.58,
+      "url": "https://tabelog.com/saitama/A1105/A110502/11005986/",
+      "genre": "ラーメン、つけ麺、餃子"
+    },
+    {
+      "name": "武蔵家 川口店",
+      "pref": "埼玉県",
+      "city": "川口市",
+      "loc": "川口駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/saitama/A1102/A110201/11033253/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ブラウン",
+      "pref": "埼玉県",
+      "city": "春日部市",
+      "loc": "春日部市",
+      "score": 3.57,
+      "url": "https://tabelog.com/saitama/A1102/A110204/11006114/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "あぢとみ食堂",
+      "pref": "埼玉県",
+      "city": "比企郡川島町",
+      "loc": "比企郡川島町",
+      "score": 3.57,
+      "url": "https://tabelog.com/saitama/A1105/A110502/11000263/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "和風楽麺 四代目ひのでや 大宮店",
+      "pref": "埼玉県",
+      "city": "さいたま市大宮区",
+      "loc": "大宮駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/saitama/A1101/A110101/11052775/",
+      "genre": "ラーメン、餃子"
+    },
+    {
+      "name": "狼煙 浦和店",
+      "pref": "埼玉県",
+      "city": "さいたま市浦和区",
+      "loc": "浦和駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1101/A110102/11056789/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "田中そば店 三郷店",
+      "pref": "埼玉県",
+      "city": "三郷市",
+      "loc": "三郷市",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1102/A110205/11054369/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華そば よしかわ 三井アウトレットパーク入間店",
+      "pref": "埼玉県",
+      "city": "入間市",
+      "loc": "入間市",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1106/A110602/11059598/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らーめん 喜久",
+      "pref": "埼玉県",
+      "city": "さいたま市中央区",
+      "loc": "北浦和駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1101/A110102/11003188/",
+      "genre": "ラーメン、餃子"
+    },
+    {
+      "name": "自家製麺 一乃瀬",
+      "pref": "埼玉県",
+      "city": "さいたま市西区",
+      "loc": "指扇駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1101/A110103/11052923/",
+      "genre": "ラーメン、つけ麺、餃子"
+    },
+    {
+      "name": "中華そば 大咲",
+      "pref": "埼玉県",
+      "city": "入間市",
+      "loc": "仏子駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1106/A110602/11006243/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華そば 千乃鶏 志木店",
+      "pref": "埼玉県",
+      "city": "志木市",
+      "loc": "志木駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1103/A110302/11065468/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺処ろくめい",
+      "pref": "埼玉県",
+      "city": "上尾市",
+      "loc": "上尾市",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1104/A110401/11044224/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "横濱家系ラーメン 裏野中家",
+      "pref": "埼玉県",
+      "city": "川口市",
+      "loc": "西川口駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1102/A110201/11062203/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "三四郎",
+      "pref": "埼玉県",
+      "city": "富士見市",
+      "loc": "鶴瀬駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1103/A110302/11031340/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "ぎと家",
+      "pref": "埼玉県",
+      "city": "春日部市",
+      "loc": "武里駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1102/A110204/11043209/",
+      "genre": "ラーメン、油そば・まぜそば、つけ麺"
+    },
+    {
+      "name": "横浜家系ラーメン 三郷家",
+      "pref": "埼玉県",
+      "city": "三郷市",
+      "loc": "三郷駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1102/A110205/11054201/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らーめん新山",
+      "pref": "埼玉県",
+      "city": "上尾市",
+      "loc": "上尾市",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1104/A110401/11066696/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "てっちゃん",
+      "pref": "埼玉県",
+      "city": "熊谷市",
+      "loc": "上熊谷駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1105/A110501/11054185/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らーめん･はやし",
+      "pref": "埼玉県",
+      "city": "上尾市",
+      "loc": "上尾駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1104/A110401/11054151/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "デカ盛り戦隊 豚レンジャー",
+      "pref": "埼玉県",
+      "city": "和光市",
+      "loc": "和光市駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/saitama/A1103/A110301/11040089/",
+      "genre": "ラーメン、油そば・まぜそば"
+    },
+    {
+      "name": "蝋燭屋 大宮西口店",
+      "pref": "埼玉県",
+      "city": "さいたま市大宮区",
+      "loc": "大宮駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/saitama/A1101/A110101/11063001/",
+      "genre": "ラーメン、担々麺"
+    },
+    {
+      "name": "榮ラーメン",
+      "pref": "埼玉県",
+      "city": "久喜市",
+      "loc": "久喜市",
+      "score": 3.54,
+      "url": "https://tabelog.com/saitama/A1104/A110402/11001891/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "ラーメンショップ大門 福大亭",
+      "pref": "埼玉県",
+      "city": "さいたま市緑区",
+      "loc": "さいたま市緑区",
+      "score": 3.55,
+      "url": "https://tabelog.com/saitama/A1101/A110102/11062676/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "はつがい商店",
+      "pref": "埼玉県",
+      "city": "鶴ヶ島市",
+      "loc": "鶴ケ島駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/saitama/A1103/A110304/11045486/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "楊喜家",
+      "pref": "埼玉県",
+      "city": "本庄市",
+      "loc": "本庄市",
+      "score": 3.55,
+      "url": "https://tabelog.com/saitama/A1105/A110504/11038533/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らぁ麺 大金星",
+      "pref": "埼玉県",
+      "city": "秩父郡横瀬町",
+      "loc": "横瀬駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/saitama/A1107/A110703/11053434/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメン爺",
+      "pref": "埼玉県",
+      "city": "吉川市",
+      "loc": "吉川市",
+      "score": 3.55,
+      "url": "https://tabelog.com/saitama/A1102/A110205/11019604/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "つけめん102 川口店",
+      "pref": "埼玉県",
+      "city": "川口市",
+      "loc": "川口駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/saitama/A1102/A110201/11020140/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "麺屋 音 南越谷店",
+      "pref": "埼玉県",
+      "city": "越谷市",
+      "loc": "南越谷駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/saitama/A1102/A110203/11058306/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "横浜ラーメン 武蔵家 志木店",
+      "pref": "埼玉県",
+      "city": "新座市",
+      "loc": "志木駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/saitama/A1103/A110302/11024508/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らーめん みずさわ 東川口店",
+      "pref": "埼玉県",
+      "city": "川口市",
+      "loc": "東川口駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/saitama/A1102/A110201/11046656/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "みそら",
+      "pref": "埼玉県",
+      "city": "入間市",
+      "loc": "入間市",
+      "score": 3.55,
+      "url": "https://tabelog.com/saitama/A1106/A110602/11020117/",
+      "genre": "ラーメン、つけ麺、餃子"
+    },
+    {
+      "name": "らーめんどんぐり",
+      "pref": "埼玉県",
+      "city": "行田市",
+      "loc": "行田市",
+      "score": 3.53,
+      "url": "https://tabelog.com/saitama/A1104/A110403/11019246/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "王道家直伝 との丸家 越谷店",
+      "pref": "埼玉県",
+      "city": "越谷市",
+      "loc": "新越谷駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/saitama/A1102/A110203/11064305/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "極濃湯麺シントミ 本庄店",
+      "pref": "埼玉県",
+      "city": "本庄市",
+      "loc": "本庄市",
+      "score": 3.54,
+      "url": "https://tabelog.com/saitama/A1105/A110504/11049407/",
+      "genre": "ラーメン、餃子、カレー"
+    },
+    {
+      "name": "鶏白湯そば 江むら",
+      "pref": "埼玉県",
+      "city": "草加市",
+      "loc": "谷塚駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/saitama/A1102/A110203/11057099/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ぬまちゃんラーメン",
+      "pref": "埼玉県",
+      "city": "新座市",
+      "loc": "新座市",
+      "score": 3.54,
+      "url": "https://tabelog.com/saitama/A1103/A110301/11060896/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "まるあ中華そば",
+      "pref": "埼玉県",
+      "city": "戸田市",
+      "loc": "戸田駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/saitama/A1102/A110202/11064989/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "博多ラーメン清水屋",
+      "pref": "埼玉県",
+      "city": "草加市",
+      "loc": "草加駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/saitama/A1102/A110203/11002719/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らーめん武蔵家 川越店",
+      "pref": "埼玉県",
+      "city": "川越市",
+      "loc": "本川越駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/saitama/A1103/A110303/11026387/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らぁ麺はやし田 岩槻店",
+      "pref": "埼玉県",
+      "city": "さいたま市岩槻区",
+      "loc": "岩槻駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/saitama/A1101/A110103/11060052/",
+      "genre": "ラーメン、つけ麺、油そば・まぜそば"
+    },
+    {
+      "name": "博多長浜らーめん いっき 戸塚安行店",
+      "pref": "埼玉県",
+      "city": "川口市",
+      "loc": "戸塚安行駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/saitama/A1102/A110201/11052228/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らーめん コッコ",
+      "pref": "埼玉県",
+      "city": "坂戸市",
+      "loc": "北坂戸駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/saitama/A1103/A110304/11042423/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "豚骨醤油 三輪",
+      "pref": "埼玉県",
+      "city": "さいたま市桜区",
+      "loc": "さいたま市桜区",
+      "score": 3.52,
+      "url": "https://tabelog.com/saitama/A1101/A110101/11060763/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "元祖スタミナ満点らーめん すず鬼 熊谷うえちゃん店",
+      "pref": "埼玉県",
+      "city": "熊谷市",
+      "loc": "熊谷市",
+      "score": 3.51,
+      "url": "https://tabelog.com/saitama/A1105/A110501/11058044/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らーめん良二",
+      "pref": "埼玉県",
+      "city": "草加市",
+      "loc": "獨協大学前駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/saitama/A1102/A110203/11051104/",
+      "genre": "ラーメン、餃子、カレー"
+    },
+    {
+      "name": "拉麺 名もなき店",
+      "pref": "埼玉県",
+      "city": "さいたま市桜区",
+      "loc": "さいたま市桜区",
+      "score": 3.52,
+      "url": "https://tabelog.com/saitama/A1101/A110101/11062263/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺屋 心羽",
+      "pref": "埼玉県",
+      "city": "加須市",
+      "loc": "加須市",
+      "score": 3.53,
+      "url": "https://tabelog.com/saitama/A1104/A110403/11044940/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "生姜醤油ラーメン ふたご",
+      "pref": "埼玉県",
+      "city": "幸手市",
+      "loc": "幸手駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/saitama/A1104/A110402/11057755/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメン 鷹の目 大宮店",
+      "pref": "埼玉県",
+      "city": "さいたま市大宮区",
+      "loc": "大宮駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/saitama/A1101/A110101/11054723/",
+      "genre": "ラーメン、油そば・まぜそば"
+    },
+    {
+      "name": "北海道らぁ麺 ひむろ",
+      "pref": "埼玉県",
+      "city": "さいたま市大宮区",
+      "loc": "大宮駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/saitama/A1101/A110101/11043416/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメン 富士丸 東浦和店",
+      "pref": "埼玉県",
+      "city": "川口市",
+      "loc": "東浦和駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/saitama/A1102/A110201/11053947/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らーめん 詩",
+      "pref": "埼玉県",
+      "city": "蕨市",
+      "loc": "蕨駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/saitama/A1102/A110202/11035014/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺屋 番",
+      "pref": "埼玉県",
+      "city": "川口市",
+      "loc": "川口市",
+      "score": 3.52,
+      "url": "https://tabelog.com/saitama/A1102/A110201/11001935/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "コトホギ",
+      "pref": "埼玉県",
+      "city": "さいたま市見沼区",
+      "loc": "大和田駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/saitama/A1101/A110103/11035451/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華そば わた辺",
+      "pref": "埼玉県",
+      "city": "ふじみ野市",
+      "loc": "上福岡駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/saitama/A1103/A110302/11056883/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "特製ラーメン はせがわ",
+      "pref": "埼玉県",
+      "city": "所沢市",
+      "loc": "新所沢駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/saitama/A1106/A110601/11055046/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華そば 燕屋商店",
+      "pref": "埼玉県",
+      "city": "東松山市",
+      "loc": "東松山市",
+      "score": 3.53,
+      "url": "https://tabelog.com/saitama/A1105/A110502/11054043/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺処 ごまや",
+      "pref": "埼玉県",
+      "city": "さいたま市緑区",
+      "loc": "さいたま市緑区",
+      "score": 3.52,
+      "url": "https://tabelog.com/saitama/A1101/A110102/11036472/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺処 むら井",
+      "pref": "埼玉県",
+      "city": "春日部市",
+      "loc": "春日部駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/saitama/A1102/A110204/11046107/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "大勝軒 武蔵高萩店",
+      "pref": "埼玉県",
+      "city": "日高市",
+      "loc": "武蔵高萩駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/saitama/A1106/A110603/11004587/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメン そら",
+      "pref": "埼玉県",
+      "city": "ふじみ野市",
+      "loc": "上福岡駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/saitama/A1103/A110302/11035792/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "オリバーヌードル",
+      "pref": "埼玉県",
+      "city": "熊谷市",
+      "loc": "熊谷駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/saitama/A1105/A110501/11057944/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ときわ亭",
+      "pref": "埼玉県",
+      "city": "さいたま市浦和区",
+      "loc": "さいたま市浦和区",
+      "score": 3.52,
+      "url": "https://tabelog.com/saitama/A1101/A110102/11036921/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメンショップ 椿 松伏店",
+      "pref": "埼玉県",
+      "city": "北葛飾郡松伏町",
+      "loc": "北葛飾郡松伏町",
+      "score": 3.5,
+      "url": "https://tabelog.com/saitama/A1102/A110203/11054609/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "飛天",
+      "pref": "埼玉県",
+      "city": "三郷市",
+      "loc": "三郷市",
+      "score": 3.52,
+      "url": "https://tabelog.com/saitama/A1102/A110205/11019572/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "ラーメンマルキ",
+      "pref": "埼玉県",
+      "city": "八潮市",
+      "loc": "八潮市",
+      "score": 3.52,
+      "url": "https://tabelog.com/saitama/A1102/A110203/11063412/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺座 でん",
+      "pref": "埼玉県",
+      "city": "越谷市",
+      "loc": "南越谷駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/saitama/A1102/A110203/11000515/",
+      "genre": "ラーメン、つけ麺、餃子"
+    },
+    {
+      "name": "らーめん 虎丸",
+      "pref": "埼玉県",
+      "city": "さいたま市南区",
+      "loc": "南浦和駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/saitama/A1101/A110102/11029994/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "麺処　慶",
+      "pref": "埼玉県",
+      "city": "上尾市",
+      "loc": "上尾市",
+      "score": 3.51,
+      "url": "https://tabelog.com/saitama/A1104/A110401/11024040/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメンショップ 北川辺店",
+      "pref": "埼玉県",
+      "city": "加須市",
+      "loc": "加須市",
+      "score": 3.51,
+      "url": "https://tabelog.com/saitama/A1104/A110403/11033595/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "横濱家系ラーメン 二代目 野中家",
+      "pref": "埼玉県",
+      "city": "蕨市",
+      "loc": "蕨駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/saitama/A1102/A110202/11062689/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "新潟長岡生姜醤油らーめん みずさわ 大宮西口店",
+      "pref": "埼玉県",
+      "city": "さいたま市大宮区",
+      "loc": "大宮駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/saitama/A1101/A110101/11050083/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "渓",
+      "pref": "埼玉県",
+      "city": "川口市",
+      "loc": "川口駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/saitama/A1102/A110201/11004096/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "麺処 かつ善",
+      "pref": "埼玉県",
+      "city": "川越市",
+      "loc": "川越市",
+      "score": 3.5,
+      "url": "https://tabelog.com/saitama/A1103/A110303/11048169/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "椿　ラーメンショップ 木立店",
+      "pref": "埼玉県",
+      "city": "幸手市",
+      "loc": "幸手市",
+      "score": 3.5,
+      "url": "https://tabelog.com/saitama/A1104/A110402/11034289/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "顎で喰らえ",
+      "pref": "埼玉県",
+      "city": "春日部市",
+      "loc": "八木崎駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/saitama/A1102/A110204/11056962/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメンショップ 埼大店",
+      "pref": "埼玉県",
+      "city": "さいたま市桜区",
+      "loc": "さいたま市桜区",
+      "score": 3.51,
+      "url": "https://tabelog.com/saitama/A1101/A110102/11020716/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "東京環七ラーメン じょっぱり",
+      "pref": "埼玉県",
+      "city": "鴻巣市",
+      "loc": "鴻巣市",
+      "score": 3.5,
+      "url": "https://tabelog.com/saitama/A1104/A110401/11053814/",
+      "genre": "ラーメン、つけ麺、餃子"
+    },
+    {
+      "name": "旨辛味噌らーめん ぼんず",
+      "pref": "埼玉県",
+      "city": "さいたま市桜区",
+      "loc": "さいたま市桜区",
+      "score": 3.5,
+      "url": "https://tabelog.com/saitama/A1101/A110102/11054277/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "南相馬 へうげもの 入間店",
+      "pref": "埼玉県",
+      "city": "入間市",
+      "loc": "武蔵藤沢駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/saitama/A1106/A110602/11054812/",
+      "genre": "ラーメン、油そば・まぜそば"
+    },
+    {
+      "name": "豚が1番☆脂が2番",
+      "pref": "埼玉県",
+      "city": "戸田市",
+      "loc": "戸田公園駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/saitama/A1102/A110202/11066430/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "にぼしラーメン一恭",
+      "pref": "埼玉県",
+      "city": "吉川市",
+      "loc": "吉川駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/saitama/A1102/A110205/11056301/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らー麺 あけどや",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "市川駅",
+      "score": 3.67,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12032028/",
+      "genre": "ラーメン、つけ麺、担々麺"
+    },
+    {
+      "name": "中華蕎麦 きよし",
+      "pref": "千葉県",
+      "city": "船橋市",
+      "loc": "京成船橋駅",
+      "score": 3.67,
+      "url": "https://tabelog.com/chiba/A1202/A120201/12057056/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "自家製麺ご藤",
+      "pref": "千葉県",
+      "city": "船橋市",
+      "loc": "大神宮下駅",
+      "score": 3.67,
+      "url": "https://tabelog.com/chiba/A1202/A120201/12059983/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らー麺屋 バリバリジョニー",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "行徳駅",
+      "score": 3.67,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12038531/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺屋 青",
+      "pref": "千葉県",
+      "city": "鎌ケ谷市",
+      "loc": "鎌ケ谷駅",
+      "score": 3.67,
+      "url": "https://tabelog.com/chiba/A1203/A120303/12061387/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らーめん八平",
+      "pref": "千葉県",
+      "city": "長生郡長南町",
+      "loc": "長生郡長南町",
+      "score": 3.66,
+      "url": "https://tabelog.com/chiba/A1206/A120601/12004726/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "家系ラーメン王道 いしい",
+      "pref": "千葉県",
+      "city": "千葉市中央区",
+      "loc": "浜野駅",
+      "score": 3.66,
+      "url": "https://tabelog.com/chiba/A1201/A120101/12041902/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "長八",
+      "pref": "千葉県",
+      "city": "流山市",
+      "loc": "初石駅",
+      "score": 3.66,
+      "url": "https://tabelog.com/chiba/A1203/A120305/12003115/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "博多長浜らーめん もりや",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "元山駅",
+      "score": 3.66,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12045937/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "煮干しだし醤油ラーメン 桂",
+      "pref": "千葉県",
+      "city": "我孫子市",
+      "loc": "我孫子市",
+      "score": 3.66,
+      "url": "https://tabelog.com/chiba/A1203/A120304/12046921/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "三つ由",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "馬橋駅",
+      "score": 3.66,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12057090/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "松戸富田製麺 ららぽーとTOKYO-BAY店",
+      "pref": "千葉県",
+      "city": "船橋市",
+      "loc": "南船橋駅",
+      "score": 3.65,
+      "url": "https://tabelog.com/chiba/A1202/A120201/12033871/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "ちばから 市原本店",
+      "pref": "千葉県",
+      "city": "市原市",
+      "loc": "市原市",
+      "score": 3.65,
+      "url": "https://tabelog.com/chiba/A1206/A120601/12000912/",
+      "genre": "ラーメン、つけ麺、油そば・まぜそば"
+    },
+    {
+      "name": "麦づら",
+      "pref": "千葉県",
+      "city": "千葉市若葉区",
+      "loc": "都賀駅",
+      "score": 3.65,
+      "url": "https://tabelog.com/chiba/A1201/A120105/12058572/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らぁめん かじの葉",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "松戸駅",
+      "score": 3.65,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12065285/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "かいざん 西船橋店",
+      "pref": "千葉県",
+      "city": "船橋市",
+      "loc": "西船橋駅",
+      "score": 3.64,
+      "url": "https://tabelog.com/chiba/A1202/A120201/12026984/",
+      "genre": "ラーメン、餃子、つけ麺"
+    },
+    {
+      "name": "ラーメン ニュー松戸",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "みのり台駅",
+      "score": 3.64,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12057036/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "拉麺阿修羅",
+      "pref": "千葉県",
+      "city": "船橋市",
+      "loc": "京成船橋駅",
+      "score": 3.63,
+      "url": "https://tabelog.com/chiba/A1202/A120201/12001076/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "大ちゃんラーメン",
+      "pref": "千葉県",
+      "city": "君津市",
+      "loc": "君津市",
+      "score": 3.63,
+      "url": "https://tabelog.com/chiba/A1206/A120603/12001001/",
+      "genre": "ラーメン、餃子"
+    },
+    {
+      "name": "鈴屋",
+      "pref": "千葉県",
+      "city": "富津市",
+      "loc": "富津市",
+      "score": 3.64,
+      "url": "https://tabelog.com/chiba/A1206/A120603/12005369/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ぶたけん。",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "本八幡駅",
+      "score": 3.64,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12049169/",
+      "genre": "ラーメン、つけ麺、油そば・まぜそば"
+    },
+    {
+      "name": "大勝軒",
+      "pref": "千葉県",
+      "city": "船橋市",
+      "loc": "北習志野駅",
+      "score": 3.63,
+      "url": "https://tabelog.com/chiba/A1202/A120201/12004625/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺や 福々三座",
+      "pref": "千葉県",
+      "city": "八千代市",
+      "loc": "八千代緑が丘駅",
+      "score": 3.63,
+      "url": "https://tabelog.com/chiba/A1202/A120204/12052285/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "松戸富田製麺 三井アウトレットパーク木更津店",
+      "pref": "千葉県",
+      "city": "木更津市",
+      "loc": "木更津市",
+      "score": 3.62,
+      "url": "https://tabelog.com/chiba/A1206/A120602/12028215/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "八平の食堂",
+      "pref": "千葉県",
+      "city": "長生郡長柄町",
+      "loc": "長生郡長柄町",
+      "score": 3.62,
+      "url": "https://tabelog.com/chiba/A1205/A120504/12004751/",
+      "genre": "ラーメン、麦とろ、食堂"
+    },
+    {
+      "name": "横浜家系らーめん ぼうそう家",
+      "pref": "千葉県",
+      "city": "市原市",
+      "loc": "市原市",
+      "score": 3.62,
+      "url": "https://tabelog.com/chiba/A1206/A120601/12026276/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "豆でっぽう",
+      "pref": "千葉県",
+      "city": "我孫子市",
+      "loc": "天王台駅",
+      "score": 3.62,
+      "url": "https://tabelog.com/chiba/A1203/A120304/12004853/",
+      "genre": "担々麺、ラーメン"
+    },
+    {
+      "name": "三代目 沖食堂",
+      "pref": "千葉県",
+      "city": "木更津市",
+      "loc": "木更津市",
+      "score": 3.62,
+      "url": "https://tabelog.com/chiba/A1206/A120602/12054816/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメン ししょう",
+      "pref": "千葉県",
+      "city": "柏市",
+      "loc": "柏の葉キャンパス駅",
+      "score": 3.62,
+      "url": "https://tabelog.com/chiba/A1203/A120301/12047815/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "なりたけ 津田沼店",
+      "pref": "千葉県",
+      "city": "船橋市",
+      "loc": "津田沼駅",
+      "score": 3.61,
+      "url": "https://tabelog.com/chiba/A1202/A120201/12000153/",
+      "genre": "ラーメン、餃子"
+    },
+    {
+      "name": "九州ラーメン友理",
+      "pref": "千葉県",
+      "city": "木更津市",
+      "loc": "木更津市",
+      "score": 3.61,
+      "url": "https://tabelog.com/chiba/A1206/A120602/12006086/",
+      "genre": "ラーメン、ちゃんぽん"
+    },
+    {
+      "name": "自家製手打ち麺 粋や",
+      "pref": "千葉県",
+      "city": "千葉市中央区",
+      "loc": "西千葉駅",
+      "score": 3.61,
+      "url": "https://tabelog.com/chiba/A1201/A120101/12045037/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "ラーメン ヨシトミ",
+      "pref": "千葉県",
+      "city": "千葉市稲毛区",
+      "loc": "稲毛駅",
+      "score": 3.61,
+      "url": "https://tabelog.com/chiba/A1201/A120104/12058311/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ひさまつ軒",
+      "pref": "千葉県",
+      "city": "鎌ケ谷市",
+      "loc": "馬込沢駅",
+      "score": 3.61,
+      "url": "https://tabelog.com/chiba/A1202/A120201/12058697/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "鷹の爪",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "行徳駅",
+      "score": 3.6,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12021482/",
+      "genre": "ラーメン、中華料理、つけ麺"
+    },
+    {
+      "name": "らー麺専科 海空土",
+      "pref": "千葉県",
+      "city": "千葉市若葉区",
+      "loc": "都賀駅",
+      "score": 3.6,
+      "url": "https://tabelog.com/chiba/A1201/A120105/12001155/",
+      "genre": "ラーメン、つけ麺、餃子"
+    },
+    {
+      "name": "家系ラーメン 王道家直伝 との丸家",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "大町駅",
+      "score": 3.6,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12053544/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "煮干中華そば のじじR 我孫子店",
+      "pref": "千葉県",
+      "city": "我孫子市",
+      "loc": "北柏駅",
+      "score": 3.6,
+      "url": "https://tabelog.com/chiba/A1203/A120304/12038204/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺や木蓮",
+      "pref": "千葉県",
+      "city": "鎌ケ谷市",
+      "loc": "くぬぎ山駅",
+      "score": 3.6,
+      "url": "https://tabelog.com/chiba/A1203/A120303/12026720/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "中華蕎麦 ます嶋 千葉店",
+      "pref": "千葉県",
+      "city": "千葉市中央区",
+      "loc": "葭川公園駅",
+      "score": 3.59,
+      "url": "https://tabelog.com/chiba/A1201/A120101/12045616/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "栄昇らーめん 匠",
+      "pref": "千葉県",
+      "city": "習志野市",
+      "loc": "新津田沼駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/chiba/A1202/A120204/12042060/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "横浜ラーメン 相馬家",
+      "pref": "千葉県",
+      "city": "千葉市稲毛区",
+      "loc": "千葉市稲毛区",
+      "score": 3.58,
+      "url": "https://tabelog.com/chiba/A1201/A120105/12050718/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "鎌ヶ谷 製麺堂てつ",
+      "pref": "千葉県",
+      "city": "鎌ケ谷市",
+      "loc": "鎌ケ谷市",
+      "score": 3.58,
+      "url": "https://tabelog.com/chiba/A1203/A120303/12048967/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "横浜家系ラーメン 宮里家",
+      "pref": "千葉県",
+      "city": "八千代市",
+      "loc": "八千代緑が丘駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/chiba/A1202/A120204/12054845/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華そば こばやし",
+      "pref": "千葉県",
+      "city": "千葉市中央区",
+      "loc": "葭川公園駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/chiba/A1201/A120101/12059374/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺屋 長次郎",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "本八幡駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12049143/",
+      "genre": "ラーメン、油そば・まぜそば"
+    },
+    {
+      "name": "大勝 松戸店",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "松戸駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12052473/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "なりたけ 本八幡店",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "本八幡駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12000315/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "四川担々麺 どういうわけで、",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "松戸駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12044444/",
+      "genre": "ラーメン、汁なし担々麺"
+    },
+    {
+      "name": "雷 松戸駅東口店",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "松戸駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12045291/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "鶏そば 朱雀",
+      "pref": "千葉県",
+      "city": "船橋市",
+      "loc": "下総中山駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/chiba/A1202/A120201/12038197/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "寿ラーメン",
+      "pref": "千葉県",
+      "city": "袖ケ浦市",
+      "loc": "袖ケ浦駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/chiba/A1206/A120602/12009855/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "スパイス・ラー麺 卍力 行徳店",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "行徳駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12057860/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺家 燻",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "北松戸駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12055256/",
+      "genre": "ラーメン、つけ麺、丼"
+    },
+    {
+      "name": "煮干し中華蕎麦 彩葉に",
+      "pref": "千葉県",
+      "city": "八千代市",
+      "loc": "八千代台駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/chiba/A1202/A120204/12053974/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華そば 鍵山",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "松戸駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12060144/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "松戸 富田麺旦",
+      "pref": "千葉県",
+      "city": "成田市",
+      "loc": "成田空港駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/chiba/A1204/A120403/12058569/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "タンメン胖",
+      "pref": "千葉県",
+      "city": "千葉市中央区",
+      "loc": "千葉中央駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/chiba/A1201/A120101/12001592/",
+      "genre": "ラーメン、中華料理、餃子"
+    },
+    {
+      "name": "なぎちゃんラーメン 行徳店",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "行徳駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12060767/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "東京らぁめん ちよだ",
+      "pref": "千葉県",
+      "city": "柏市",
+      "loc": "逆井駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/chiba/A1203/A120301/12009772/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "中華蕎麦 ごとう",
+      "pref": "千葉県",
+      "city": "千葉市中央区",
+      "loc": "葭川公園駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/chiba/A1201/A120101/12050550/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華そば たがや",
+      "pref": "千葉県",
+      "city": "千葉市花見川区",
+      "loc": "京成幕張駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/chiba/A1201/A120102/12052641/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "成都担担面",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "松戸新田駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12033695/",
+      "genre": "担々麺、ラーメン"
+    },
+    {
+      "name": "松戸中華そば 富田食堂 東千葉",
+      "pref": "千葉県",
+      "city": "千葉市中央区",
+      "loc": "東千葉駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/chiba/A1201/A120101/12057128/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "麺屋 むどう",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "五香駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12029903/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "家系ラーメン 王道乃印 柏店",
+      "pref": "千葉県",
+      "city": "柏市",
+      "loc": "柏駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/chiba/A1203/A120301/12058890/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "麺屋 音 柏店",
+      "pref": "千葉県",
+      "city": "柏市",
+      "loc": "柏駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/chiba/A1203/A120301/12043290/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "魚骨ラーメン 鈴木さん",
+      "pref": "千葉県",
+      "city": "船橋市",
+      "loc": "津田沼駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/chiba/A1202/A120201/12023248/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "長州ラーメン万龍軒 富士見店",
+      "pref": "千葉県",
+      "city": "千葉市中央区",
+      "loc": "京成千葉駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/chiba/A1201/A120101/12000950/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "武蔵家 富士見店",
+      "pref": "千葉県",
+      "city": "千葉市中央区",
+      "loc": "葭川公園駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/chiba/A1201/A120101/12023943/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "北海とんこつ らーめん純輝 白井店",
+      "pref": "千葉県",
+      "city": "白井市",
+      "loc": "白井市",
+      "score": 3.55,
+      "url": "https://tabelog.com/chiba/A1203/A120303/12004981/",
+      "genre": "ラーメン、つけ麺、餃子"
+    },
+    {
+      "name": "龍月",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "本八幡駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12030587/",
+      "genre": "ラーメン、つけ麺、丼"
+    },
+    {
+      "name": "横浜家系ラーメン林家 木更津本店",
+      "pref": "千葉県",
+      "city": "木更津市",
+      "loc": "木更津市",
+      "score": 3.55,
+      "url": "https://tabelog.com/chiba/A1206/A120602/12006687/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメン一兎",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "市川真間駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12027753/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "笹本為次郎商店",
+      "pref": "千葉県",
+      "city": "千葉市稲毛区",
+      "loc": "稲毛駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/chiba/A1201/A120104/12058008/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "らーめん木陰",
+      "pref": "千葉県",
+      "city": "四街道市",
+      "loc": "物井駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/chiba/A1204/A120402/12062871/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメン猪太",
+      "pref": "千葉県",
+      "city": "柏市",
+      "loc": "柏駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/chiba/A1203/A120301/12047425/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "支那そば専門店 へいきち 東金店",
+      "pref": "千葉県",
+      "city": "東金市",
+      "loc": "東金駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/chiba/A1205/A120503/12056615/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "三代目麺処まるは極",
+      "pref": "千葉県",
+      "city": "船橋市",
+      "loc": "京成船橋駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/chiba/A1202/A120201/12025959/",
+      "genre": "ラーメン、つけ麺、餃子"
+    },
+    {
+      "name": "ラーメン かいざん 船橋店",
+      "pref": "千葉県",
+      "city": "船橋市",
+      "loc": "京成船橋駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/chiba/A1202/A120201/12057187/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "こってりらーめん なりたけ 幕張店",
+      "pref": "千葉県",
+      "city": "千葉市花見川区",
+      "loc": "千葉市花見川区",
+      "score": 3.54,
+      "url": "https://tabelog.com/chiba/A1201/A120102/12039013/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "八幡だんちょうてー",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "本八幡駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12000981/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "松戸富田麺桜 テラスモール松戸店",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "松戸市",
+      "score": 3.55,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12047953/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "千葉房総 麺のマルタイ",
+      "pref": "千葉県",
+      "city": "木更津市",
+      "loc": "木更津市",
+      "score": 3.54,
+      "url": "https://tabelog.com/chiba/A1206/A120602/12038568/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "俺の生きる道 柏店",
+      "pref": "千葉県",
+      "city": "柏市",
+      "loc": "柏駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/chiba/A1203/A120301/12050329/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "優勝軒",
+      "pref": "千葉県",
+      "city": "柏市",
+      "loc": "柏市",
+      "score": 3.54,
+      "url": "https://tabelog.com/chiba/A1203/A120301/12006678/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "魔乃巣",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "松戸駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12025739/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "らーめん超ひがし 皐月",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "幸谷駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12023822/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "らぁ麺 ひなた",
+      "pref": "千葉県",
+      "city": "市原市",
+      "loc": "市原市",
+      "score": 3.54,
+      "url": "https://tabelog.com/chiba/A1206/A120601/12038327/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメン 花屋",
+      "pref": "千葉県",
+      "city": "君津市",
+      "loc": "君津市",
+      "score": 3.54,
+      "url": "https://tabelog.com/chiba/A1206/A120603/12055960/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "横浜らーめん寿三家",
+      "pref": "千葉県",
+      "city": "我孫子市",
+      "loc": "我孫子市",
+      "score": 3.54,
+      "url": "https://tabelog.com/chiba/A1203/A120304/12046971/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺の輪",
+      "pref": "千葉県",
+      "city": "市原市",
+      "loc": "市原市",
+      "score": 3.54,
+      "url": "https://tabelog.com/chiba/A1206/A120601/12064547/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ニューラーメンショップ大光",
+      "pref": "千葉県",
+      "city": "八千代市",
+      "loc": "八千代市",
+      "score": 3.54,
+      "url": "https://tabelog.com/chiba/A1202/A120204/12060718/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "つけ麺 石ばし",
+      "pref": "千葉県",
+      "city": "千葉市中央区",
+      "loc": "蘇我駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/chiba/A1201/A120101/12006323/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "元祖 肉玉そば 越智",
+      "pref": "千葉県",
+      "city": "八街市",
+      "loc": "八街市",
+      "score": 3.54,
+      "url": "https://tabelog.com/chiba/A1204/A120403/12049788/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "家系ラーメン王道家直伝 との丸家 八千代店",
+      "pref": "千葉県",
+      "city": "八千代市",
+      "loc": "勝田台駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/chiba/A1202/A120204/12060176/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ド豚骨 貫",
+      "pref": "千葉県",
+      "city": "船橋市",
+      "loc": "船橋競馬場駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/chiba/A1202/A120201/12046183/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "どろそば屋 ひろし",
+      "pref": "千葉県",
+      "city": "習志野市",
+      "loc": "京成大久保駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/chiba/A1202/A120204/12027110/",
+      "genre": "ラーメン、つけ麺、餃子"
+    },
+    {
+      "name": "にかいや",
+      "pref": "千葉県",
+      "city": "柏市",
+      "loc": "柏市",
+      "score": 3.54,
+      "url": "https://tabelog.com/chiba/A1203/A120301/12004068/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "ちばから 穴川店",
+      "pref": "千葉県",
+      "city": "千葉市稲毛区",
+      "loc": "スポーツセンター駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/chiba/A1201/A120104/12062733/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "お食事処 やちよ",
+      "pref": "千葉県",
+      "city": "長生郡長南町",
+      "loc": "長生郡長南町",
+      "score": 3.53,
+      "url": "https://tabelog.com/chiba/A1205/A120504/12026939/",
+      "genre": "ラーメン、食堂"
+    },
+    {
+      "name": "鶏の骨",
+      "pref": "千葉県",
+      "city": "成田市",
+      "loc": "成田駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/chiba/A1204/A120401/12006945/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "雷 千葉駅前店",
+      "pref": "千葉県",
+      "city": "千葉市中央区",
+      "loc": "京成千葉駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/chiba/A1201/A120101/12048797/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "らぁめん もののこころ 東松戸店",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "東松戸駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12045310/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "木更津 丿貫",
+      "pref": "千葉県",
+      "city": "木更津市",
+      "loc": "木更津市",
+      "score": 3.52,
+      "url": "https://tabelog.com/chiba/A1206/A120603/12047338/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らーめん 和田屋",
+      "pref": "千葉県",
+      "city": "船橋市",
+      "loc": "津田沼駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/chiba/A1202/A120204/12058023/",
+      "genre": "ラーメン、つけ麺、油そば・まぜそば"
+    },
+    {
+      "name": "支那そばふなとり",
+      "pref": "千葉県",
+      "city": "柏市",
+      "loc": "柏市",
+      "score": 3.52,
+      "url": "https://tabelog.com/chiba/A1203/A120301/12009773/",
+      "genre": "ラーメン、中華料理、餃子"
+    },
+    {
+      "name": "麺処しろ",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "市川駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12043653/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "彩蓮",
+      "pref": "千葉県",
+      "city": "千葉市中央区",
+      "loc": "大森台駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/chiba/A1201/A120101/12035932/",
+      "genre": "ラーメン、餃子、中華料理"
+    },
+    {
+      "name": "ケンラボ",
+      "pref": "千葉県",
+      "city": "流山市",
+      "loc": "南流山駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/chiba/A1203/A120305/12047881/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "海老そば まるは 船橋店",
+      "pref": "千葉県",
+      "city": "船橋市",
+      "loc": "京成船橋駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1202/A120201/12033819/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "本気の焼豚 プルプル食堂",
+      "pref": "千葉県",
+      "city": "浦安市",
+      "loc": "浦安市",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1202/A120203/12037703/",
+      "genre": "ラーメン、油そば・まぜそば、豚丼"
+    },
+    {
+      "name": "麺屋 空",
+      "pref": "千葉県",
+      "city": "流山市",
+      "loc": "南流山駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1203/A120305/12003843/",
+      "genre": "ラーメン、つけ麺、居酒屋"
+    },
+    {
+      "name": "武蔵家 千葉本店",
+      "pref": "千葉県",
+      "city": "千葉市中央区",
+      "loc": "東千葉駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1201/A120101/12000921/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "王道家直系 環家",
+      "pref": "千葉県",
+      "city": "君津市",
+      "loc": "君津市",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1206/A120603/12055985/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "一条流がんこ十一代目",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "行徳駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12000097/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "麺座まねき",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "北松戸駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12005688/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "極濃タンメン イチラク",
+      "pref": "千葉県",
+      "city": "成田市",
+      "loc": "成田市",
+      "score": 3.5,
+      "url": "https://tabelog.com/chiba/A1204/A120401/12056728/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "Ramen126",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "行徳駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12061595/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "MENYA HITENZAKA",
+      "pref": "千葉県",
+      "city": "市原市",
+      "loc": "市原市",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1206/A120601/12062726/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺処 ゆきち",
+      "pref": "千葉県",
+      "city": "船橋市",
+      "loc": "習志野駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1202/A120201/12054830/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメン松野屋",
+      "pref": "千葉県",
+      "city": "勝浦市",
+      "loc": "勝浦市",
+      "score": 3.5,
+      "url": "https://tabelog.com/chiba/A1207/A120701/12017404/",
+      "genre": "ラーメン、つけ麺、中華料理"
+    },
+    {
+      "name": "どてちんⅢ",
+      "pref": "千葉県",
+      "city": "佐倉市",
+      "loc": "東葉勝田台駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/chiba/A1204/A120402/12023083/",
+      "genre": "ラーメン、つけ麺、餃子"
+    },
+    {
+      "name": "中華そば富士鹿",
+      "pref": "千葉県",
+      "city": "印西市",
+      "loc": "印西市",
+      "score": 3.5,
+      "url": "https://tabelog.com/chiba/A1203/A120304/12047439/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺屋 土竜 新浦安",
+      "pref": "千葉県",
+      "city": "浦安市",
+      "loc": "新浦安駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/chiba/A1202/A120203/12049373/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "灼味噌らーめん 八堂八",
+      "pref": "神奈川県",
+      "city": "川崎市高津区",
+      "loc": "溝の口駅",
+      "score": 3.67,
+      "url": "https://tabelog.com/kanagawa/A1405/A140505/14097063/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "自家製麺 麺屋 利八",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "京急川崎駅",
+      "score": 3.66,
+      "url": "https://tabelog.com/kanagawa/A1405/A140501/14054901/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "RAMEN TSUKEMEN YAMATO",
+      "pref": "神奈川県",
+      "city": "大和市",
+      "loc": "中央林間駅",
+      "score": 3.66,
+      "url": "https://tabelog.com/kanagawa/A1407/A140702/14090719/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "DAIKUMA",
+      "pref": "神奈川県",
+      "city": "茅ヶ崎市",
+      "loc": "北茅ケ崎駅",
+      "score": 3.66,
+      "url": "https://tabelog.com/kanagawa/A1404/A140406/14059230/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺屋 BISQ",
+      "pref": "神奈川県",
+      "city": "茅ヶ崎市",
+      "loc": "茅ケ崎駅",
+      "score": 3.65,
+      "url": "https://tabelog.com/kanagawa/A1404/A140406/14093283/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "淡麗拉麺 己巳 野毛本店",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "桜木町駅",
+      "score": 3.63,
+      "url": "https://tabelog.com/kanagawa/A1401/A140102/14080980/",
+      "genre": "ラーメン、つけ麺、油そば・まぜそば"
+    },
+    {
+      "name": "らーめん くぼ田",
+      "pref": "神奈川県",
+      "city": "横浜市旭区",
+      "loc": "鶴ケ峰駅",
+      "score": 3.63,
+      "url": "https://tabelog.com/kanagawa/A1401/A140302/14083931/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "白河中華そば",
+      "pref": "神奈川県",
+      "city": "横浜市都筑区",
+      "loc": "仲町台駅",
+      "score": 3.62,
+      "url": "https://tabelog.com/kanagawa/A1401/A140203/14000172/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "麺処ぐり虎 海老名店",
+      "pref": "神奈川県",
+      "city": "海老名市",
+      "loc": "海老名駅",
+      "score": 3.62,
+      "url": "https://tabelog.com/kanagawa/A1408/A140801/14080920/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "二代目 梅家",
+      "pref": "神奈川県",
+      "city": "厚木市",
+      "loc": "本厚木駅",
+      "score": 3.62,
+      "url": "https://tabelog.com/kanagawa/A1408/A140802/14005880/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "鮨とラーメン うおがしや 鶴屋町店",
+      "pref": "神奈川県",
+      "city": "横浜市神奈川区",
+      "loc": "横浜駅",
+      "score": 3.61,
+      "url": "https://tabelog.com/kanagawa/A1401/A140101/14086212/",
+      "genre": "ラーメン、寿司、海鮮丼"
+    },
+    {
+      "name": "大分ラーメン ヌードルワークス 茅ヶ崎店",
+      "pref": "神奈川県",
+      "city": "茅ヶ崎市",
+      "loc": "茅ケ崎駅",
+      "score": 3.61,
+      "url": "https://tabelog.com/kanagawa/A1404/A140406/14056503/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "自家製麺 てんか",
+      "pref": "神奈川県",
+      "city": "横浜市鶴見区",
+      "loc": "鶴見駅",
+      "score": 3.61,
+      "url": "https://tabelog.com/kanagawa/A1401/A140210/14011130/",
+      "genre": "汁なし担々麺、担々麺、ラーメン"
+    },
+    {
+      "name": "領寿庵",
+      "pref": "神奈川県",
+      "city": "川崎市中原区",
+      "loc": "平間駅",
+      "score": 3.61,
+      "url": "https://tabelog.com/kanagawa/A1405/A140504/14093569/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "自家製麺 はし本",
+      "pref": "神奈川県",
+      "city": "海老名市",
+      "loc": "門沢橋駅",
+      "score": 3.61,
+      "url": "https://tabelog.com/kanagawa/A1408/A140801/14101983/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "メン ヤード ファイト",
+      "pref": "神奈川県",
+      "city": "横浜市神奈川区",
+      "loc": "反町駅",
+      "score": 3.6,
+      "url": "https://tabelog.com/kanagawa/A1401/A140205/14077174/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "鮨とラーメン うおがしや 野毛",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "桜木町駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1401/A140102/14079407/",
+      "genre": "ラーメン、寿司"
+    },
+    {
+      "name": "武蔵家 日吉店",
+      "pref": "神奈川県",
+      "city": "横浜市港北区",
+      "loc": "日吉駅",
+      "score": 3.59,
+      "url": "https://tabelog.com/kanagawa/A1401/A140204/14007923/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "壱発ラーメン 相模原店",
+      "pref": "神奈川県",
+      "city": "相模原市中央区",
+      "loc": "相模原市中央区",
+      "score": 3.57,
+      "url": "https://tabelog.com/kanagawa/A1407/A140701/14002716/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "ラーメン 泪橋",
+      "pref": "神奈川県",
+      "city": "川崎市高津区",
+      "loc": "溝の口駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/kanagawa/A1405/A140505/14053459/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ようすけ 鶏煮亭",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "京急川崎駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/kanagawa/A1405/A140501/14049652/",
+      "genre": "ラーメン、つけ麺、油そば・まぜそば"
+    },
+    {
+      "name": "金八家",
+      "pref": "神奈川県",
+      "city": "横浜市金沢区",
+      "loc": "海の公園南口駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/kanagawa/A1401/A140310/14003477/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "鮨とラーメン うおがしや 本店",
+      "pref": "神奈川県",
+      "city": "横浜市神奈川区",
+      "loc": "神奈川駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/kanagawa/A1401/A140212/14083606/",
+      "genre": "ラーメン、寿司"
+    },
+    {
+      "name": "つけめん 玉",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "川崎市川崎区",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1405/A140502/14013437/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "たんめん専門店 百菜 アトレ川崎店",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "川崎駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1405/A140501/14045417/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメン壱六家 磯子本店",
+      "pref": "神奈川県",
+      "city": "横浜市磯子区",
+      "loc": "磯子駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/kanagawa/A1401/A140308/14000922/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "たかさご家 本店",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "日ノ出町駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/kanagawa/A1401/A140102/14003538/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "武蔵家 菊名店",
+      "pref": "神奈川県",
+      "city": "横浜市港北区",
+      "loc": "菊名駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/kanagawa/A1401/A140205/14056107/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らーめん桃源",
+      "pref": "神奈川県",
+      "city": "横浜市港北区",
+      "loc": "新綱島駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/kanagawa/A1401/A140204/14000092/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "自家製麺 88",
+      "pref": "神奈川県",
+      "city": "川崎市中原区",
+      "loc": "新丸子駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/kanagawa/A1405/A140504/14086787/",
+      "genre": "ラーメン、つけ麺、油そば・まぜそば"
+    },
+    {
+      "name": "らーめん中々",
+      "pref": "神奈川県",
+      "city": "横浜市神奈川区",
+      "loc": "白楽駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/kanagawa/A1401/A140205/14007312/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "ラーメンショップ 椿 希望ヶ丘店",
+      "pref": "神奈川県",
+      "city": "横浜市旭区",
+      "loc": "横浜市旭区",
+      "score": 3.57,
+      "url": "https://tabelog.com/kanagawa/A1401/A140303/14018069/",
+      "genre": "ラーメン、餃子"
+    },
+    {
+      "name": "らーめん HANABI",
+      "pref": "神奈川県",
+      "city": "鎌倉市",
+      "loc": "由比ケ浜駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1404/A140402/14003674/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "Hamano Comugi",
+      "pref": "神奈川県",
+      "city": "横浜市鶴見区",
+      "loc": "京急鶴見駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/kanagawa/A1401/A140210/14097757/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "太尊",
+      "pref": "神奈川県",
+      "city": "相模原市緑区",
+      "loc": "相模原市緑区",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1407/A140701/14003442/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "福朗",
+      "pref": "神奈川県",
+      "city": "高座郡寒川町",
+      "loc": "宮山駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/kanagawa/A1404/A140406/14096628/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "龍上海 横浜店",
+      "pref": "神奈川県",
+      "city": "横浜市港北区",
+      "loc": "新横浜駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1401/A140206/14003644/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華そば 赤寅",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "京急川崎駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1405/A140501/14089977/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "地獄ラーメン 田中屋",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "阪東橋駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1401/A140306/14011658/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "一二三家",
+      "pref": "神奈川県",
+      "city": "横浜市都筑区",
+      "loc": "鴨居駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1401/A140207/14046323/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "巻き鮨 中華そば うおがしや",
+      "pref": "神奈川県",
+      "city": "横浜市西区",
+      "loc": "みなとみらい駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1401/A140103/14091740/",
+      "genre": "ラーメン、寿司、居酒屋"
+    },
+    {
+      "name": "ヌードルワークス 藤沢店",
+      "pref": "神奈川県",
+      "city": "藤沢市",
+      "loc": "藤沢駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1404/A140404/14071459/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "しんの助",
+      "pref": "神奈川県",
+      "city": "横浜市戸塚区",
+      "loc": "戸塚駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1401/A140305/14000336/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "ジャパニーズヌードルズ 娘娘",
+      "pref": "神奈川県",
+      "city": "伊勢原市",
+      "loc": "伊勢原駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/kanagawa/A1408/A140803/14089023/",
+      "genre": "ラーメン、中華料理"
+    },
+    {
+      "name": "らーめん 喜輪",
+      "pref": "神奈川県",
+      "city": "川崎市中原区",
+      "loc": "新丸子駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1405/A140504/14000831/",
+      "genre": "ラーメン、油そば・まぜそば、餃子"
+    },
+    {
+      "name": "たかさご家 関内店",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "関内駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1401/A140104/14003537/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "塩らー麺 本丸亭 横浜元町店",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "元町・中華街駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1401/A140105/14003638/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "中華蕎麦 時雨 これっとまーれ店",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "桜木町駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1401/A140102/14083057/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "心家",
+      "pref": "神奈川県",
+      "city": "横浜市港北区",
+      "loc": "横浜市港北区",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1401/A140204/14012020/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "R&B",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "関内駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1401/A140104/14021040/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺処 にぼし香 菊名店",
+      "pref": "神奈川県",
+      "city": "横浜市港北区",
+      "loc": "菊名駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1401/A140205/14096770/",
+      "genre": "ラーメン、油そば・まぜそば"
+    },
+    {
+      "name": "一文無",
+      "pref": "神奈川県",
+      "city": "横浜市西区",
+      "loc": "平沼橋駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1401/A140102/14001145/",
+      "genre": "ラーメン、中華料理"
+    },
+    {
+      "name": "丸一",
+      "pref": "神奈川県",
+      "city": "横浜市旭区",
+      "loc": "西谷駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1401/A140302/14011947/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "自家製麺 牡蠣工房 Uguisu",
+      "pref": "神奈川県",
+      "city": "茅ヶ崎市",
+      "loc": "辻堂駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1404/A140404/14090723/",
+      "genre": "ラーメン、油そば・まぜそば"
+    },
+    {
+      "name": "tic,tac",
+      "pref": "神奈川県",
+      "city": "横浜市神奈川区",
+      "loc": "大口駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/kanagawa/A1401/A140211/14041480/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "武蔵家 東名川崎店",
+      "pref": "神奈川県",
+      "city": "川崎市宮前区",
+      "loc": "川崎市宮前区",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1405/A140507/14012657/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "ラーメンショップ 川崎水沢店",
+      "pref": "神奈川県",
+      "city": "川崎市宮前区",
+      "loc": "川崎市宮前区",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1401/A140201/14040623/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺屋 湯や軒",
+      "pref": "神奈川県",
+      "city": "川崎市中原区",
+      "loc": "武蔵新城駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1405/A140504/14003652/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "想",
+      "pref": "神奈川県",
+      "city": "逗子市",
+      "loc": "逗子駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1406/A140602/14057685/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "八龍",
+      "pref": "神奈川県",
+      "city": "横浜市神奈川区",
+      "loc": "反町駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1401/A140205/14000364/",
+      "genre": "ラーメン、餃子"
+    },
+    {
+      "name": "ラーメンショップ練間",
+      "pref": "神奈川県",
+      "city": "相模原市中央区",
+      "loc": "相模原市中央区",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1407/A140701/14010218/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "三憩園",
+      "pref": "神奈川県",
+      "city": "秦野市",
+      "loc": "秦野駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1408/A140804/14014543/",
+      "genre": "ラーメン、食堂、かつ丼"
+    },
+    {
+      "name": "らぁめん 味鶏",
+      "pref": "神奈川県",
+      "city": "横浜市南区",
+      "loc": "井土ケ谷駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/kanagawa/A1401/A140306/14091527/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺や 阿闍梨",
+      "pref": "神奈川県",
+      "city": "秦野市",
+      "loc": "渋沢駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1408/A140804/14006045/",
+      "genre": "ラーメン、餃子"
+    },
+    {
+      "name": "横浜ラーメン てっぺん家",
+      "pref": "神奈川県",
+      "city": "川崎市中原区",
+      "loc": "元住吉駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1405/A140504/14011129/",
+      "genre": "ラーメン、つけ麺、餃子"
+    },
+    {
+      "name": "SHOWTIME Ramen",
+      "pref": "神奈川県",
+      "city": "横須賀市",
+      "loc": "横須賀中央駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1406/A140601/14079175/",
+      "genre": "ラーメン、油そば・まぜそば"
+    },
+    {
+      "name": "ONOMICHI",
+      "pref": "神奈川県",
+      "city": "横浜市保土ケ谷区",
+      "loc": "横浜市保土ケ谷区",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1401/A140301/14003456/",
+      "genre": "ラーメン、餃子"
+    },
+    {
+      "name": "ラーメン 源絆家",
+      "pref": "神奈川県",
+      "city": "厚木市",
+      "loc": "厚木市",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1408/A140802/14069702/",
+      "genre": "ラーメン、餃子"
+    },
+    {
+      "name": "酔亭",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "山手駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1401/A140106/14003571/",
+      "genre": "ラーメン、餃子"
+    },
+    {
+      "name": "博多長浜らーめん 六角堂 淵野辺本店",
+      "pref": "神奈川県",
+      "city": "相模原市中央区",
+      "loc": "淵野辺駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1407/A140701/14004493/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華 タンタンメン本舗 焼肉 きんけ 片倉本店",
+      "pref": "神奈川県",
+      "city": "横浜市神奈川区",
+      "loc": "片倉町駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1401/A140209/14024832/",
+      "genre": "ラーメン、焼肉、中華料理"
+    },
+    {
+      "name": "豚骨醤油 鈴之木",
+      "pref": "神奈川県",
+      "city": "横浜市金沢区",
+      "loc": "追浜駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1401/A140310/14090841/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らぁ麺 飛翠",
+      "pref": "神奈川県",
+      "city": "逗子市",
+      "loc": "逗子・葉山駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1406/A140602/14095681/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "MARU喜",
+      "pref": "神奈川県",
+      "city": "藤沢市",
+      "loc": "藤沢市",
+      "score": 3.52,
+      "url": "https://tabelog.com/kanagawa/A1404/A140404/14088527/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "濃厚煮干しそば 麺匠 濱星 溝の口店",
+      "pref": "神奈川県",
+      "city": "川崎市高津区",
+      "loc": "溝の口駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1405/A140505/14064603/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "RAMEN FACTORY TORISETSU",
+      "pref": "神奈川県",
+      "city": "川崎市麻生区",
+      "loc": "新百合ケ丘駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1405/A140508/14069338/",
+      "genre": "ラーメン、つけ麺、居酒屋"
+    },
+    {
+      "name": "札幌ラーメン こぐま",
+      "pref": "神奈川県",
+      "city": "藤沢市",
+      "loc": "藤沢駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1404/A140404/14000852/",
+      "genre": "ラーメン、餃子"
+    },
+    {
+      "name": "ココロ",
+      "pref": "神奈川県",
+      "city": "鎌倉市",
+      "loc": "大船駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1404/A140401/14031726/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "おーくら家",
+      "pref": "神奈川県",
+      "city": "横浜市神奈川区",
+      "loc": "京急東神奈川駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1401/A140212/14003449/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "麺屋 海心",
+      "pref": "神奈川県",
+      "city": "藤沢市",
+      "loc": "辻堂駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1404/A140404/14059402/",
+      "genre": "ラーメン、つけ麺、中華料理"
+    },
+    {
+      "name": "ラーメン ゼンゼン",
+      "pref": "神奈川県",
+      "city": "川崎市高津区",
+      "loc": "武蔵新城駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1405/A140505/14073182/",
+      "genre": "ラーメン、油そば・まぜそば、つけ麺"
+    },
+    {
+      "name": "さかなとブタで幸なった。",
+      "pref": "神奈川県",
+      "city": "川崎市中原区",
+      "loc": "武蔵新城駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1405/A140504/14075424/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "麺や 晴",
+      "pref": "神奈川県",
+      "city": "平塚市",
+      "loc": "平塚駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1404/A140407/14067151/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "わだラーメン",
+      "pref": "神奈川県",
+      "city": "伊勢原市",
+      "loc": "伊勢原市",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1408/A140803/14005024/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメン 竜家",
+      "pref": "神奈川県",
+      "city": "高座郡寒川町",
+      "loc": "寒川駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1404/A140406/14029626/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "イチノリ",
+      "pref": "神奈川県",
+      "city": "茅ヶ崎市",
+      "loc": "茅ヶ崎市",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1404/A140406/14081292/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "貝だし地鶏中華そば あん藤えのしま",
+      "pref": "神奈川県",
+      "city": "藤沢市",
+      "loc": "片瀬江ノ島駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1404/A140403/14080147/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らーめん 小鍛治",
+      "pref": "神奈川県",
+      "city": "横浜市青葉区",
+      "loc": "市が尾駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1401/A140201/14091913/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "麺場飛猿",
+      "pref": "神奈川県",
+      "city": "大和市",
+      "loc": "中央林間駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/kanagawa/A1407/A140702/14101127/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "なんつッ亭 川崎店",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "川崎駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1405/A140501/14003844/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "千家 根岸店",
+      "pref": "神奈川県",
+      "city": "横浜市磯子区",
+      "loc": "根岸駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1401/A140308/14019237/",
+      "genre": "ラーメン、丼、カレー"
+    },
+    {
+      "name": "老麺魂",
+      "pref": "神奈川県",
+      "city": "横浜市都筑区",
+      "loc": "北山田駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1401/A140203/14001663/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "俺の生きる道 関内マリナード地下街店",
+      "pref": "神奈川県",
+      "city": "横浜市中区",
+      "loc": "関内駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1401/A140104/14095523/",
+      "genre": "ラーメン、油そば・まぜそば"
+    },
+    {
+      "name": "味噌ノ頂",
+      "pref": "神奈川県",
+      "city": "相模原市南区",
+      "loc": "相模原市南区",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1407/A140701/14069810/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "味の大西 本店",
+      "pref": "神奈川県",
+      "city": "足柄下郡湯河原町",
+      "loc": "湯河原駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1410/A141002/14003351/",
+      "genre": "ラーメン、かつ丼"
+    },
+    {
+      "name": "らーめん飛粋 上大岡店",
+      "pref": "神奈川県",
+      "city": "横浜市港南区",
+      "loc": "上大岡駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1401/A140307/14103702/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "NIBOSHIST",
+      "pref": "神奈川県",
+      "city": "小田原市",
+      "loc": "小田原駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1409/A140901/14096787/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "トーキョー ベイ フィッシャーマンズ ヌードル 茅ヶ崎店",
+      "pref": "神奈川県",
+      "city": "茅ヶ崎市",
+      "loc": "茅ケ崎駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1404/A140406/14082986/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "RAMEN とりが",
+      "pref": "神奈川県",
+      "city": "川崎市川崎区",
+      "loc": "港町駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/kanagawa/A1405/A140502/14092047/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "珍達そば 団子坂店",
+      "pref": "埼玉県",
+      "city": "秩父市",
+      "loc": "御花畑駅",
+      "score": 3.66,
+      "url": "https://tabelog.com/saitama/A1107/A110701/11019343/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺場 もっけい",
+      "pref": "埼玉県",
+      "city": "久喜市",
+      "loc": "久喜市",
+      "score": 3.58,
+      "url": "https://tabelog.com/saitama/A1104/A110402/11003944/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "スタミナラーメン 娘娘 上尾店",
+      "pref": "埼玉県",
+      "city": "上尾市",
+      "loc": "上尾市",
+      "score": 3.58,
+      "url": "https://tabelog.com/saitama/A1104/A110401/11005342/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺ダイニング ナンバーナイン 09",
+      "pref": "埼玉県",
+      "city": "草加市",
+      "loc": "草加駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/saitama/A1102/A110203/11033771/",
+      "genre": "ラーメン、つけ麺、油そば・まぜそば"
+    },
+    {
+      "name": "中華そば 輝羅",
+      "pref": "埼玉県",
+      "city": "久喜市",
+      "loc": "久喜市",
+      "score": 3.58,
+      "url": "https://tabelog.com/saitama/A1104/A110402/11033545/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "狼煙 大宮店",
+      "pref": "埼玉県",
+      "city": "さいたま市大宮区",
+      "loc": "大宮駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/saitama/A1101/A110101/11044208/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "支那そば心麺",
+      "pref": "埼玉県",
+      "city": "北本市",
+      "loc": "北本駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/saitama/A1104/A110401/11000162/",
+      "genre": "ラーメン、日本酒バー"
+    },
+    {
+      "name": "中華そば 須紗",
+      "pref": "埼玉県",
+      "city": "三郷市",
+      "loc": "三郷市",
+      "score": 3.57,
+      "url": "https://tabelog.com/saitama/A1102/A110205/11059446/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "麺屋 オリガミ",
+      "pref": "埼玉県",
+      "city": "さいたま市浦和区",
+      "loc": "浦和駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1101/A110102/11033556/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "娘娘 浦和仲町店",
+      "pref": "埼玉県",
+      "city": "さいたま市浦和区",
+      "loc": "浦和駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1101/A110102/11057980/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "大勝軒 しのや",
+      "pref": "埼玉県",
+      "city": "北葛飾郡杉戸町",
+      "loc": "北葛飾郡杉戸町",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1102/A110204/11004670/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "nibo",
+      "pref": "埼玉県",
+      "city": "川越市",
+      "loc": "新河岸駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1103/A110303/11044251/",
+      "genre": "ラーメン、つけ麺、油そば・まぜそば"
+    },
+    {
+      "name": "(仮)麺食堂",
+      "pref": "埼玉県",
+      "city": "さいたま市浦和区",
+      "loc": "浦和駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1101/A110102/11052795/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "煮干中華蕎麦 舞",
+      "pref": "埼玉県",
+      "city": "吉川市",
+      "loc": "吉川駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1102/A110205/11050869/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "讃岐ラーメン 香麦",
+      "pref": "埼玉県",
+      "city": "川越市",
+      "loc": "川越市",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1103/A110303/11053613/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "支那そば くろ田",
+      "pref": "埼玉県",
+      "city": "行田市",
+      "loc": "行田市駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/saitama/A1104/A110403/11061047/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "丸長",
+      "pref": "埼玉県",
+      "city": "さいたま市北区",
+      "loc": "宮原駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/saitama/A1101/A110103/11012019/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "旋",
+      "pref": "埼玉県",
+      "city": "さいたま市浦和区",
+      "loc": "北浦和駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/saitama/A1101/A110102/11060729/",
+      "genre": "ラーメン、つけ麺、油そば・まぜそば"
+    },
+    {
+      "name": "麺匠 むさし坊 武蔵浦和店",
+      "pref": "埼玉県",
+      "city": "さいたま市南区",
+      "loc": "武蔵浦和駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/saitama/A1101/A110102/11000106/",
+      "genre": "ラーメン、つけ麺、担々麺"
+    },
+    {
+      "name": "金狼",
+      "pref": "埼玉県",
+      "city": "春日部市",
+      "loc": "春日部駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/saitama/A1102/A110204/11039812/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "漫々亭",
+      "pref": "埼玉県",
+      "city": "さいたま市西区",
+      "loc": "さいたま市西区",
+      "score": 3.54,
+      "url": "https://tabelog.com/saitama/A1101/A110103/11006775/",
+      "genre": "ラーメン、中華料理"
+    },
+    {
+      "name": "花笑み中華そば かれん",
+      "pref": "埼玉県",
+      "city": "川越市",
+      "loc": "上福岡駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/saitama/A1103/A110302/11043678/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "Trigo",
+      "pref": "埼玉県",
+      "city": "新座市",
+      "loc": "志木駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/saitama/A1103/A110302/11032313/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "東岩槻 大勝軒",
+      "pref": "埼玉県",
+      "city": "さいたま市岩槻区",
+      "loc": "東岩槻駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/saitama/A1101/A110103/11000208/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ガンジャ ラーメン 菖蒲PA店",
+      "pref": "埼玉県",
+      "city": "久喜市",
+      "loc": "久喜市",
+      "score": 3.52,
+      "url": "https://tabelog.com/saitama/A1104/A110402/11040334/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "鶏口",
+      "pref": "埼玉県",
+      "city": "ふじみ野市",
+      "loc": "上福岡駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/saitama/A1103/A110302/11036718/",
+      "genre": "ラーメン、油そば・まぜそば"
+    },
+    {
+      "name": "麺．SUZUKi",
+      "pref": "埼玉県",
+      "city": "入間市",
+      "loc": "武蔵藤沢駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/saitama/A1106/A110602/11040799/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "東武らーめん",
+      "pref": "埼玉県",
+      "city": "春日部市",
+      "loc": "春日部駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/saitama/A1102/A110204/11006040/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "ボディブロー",
+      "pref": "埼玉県",
+      "city": "越谷市",
+      "loc": "越谷市",
+      "score": 3.51,
+      "url": "https://tabelog.com/saitama/A1102/A110203/11051575/",
+      "genre": "ラーメン、油そば・まぜそば"
+    },
+    {
+      "name": "小半",
+      "pref": "埼玉県",
+      "city": "蕨市",
+      "loc": "蕨駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/saitama/A1102/A110202/11029734/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "寺カフェ 中華そば水加美",
+      "pref": "埼玉県",
+      "city": "北葛飾郡松伏町",
+      "loc": "北葛飾郡松伏町",
+      "score": 3.51,
+      "url": "https://tabelog.com/saitama/A1102/A110205/11041023/",
+      "genre": "ラーメン、カフェ"
+    },
+    {
+      "name": "らーめん 梵's 埼大前本店",
+      "pref": "埼玉県",
+      "city": "さいたま市桜区",
+      "loc": "さいたま市桜区",
+      "score": 3.51,
+      "url": "https://tabelog.com/saitama/A1101/A110101/11054208/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "自家製麺 NO11",
+      "pref": "埼玉県",
+      "city": "草加市",
+      "loc": "谷塚駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/saitama/A1102/A110203/11066352/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ニューラーメンショップ 主水",
+      "pref": "埼玉県",
+      "city": "久喜市",
+      "loc": "久喜市",
+      "score": 3.5,
+      "url": "https://tabelog.com/saitama/A1104/A110402/11006672/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "RAMEN 凹 KUBO",
+      "pref": "埼玉県",
+      "city": "入間市",
+      "loc": "入間市",
+      "score": 3.5,
+      "url": "https://tabelog.com/saitama/A1106/A110602/11067308/",
+      "genre": "ラーメン、つけ麺、汁なし担々麺"
+    },
+    {
+      "name": "ラーメンかいざん",
+      "pref": "千葉県",
+      "city": "習志野市",
+      "loc": "東船橋駅",
+      "score": 3.66,
+      "url": "https://tabelog.com/chiba/A1202/A120204/12006321/",
+      "genre": "ラーメン、つけ麺、餃子"
+    },
+    {
+      "name": "らあめん クローバー",
+      "pref": "千葉県",
+      "city": "成田市",
+      "loc": "京成成田駅",
+      "score": 3.65,
+      "url": "https://tabelog.com/chiba/A1204/A120401/12024179/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "こってりらーめん誉",
+      "pref": "千葉県",
+      "city": "柏市",
+      "loc": "柏駅",
+      "score": 3.64,
+      "url": "https://tabelog.com/chiba/A1203/A120301/12000587/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "中華蕎麦 萌芽",
+      "pref": "千葉県",
+      "city": "柏市",
+      "loc": "北柏駅",
+      "score": 3.64,
+      "url": "https://tabelog.com/chiba/A1203/A120301/12048286/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺屋真星",
+      "pref": "千葉県",
+      "city": "浦安市",
+      "loc": "浦安駅",
+      "score": 3.63,
+      "url": "https://tabelog.com/chiba/A1202/A120203/12048417/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "梅乃家",
+      "pref": "千葉県",
+      "city": "富津市",
+      "loc": "富津市",
+      "score": 3.63,
+      "url": "https://tabelog.com/chiba/A1206/A120603/12000453/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "二九八家 いわせ",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "市川市",
+      "score": 3.63,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12041492/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "ラーメン 天一",
+      "pref": "千葉県",
+      "city": "市原市",
+      "loc": "姉ケ崎駅",
+      "score": 3.62,
+      "url": "https://tabelog.com/chiba/A1206/A120601/12001627/",
+      "genre": "ラーメン、餃子"
+    },
+    {
+      "name": "栄昇らーめん",
+      "pref": "千葉県",
+      "city": "習志野市",
+      "loc": "京成津田沼駅",
+      "score": 3.62,
+      "url": "https://tabelog.com/chiba/A1202/A120204/12001613/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "菜",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "本八幡駅",
+      "score": 3.61,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12000790/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "大勝",
+      "pref": "千葉県",
+      "city": "柏市",
+      "loc": "柏駅",
+      "score": 3.61,
+      "url": "https://tabelog.com/chiba/A1203/A120301/12042908/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "焼きあご煮干しらぁめん はなかぜ",
+      "pref": "千葉県",
+      "city": "千葉市花見川区",
+      "loc": "新検見川駅",
+      "score": 3.6,
+      "url": "https://tabelog.com/chiba/A1201/A120104/12054365/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "13湯麺",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "元山駅",
+      "score": 3.6,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12027160/",
+      "genre": "ラーメン、ダイニングバー"
+    },
+    {
+      "name": "idouji 我孫子店",
+      "pref": "千葉県",
+      "city": "我孫子市",
+      "loc": "我孫子駅",
+      "score": 3.6,
+      "url": "https://tabelog.com/chiba/A1203/A120304/12061488/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺屋二代目 弘",
+      "pref": "千葉県",
+      "city": "船橋市",
+      "loc": "船橋駅",
+      "score": 3.59,
+      "url": "https://tabelog.com/chiba/A1202/A120201/12035646/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "喜多方食堂 麺や 玄 佐倉分店",
+      "pref": "千葉県",
+      "city": "佐倉市",
+      "loc": "佐倉駅",
+      "score": 3.59,
+      "url": "https://tabelog.com/chiba/A1204/A120402/12034286/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "諭吉そば",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "松戸駅",
+      "score": 3.59,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12047652/",
+      "genre": "ラーメン、そば、カレー"
+    },
+    {
+      "name": "中華そば れもん",
+      "pref": "千葉県",
+      "city": "柏市",
+      "loc": "柏の葉キャンパス駅",
+      "score": 3.59,
+      "url": "https://tabelog.com/chiba/A1203/A120301/12044511/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らーめん 木尾田",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "本八幡駅",
+      "score": 3.58,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12007375/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "麺屋 青山",
+      "pref": "千葉県",
+      "city": "富里市",
+      "loc": "京成成田駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/chiba/A1204/A120401/12000458/",
+      "genre": "ラーメン、つけ麺、餃子"
+    },
+    {
+      "name": "房総式ラーメン 人力船",
+      "pref": "千葉県",
+      "city": "習志野市",
+      "loc": "京成大久保駅",
+      "score": 3.57,
+      "url": "https://tabelog.com/chiba/A1202/A120204/12041416/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "葫",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "行徳駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12000100/",
+      "genre": "ラーメン、つけ麺、居酒屋"
+    },
+    {
+      "name": "美春",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "松戸新田駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12000081/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "長浜ラーメン フクフク",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "松戸駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12000515/",
+      "genre": "ラーメン、居酒屋"
+    },
+    {
+      "name": "中華そば 金ちゃん ビヨンド店",
+      "pref": "千葉県",
+      "city": "八千代市",
+      "loc": "勝田台駅",
+      "score": 3.56,
+      "url": "https://tabelog.com/chiba/A1202/A120204/12046333/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "嘉祥",
+      "pref": "千葉県",
+      "city": "船橋市",
+      "loc": "西船橋駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/chiba/A1202/A120201/12037017/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "中華そば鷸",
+      "pref": "千葉県",
+      "city": "茂原市",
+      "loc": "茂原駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/chiba/A1205/A120504/12038732/",
+      "genre": "ラーメン、油そば・まぜそば、餃子"
+    },
+    {
+      "name": "兎に角 柏店",
+      "pref": "千葉県",
+      "city": "柏市",
+      "loc": "柏駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/chiba/A1203/A120301/12059546/",
+      "genre": "ラーメン、つけ麺、油そば・まぜそば"
+    },
+    {
+      "name": "麺道 ゲンテン",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "新松戸駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12004718/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "中華そば 志の田",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "みのり台駅",
+      "score": 3.55,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12004345/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "2番ライト 煮干男",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "松戸市",
+      "score": 3.55,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12057179/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "煮干らー麺 カネショウ 四街道",
+      "pref": "千葉県",
+      "city": "四街道市",
+      "loc": "四街道市",
+      "score": 3.54,
+      "url": "https://tabelog.com/chiba/A1204/A120402/12039059/",
+      "genre": "ラーメン、つけ麺、餃子"
+    },
+    {
+      "name": "ラーメンショップ 椿 酒々井SP前店",
+      "pref": "千葉県",
+      "city": "印旛郡酒々井町",
+      "loc": "印旛郡酒々井町",
+      "score": 3.54,
+      "url": "https://tabelog.com/chiba/A1204/A120402/12047118/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "佐野らーめん 麺屋 翔稀",
+      "pref": "千葉県",
+      "city": "柏市",
+      "loc": "柏市",
+      "score": 3.54,
+      "url": "https://tabelog.com/chiba/A1203/A120301/12043919/",
+      "genre": "ラーメン、餃子、からあげ"
+    },
+    {
+      "name": "麺屋 いとう",
+      "pref": "千葉県",
+      "city": "匝瑳市",
+      "loc": "八日市場駅",
+      "score": 3.54,
+      "url": "https://tabelog.com/chiba/A1205/A120502/12049880/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "鶏白湯らーめん 叶",
+      "pref": "千葉県",
+      "city": "柏市",
+      "loc": "柏駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/chiba/A1203/A120301/12056774/",
+      "genre": "ラーメン、つけ麺、餃子"
+    },
+    {
+      "name": "ラーメン Sorenari",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "市川駅",
+      "score": 3.53,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12056693/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "らーめん福たけ 桜木本店",
+      "pref": "千葉県",
+      "city": "千葉市若葉区",
+      "loc": "桜木駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/chiba/A1201/A120105/12004927/",
+      "genre": "ラーメン、つけ麺、餃子"
+    },
+    {
+      "name": "必勝軒",
+      "pref": "千葉県",
+      "city": "習志野市",
+      "loc": "津田沼駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/chiba/A1202/A120204/12000158/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "屋台ラーメン とんこつ貴生 松戸本店",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "松戸市",
+      "score": 3.52,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12004892/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "麺屋 金獅子",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "行徳駅",
+      "score": 3.52,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12036074/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "家系ラーメン 上総家",
+      "pref": "千葉県",
+      "city": "市原市",
+      "loc": "市原市",
+      "score": 3.52,
+      "url": "https://tabelog.com/chiba/A1206/A120601/12057993/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "鶏白湯そば 鶏すけ",
+      "pref": "千葉県",
+      "city": "印旛郡酒々井町",
+      "loc": "京成酒々井駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1204/A120402/12053736/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "幸福軒",
+      "pref": "千葉県",
+      "city": "千葉市中央区",
+      "loc": "葭川公園駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1201/A120101/12000142/",
+      "genre": "ラーメン、餃子"
+    },
+    {
+      "name": "中華そば 麦家",
+      "pref": "千葉県",
+      "city": "成田市",
+      "loc": "公津の杜駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1204/A120401/12002449/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "麺処 あみや",
+      "pref": "千葉県",
+      "city": "船橋市",
+      "loc": "東船橋駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1202/A120201/12007708/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "屋台ラーメン とんこつ貴生 稔台店",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "松戸新田駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12012026/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "どさん子娘",
+      "pref": "千葉県",
+      "city": "市川市",
+      "loc": "行徳駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1202/A120202/12000102/",
+      "genre": "ラーメン、食堂"
+    },
+    {
+      "name": "ラーメン富士屋 木更津店",
+      "pref": "千葉県",
+      "city": "木更津市",
+      "loc": "木更津市",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1206/A120602/12000083/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "光の葉",
+      "pref": "千葉県",
+      "city": "市原市",
+      "loc": "市原市",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1206/A120601/12034454/",
+      "genre": "ラーメン、餃子、中華料理"
+    },
+    {
+      "name": "麺ぽーかろぅ",
+      "pref": "千葉県",
+      "city": "柏市",
+      "loc": "南柏駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1203/A120301/12000782/",
+      "genre": "ラーメン、丼"
+    },
+    {
+      "name": "麺屋ひなた",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "北松戸駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12042703/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "NAKAMICHI",
+      "pref": "千葉県",
+      "city": "山武郡九十九里町",
+      "loc": "山武郡九十九里町",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1205/A120503/12059972/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "13湯麺 集",
+      "pref": "千葉県",
+      "city": "鎌ケ谷市",
+      "loc": "鎌ケ谷駅",
+      "score": 3.51,
+      "url": "https://tabelog.com/chiba/A1203/A120303/12061712/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "つけ麺一頂",
+      "pref": "千葉県",
+      "city": "船橋市",
+      "loc": "京成船橋駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/chiba/A1202/A120201/12046209/",
+      "genre": "つけ麺、ラーメン"
+    },
+    {
+      "name": "はらだ",
+      "pref": "千葉県",
+      "city": "勝浦市",
+      "loc": "勝浦市",
+      "score": 3.5,
+      "url": "https://tabelog.com/chiba/A1207/A120701/12000997/",
+      "genre": "ラーメン、つけ麺"
+    },
+    {
+      "name": "長洲屋",
+      "pref": "千葉県",
+      "city": "千葉市中央区",
+      "loc": "本千葉駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/chiba/A1201/A120101/12004566/",
+      "genre": "ラーメン、中華料理、食堂"
+    },
+    {
+      "name": "NOODLE・SP・CRAFT",
+      "pref": "千葉県",
+      "city": "市原市",
+      "loc": "市原市",
+      "score": 3.5,
+      "url": "https://tabelog.com/chiba/A1206/A120601/12053859/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "波音食堂",
+      "pref": "千葉県",
+      "city": "館山市",
+      "loc": "館山市",
+      "score": 3.5,
+      "url": "https://tabelog.com/chiba/A1207/A120704/12037167/",
+      "genre": "ラーメン"
+    },
+    {
+      "name": "北海道ラーメン さつほろ",
+      "pref": "千葉県",
+      "city": "松戸市",
+      "loc": "松戸駅",
+      "score": 3.5,
+      "url": "https://tabelog.com/chiba/A1203/A120302/12057487/",
+      "genre": "ラーメン"
+    }
+  ],
+  "pending": [
+    {
+      "name": "LUNAの世界",
+      "pref": "神奈川県",
+      "score": 3.56,
+      "page": 12,
+      "reason": [
+        true,
+        true,
+        3.57,
+        "",
+        "ラーメン"
+      ]
+    },
+    {
+      "name": "麺場 鶏源 黄金町店",
+      "pref": "神奈川県",
+      "score": 3.5,
+      "page": 21,
+      "reason": [
+        true,
+        true,
+        3.5,
+        "",
+        "ラーメン"
+      ]
+    },
+    {
+      "name": "大海軒 毛呂山店",
+      "pref": "埼玉県",
+      "score": 3.57,
+      "page": 7,
+      "reason": [
+        true,
+        true,
+        3.57,
+        "",
+        "ラーメン、つけ麺"
+      ]
+    },
+    {
+      "name": "博多らーめん ひまわり",
+      "pref": "埼玉県",
+      "score": 3.52,
+      "page": 11,
+      "reason": [
+        true,
+        true,
+        3.52,
+        "",
+        "ラーメン"
+      ]
+    },
+    {
+      "name": "トキワ",
+      "pref": "埼玉県",
+      "score": 3.52,
+      "page": 12,
+      "reason": [
+        true,
+        true,
+        3.52,
+        "",
+        "ラーメン、食堂"
+      ]
+    },
+    {
+      "name": "とんこつラーメン44",
+      "pref": "埼玉県",
+      "score": 3.51,
+      "page": 13,
+      "reason": [
+        true,
+        true,
+        3.51,
+        "",
+        "ラーメン"
+      ]
+    },
+    {
+      "name": "中華蕎麦 みやま",
+      "pref": "千葉県",
+      "score": 3.57,
+      "page": 6,
+      "reason": [
+        true,
+        true,
+        3.57,
+        "",
+        "ラーメン、担々麺、餃子"
+      ]
+    },
+    {
+      "name": "大勝軒 てつ",
+      "pref": "千葉県",
+      "score": 3.51,
+      "page": 11,
+      "reason": [
+        true,
+        true,
+        3.51,
+        "",
+        "つけ麺、ラーメン"
+      ]
+    },
+    {
+      "name": "ラーメンショップ 野田店",
+      "pref": "千葉県",
+      "score": 3.5,
+      "page": 12,
+      "reason": [
+        true,
+        true,
+        3.5,
+        "",
+        "ラーメン"
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "name": "らーめん まつや",
+      "score": 3.71,
+      "reason": "掲載保留または点数"
+    },
+    {
+      "name": "担々麺 胡麻",
+      "score": 3.52,
+      "reason": "ジャンル"
+    },
+    {
+      "name": "芳醇煮干 麺屋 樹",
+      "score": 3.46,
+      "reason": "掲載保留または点数"
+    }
+  ]
+}
