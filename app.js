@@ -144,10 +144,10 @@ function matchFilter(s){
 function catalogue(byRank=false){
  let deck=byRank?state.list.map(v=>v.s):stores;
  openDialog(byRank?'いまの候補':'お店図鑑','<input type="search" id="find" placeholder="店名・駅名・市区町村で検索" aria-label="お店を検索">'+filters()+'<div class="record"><span id="shown"></span><label><input type="checkbox" id="only">発見済のみ</label></div><div class="list"></div><p class="small">味は看板メニューの一例です。掲載時と現在の営業内容が異なる場合があります。</p>');
- const clean=s=>s.normalize('NFKC').toLowerCase().replace(/\s/g,'').replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
+ const clean=normalizeShopName;
  function update(){
   const query=clean($('#find').value);
-  const matches=deck.filter(s=>matchFilter(s)&&(!$('#only').checked||won.has(s.id))&&clean(s.name+(s.alias||'')+s.city+s.loc+s.pref+s.t.join('')).includes(query));
+  const matches=deck.filter(s=>matchFilter(s)&&(!$('#only').checked||won.has(s.id))&&[s.name,s.alias||'',s.city,s.loc,s.pref,...s.t].some(value=>clean(value).includes(query)));
   $('#shown').innerHTML=matches.length+'店　<b>発見済 '+won.size+' / '+stores.length+'</b>';
   $('.list').innerHTML=matches.map(s=>'<details data-shop="'+s.id+'"><summary>'+encode(s.name)+'<span>'+(won.has(s.id)?'★ 発見済　':'')+encode(s.loc)+' ・ '+s.g+' ・ '+(s.top?'TOP5000':'百名店')+'</span></summary><div></div></details>').join('')||'<p>該当するお店がありません。</p>';
   $('.list').scrollTop=0

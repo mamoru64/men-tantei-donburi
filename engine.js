@@ -131,134 +131,110 @@ broadClues.forEach(([msg,tags,both],i)=>{
  q.fields=fields;q.both=both;
 })
 const geographic=k=>['pref','area','city','station'].includes(k);
+// Search spelling variants consistently across the catalogue.
+function normalizeShopName(value){
+ return String(value??'').normalize('NFKC').toLowerCase()
+  .replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-96))
+  .replace(/[\s\p{P}\p{S}ー]/gu,'');
+}
 function rank(history,excluded=[],pool=stores){
  let list=pool.filter(s=>!excluded.includes(s.id)).map(s=>({s,score:0}));
+ // Keep certain answers as constraints. If answers conflict, retain the last
+ // nonempty set so the player can use Back to correct the conflicting answer.
+ for(const {id,a} of history){
+  const q=bank.get(id);
+  if(!q||Math.abs(a)!==2)continue;
+  if(geographic(q.kind)||q.kind==='secret'||q.kind==='genre'&&a>0){
+   const valid=list.filter(v=>q.hit.has(v.s.id)===(a>0));
+   if(valid.length)list=valid;
+  }
+ }
  for(const {id,a} of history){
   const q=bank.get(id);
   if(!q||!a)continue;
-  if(Math.abs(a)===2&&(geographic(q.kind)||q.kind==='genre'&&a>0)){
-    const valid=list.filter(v=>q.hit.has(v.s.id)===(a>0));
-    if(valid.length)list=valid;
-  }
-  let w=(Math.abs(a)===2?1:.38)*Math.sign(a)*q.power;
-  for(const v of list)if(q.hit.has(v.s.id))v.score+=w;else if(q.kind==='rail'&&!v.s.loc.endsWith('駅'))v.score+=w*.28;
+  const w=(Math.abs(a)===2?1:.38)*Math.sign(a)*q.power;
+  for(const v of list)if(q.hit.has(v.s.id))v.score+=w;
  }
  list.sort((a,b)=>b.score-a.score||a.s.id-b.s.id);
+ if(!list.length)return list;
+ // Avoid making one candidate appear certain just because many weak clues agree.
  let total=0;
- for(let v of list){v.w=Math.exp(v.score-list[0].score);total+=v.w}
- for(let v of list)v.w/=total;
+ for(const v of list){v.w=Math.exp((v.score-list[0].score)/1.35);total+=v.w}
+ for(const v of list)v.w/=total;
  return list;
 }
 function next(history,excluded=[],pool=stores,start=0){
- const list=rank(history,excluded,pool),lead=list[0],s=lead.s;
- const n=history.length,round=n-start,seen=new Map(history.map(h=>[h.id,h.a]));
- const has=id=>seen.has(id), yes=id=>seen.get(id)>0;
- const answered=history.filter(x=>x.a).length;
- const recent=history.slice(-2).map(x=>bank.get(x.id).kind);
- const kindCount=k=>history.filter(x=>bank.get(x.id)?.kind===k).length;
- const awardHint=list.some(v=>v.s.top)&&list.some(v=>!v.s.top)?'hundred':s.new?'first':'prev';
+ const list=rank(history,excluded,pool);
+ if(!list.length)return {list,done:true,uncertain:true};
+ const lead=list[0],s=lead.s,n=history.length,round=n-start;
+ const seen=new Map(history.map(h=>[h.id,h.a]));
+ const has=id=>seen.has(id);
+ const count=k=>history.filter(h=>bank.get(h.id)?.kind===k).length;
+ const recent=history.slice(-2).map(h=>bank.get(h.id)?.kind);
+ const answered=history.filter(h=>h.a).length;
  const limit=start?5:20;
- const secret='secret'+s.id, city='city'+s.city,station='st'+s.loc;
- const solid=yes(secret)||yes(station)||yes(city)||yes('try'+s.id);
- const strong=lead.w>.7 && solid && has(secret);
- if(round>=limit||(round>=(start?3:10)&&strong&&answered>=3)){
-  return {list,done:true,uncertain:answered<2||lead.w<.15};
+ const exact=history.some(h=>h.a===2&&h.id==='secret'+s.id);
+ if(round>=limit||exact||(round>=(start?3:10)&&lead.w>.76&&count('secret')>0&&answered>=3)){
+  return {list,done:true,uncertain:!exact&&(answered<2||lead.w<.15)};
  }
- function use(id){return {list,q:bank.get(id)}}
- const fixedArea=pool.every(x=>x.pref===pool[0].pref);
- if(!fixedArea){
- if(!start&&n===0)return use('pref0');
- if(n===1&&!yes('pref0'))return use('pref1');
- if(n===1&&seen.get('pref0')===2)return use('area0');
- if(n===2&&!yes('pref0')&&!yes('pref1'))return use('pref2');
- if(n===3&&has('pref2')&&!yes('pref2')&&list.some(v=>v.s.pref==='千葉県')&&list.some(v=>v.s.pref!=='千葉県'))return use('pref3');
- }
- const freq=q=>list.reduce((p,x)=>p+(q.hit.has(x.s.id)?x.w:0),0);
- 
- let genreConfirmed=history.some(h=>h.a===2&&bank.get(h.id).kind==='genre');
- function best(allowed){
-  let v=-1,pick;
+ const use=id=>({list,q:bank.get(id)});
+ const freq=q=>list.reduce((p,v)=>p+(q.hit.has(v.s.id)?v.w:0),0);
+ const splits=q=>list.some(v=>q.hit.has(v.s.id))&&list.some(v=>!q.hit.has(v.s.id));
+ function best(kinds){
+  let pick,score=-1;
   for(const q of general){
-   if(has(q.id)||!allowed.includes(q.kind))continue;
-   if(q.kind==='genre'&&genreConfirmed)continue;
-   if(q.kind==='wide'&&q.fields.some(f=>has('t'+f)||yes('g'+f)||history.some(h=>bank.get(h.id).fields?.includes(f))))continue;
-   if(q.kind==='tag'&&history.some(h=>{let prev=bank.get(h.id);return prev.fields?.includes(q.id.slice(1))&&(Math.abs(h.a)===2&&(prev.both?h.a>0:h.a<0)||h===history.at(-1))}))continue;
-   if(q.id==='t濃厚'&&has('wide6')||q.id==='wide6'&&has('t濃厚'))continue;
-   if(q.kind==='area'&&kindCount('area')>=2)continue;
-   if(q.kind==='rail'&&kindCount('area')&&n<6)continue;
-   if(q.kind==='tag'&&yes('g'+q.id.slice(1)))continue;
-   if(q.id==='t細麺'&&yes('t太麺')||q.id==='t太麺'&&yes('t細麺'))continue;
-   if(q.id==='t味噌'&&s.g==='味噌')continue;
-   if(q.kind==='area'&&[0,1,2].some(i=>q.id==='area'+i&&seen.get('pref'+i)<0))continue;
+   if(has(q.id)||!kinds.includes(q.kind)||!splits(q))continue;
+   // Never ask about a region already ruled out or fully confirmed.
    const p=freq(q);
-   if(p<.000001||p>.9999999)continue;
-   let score=4*p*(1-p)*q.priority;
-   if(q.kind==='area'&&recent.includes('area'))score*=.33;
-   if(q.kind==='tag'&&recent.every(t=>t==='tag')&&recent.length===2)score*=.5;
-   if(q.kind==='name'&&kindCount('name')>0)score*=.6;
-   if(q.kind==='name'&&recent.includes('name'))score*=.1;
-   if(q.kind==='genre'&&recent.includes('genre'))score*=.3;
-   if(score>v){pick=q;v=score}
+   if(p<.000001||p>.999999)continue;
+   if(q.kind==='genre'&&history.some(h=>h.a===2&&bank.get(h.id)?.kind==='genre'))continue;
+   if(q.kind==='wide'&&q.fields.some(f=>has('t'+f)||seen.get('g'+f)>0||
+      history.some(h=>bank.get(h.id)?.fields?.includes(f))))continue;
+   if(q.kind==='tag'&&history.some(h=>bank.get(h.id)?.fields?.includes(q.id.slice(1))))continue;
+   if(q.kind==='tag'&&seen.get('g'+q.id.slice(1))>0)continue;
+   if(q.kind==='area'&&count('area')>=3)continue;
+   if(q.kind==='rail'&&count('rail')>=1)continue;
+   if(q.kind==='name'&&count('name')>=3)continue;
+   let value=4*p*(1-p)*q.priority;
+   if(q.kind==='area'&&recent.includes('area'))value*=.35;
+   if(q.kind==='name'&&recent.includes('name'))value*=.2;
+   if(q.kind==='genre'&&recent.includes('genre'))value*=.35;
+   if(q.kind==='tag'&&recent.every(k=>k==='tag')&&recent.length===2)value*=.55;
+   if(value>score){score=value;pick=q}
   }
   return pick;
  }
- if(n===4&&!start&&!kindCount('award')&&freq(bank.get('hundred'))>.08&&freq(bank.get('hundred'))<.92)return use('hundred');
- if(n<4&&!fixedArea){
-  if(!has('t濃厚'))return use('t濃厚');
-  let broad=best(['genre','wide']);if(broad)return use(broad.id);
+ // The first questions establish the prefecture using only remaining shops.
+ if(!start&&n<4&&new Set(list.map(v=>v.s.pref)).size>1){
+  if(n===0&&bank.has('pref0')&&splits(bank.get('pref0')))return use('pref0');
+  const q=best(['pref']);if(q)return use(q.id);
  }
- // Split closely related branches by places that are still possible.
- if(n>=5 && kindCount('area')<4 && !recent.includes('area') &&
-    list.filter(v=>v.w>.025&&v.s.g===s.g).length>=3 && lead.w<.48){
-   const weights=new Map();
-   for(const {s:x,w} of list)weights.set(x.city,(weights.get(x.city)||0)+w);
-   const places=[...weights].filter(([,w])=>w>.035).sort((a,b)=>b[1]-a[1]);
-   if(places.length>=3&&places[0][1]<.48){
-     const subset=[];let sum=0;
-     for(const [city,w] of places){
-       if(subset.length>=4||sum>=.43)break;
-       if(sum+w<=.65){subset.push(city);sum+=w}
-     }
-     const key='group:'+subset.slice().sort().join('/');
-     if(subset.length>=2&&sum>.15&&!has(key)){
-       if(!bank.has(key))bank.set(key,{id:key,kind:'area',text:'この中にお店のある場所はある？\n'+subset.join('・'),hit:new Set(stores.filter(x=>subset.includes(x.city)).map(x=>x.id)),power:4.2});
-       return use(key)
-     }
-   }
+ if(!start&&n<4){
+  const q=best(['genre','wide','tag']);if(q)return use(q.id);
  }
- const late=(start||n>=7);
- const tries=history.slice(start).filter(h=>h.id.startsWith('secret')).length;
- let extras=[city,station].filter(id=>bank.has(id)&&!has(id)&&list.some(x=>!bank.get(id).hit.has(x.s.id))&&kindCount('station')+kindCount('city')<1);
- if(late){
-  if(!has(station)&&bank.has(station)&&list.length>1&&list.slice(0,4).filter(v=>v.s.g===s.g&&v.s.city===s.city).length>=2&&lead.w>.2&&extras.includes(station))return use(station);
-  if(!has(secret)&&(lead.w>.29||n>=10&&lead.w>.11||start&&round>0||round===limit-1)&&!recent.includes('secret'))return use(secret);
-  if(has(secret)&&seen.get(secret)>=0){
-   if(s.award&&!has('try'+s.id)&&!s.q.includes('TRY'))return use('try'+s.id);
-   if(!kindCount('award')&&!s.q.includes('TRY')&&(s.new||s.prev)&&n<13&&!start)return use(awardHint);
-   if(extras.length)return use(extras.at(-1));
+ const secret='secret'+s.id;
+ // A shop-specific clue is useful once a small set of shops remains.
+ if(!has(secret)&&(lead.w>.40||n>=10&&lead.w>.16||start&&round>0||round===limit-1)
+    &&!recent.includes('secret'))return use(secret);
+ if(exact)return {list,done:true,uncertain:false};
+ if(n>=5&&count('area')<3&&!recent.includes('area')){
+  const q=best(['area']);if(q&&freq(q)>.08&&freq(q)<.92)return use(q.id);
+ }
+ if(n>=7||start){
+  const specific=['city'+s.city,'st'+s.loc].map(id=>bank.get(id))
+   .filter(q=>q&&!has(q.id)&&splits(q)&&freq(q)>.18);
+  if(specific.length&&!recent.some(k=>k==='city'||k==='station')){
+   specific.sort((a,b)=>Math.abs(freq(a)-.5)-Math.abs(freq(b)-.5));
+   return use(specific[0].id);
   }
-  if(!has(secret)&&lead.w>.60&&!tries)return use(secret);
-  if((n>=9||start)&&extras.length&&lead.w>.14&&!recent.some(k=>k==='city'||k==='station'))return use(extras[0]);
-  if(n>=9&&!s.top&&!kindCount('award')&&answered>4&&!start)return use(awardHint);
  }
- if(n>=5&&n<8&&!genreConfirmed&&genres[s.g]&&!has('g'+s.g)&&freq(bank.get('g'+s.g))>.33)return use('g'+s.g);
- if(n>=9&&extras.includes(city)&&freq(bank.get(city))>.4&&!recent.includes('area'))return use(city);
- let options=['tag','genre'];if(kindCount('wide')<4&&!recent.slice(-1).includes('wide'))options.push('wide');
- if(!recent.includes('area')&&kindCount('area')<2)options.push('area');
- if(kindCount('rail')===0&&n>=4&&n<11)options.push('rail');
- if(n>=7&&kindCount('name')<3)options.push('name');
- if((n===6||fixedArea&&n===0)&&kindCount('area')===0&&best(['area','rail']))return use(best(['area','rail']).id);
- let pick=best(options);
- if(pick)return use(pick.id);
- if(extras.length)return use(extras[0]);
- if(!has(secret))return use(secret);
- if(!kindCount('award')&&(!s.top||awardHint==='hundred'))return use(awardHint);
- if(n<10&&!start){
-  let extra=general.find(q=>!has(q.id)&&q.kind==='tag'&&q.hit.has(s.id))||general.find(q=>!has(q.id)&&q.kind==='name');
-  if(extra)return use(extra.id);
- }
- for(let v of list)if(!has('secret'+v.s.id))return use('secret'+v.s.id);
- return {list,done:true,uncertain:!solid};
+ let kinds=['tag','genre','wide'];
+ if(n>=4)kinds.push('rail');
+ if(n>=6)kinds.push('name');
+ const q=best(kinds);if(q)return use(q.id);
+ const fallback=best(['area','pref']);if(fallback)return use(fallback.id);
+ for(const v of list)if(!has('secret'+v.s.id))return use('secret'+v.s.id);
+ return {list,done:true,uncertain:lead.w<.15};
 }
 function broth(history,list,done){
  if(done)return list[0].s.g;
