@@ -1,0 +1,239 @@
+'use strict';
+// Positive numbers support "yes". Uncertain answers carry less weight.
+// No shop is eliminated by a clue, only by a rejected guess.
+const bank=new Map(), general=[];
+function question(id,kind,text,match,power,priority=1,focus=''){
+ const q={id,kind,text,hit:new Set(stores.filter(match).map(s=>s.id)),power,priority,focus};
+ bank.set(id,q);
+ if(!['secret','award','station','city'].includes(kind))general.push(q);
+ return q;
+}
+const prefectures=['東京都','神奈川県','埼玉県'];
+prefectures.forEach((p,i)=>question('pref'+i,'pref','そのお店は、\n'+p+'にある？',s=>s.pref===p,7,1,p));
+function area(id,text,regex,focus){question('area'+id,'area',text,s=>regex.test(s.city),4.2,1,focus)}
+area(0,'都内でも、\n東京23区内にある？',/^[^市]+区$/,'東京23区内');
+area(1,'横浜市内のお店かな？',/^横浜市/,'横浜市内');
+area(2,'大宮や浦和のある、\nさいたま市内のお店？',/^さいたま市/,'さいたま市内');
+area(3,'湘南方面の藤沢・茅ヶ崎・寒川、もしくは小田原・湯河原にある？',/藤沢市|茅ヶ崎市|寒川町|小田原市|湯河原町/,'湘南');
+area(4,'県央の大和・厚木・愛川か、相模原市にある？',/大和市|厚木市|愛川町|相模原市/,'県央');
+area(5,'多摩川を渡れば東京。\n川崎市内にある？',/川崎市/,'川崎市内');
+area(6,'新宿・渋谷・池袋のどれかと同じ区にある？\n（新宿区・渋谷区・豊島区）',/^(新宿区|渋谷区|豊島区)$/,'新宿・渋谷・池袋');
+area(7,'東京の西側、杉並・中野・練馬・世田谷のどこか？',/^(杉並区|中野区|練馬区|世田谷区)$/,'東京の西側');
+area(8,'品川区・大田区・目黒区のどこかに食べに行く？',/^(品川区|大田区|目黒区)$/,'品川区・大田区・目黒区');
+area(9,'浅草や両国のある台東・墨田、または江東・葛飾・荒川・江戸川区？',/^(台東区|墨田区|江東区|葛飾区|荒川区|江戸川区)$/,'下町');
+area(10,'皇居を囲む都心の３区、千代田・中央・港のどこか？',/^(千代田区|中央区|港区)$/,'都心の３区');
+area(11,'杉並区か中野区にある？',/^(杉並区|中野区)$/,'杉並区か中野区');
+area(12,'多摩地区の町田・八王子・日野のどこかにある？',/町田市|八王子市|日野市/,'多摩地区');
+area(13,'横浜駅や中華街と同じ、西区・中区・神奈川区のどこか？',/^横浜市(西|中|神奈川)区/,'横浜駅や中華街');
+area(14,'横浜の北のほう。港北区・鶴見区・青葉区・都筑区・緑区にある？',/^横浜市(港北|鶴見|青葉|都筑|緑)区/,'横浜の北');
+area(15,'埼玉の東側、草加・越谷・春日部・八潮・幸手・久喜・加須のどれか？',/草加市|越谷市|春日部市|八潮市|幸手市|久喜市|加須市/,'埼玉の東側');
+area(16,'埼玉の西側、所沢・入間・飯能・日高・川越・坂戸あたり？',/所沢市|入間市|飯能市|日高市|川越市|坂戸市/,'埼玉の西側');
+area(17,'荒川沿いの川口市・戸田市か、お隣の蕨市にある？',/^(川口市|戸田市|蕨市)$/,'川口市・戸田市');
+area(18,'小江戸の川越か、飛行機の街・所沢にある？',/川越市|所沢市/,'川越');
+area(19,'越谷・草加・八潮の３市に絞ってもよさそう？',/越谷市|草加市|八潮市/,'越谷・草加・八潮');
+area(20,'横浜の中心部、中区か西区にある？',/^横浜市(中|西)区/,'中区か西区');
+area(21,'大宮駅や鉄道博物館のある、大宮区・北区のどちらか？',/^さいたま市(大宮|北)区/,'大宮区・北区');
+const rail=[["小田急江ノ島線","海に向かって走る小田急江ノ島線。最寄り駅はその沿線？","相模大野 南林間 鶴間 大和 桜ケ丘 藤沢 本鵠沼","https://www.odakyu.jp/station/timetables-download.html"],["京王線","新宿から京王八王子へ。京王線の駅が最寄り？","桜上水 上北沢 八幡山 芦花公園 つつじケ丘 柴崎 分倍河原 京王八王子","https://www.keio.co.jp/company/corporate/summary/corporate_manual/pdf/2023/2023_p133_p134.pdf"],["東武スカイツリーライン","草加や春日部を通る東武スカイツリーラインが最寄り路線？","草加 獨協大学前 新越谷 越谷 大袋 武里 一ノ割 春日部","https://www.tobu.co.jp/railway/guide/line/isesaki_line.html/"],["ブルーライン","横浜の地下を走るブルーラインで最寄り駅まで行ける？","中田 戸塚 下永谷 港南中央 上大岡 弘明寺（横浜市営） 吉野町 阪東橋 伊勢佐木長者町 関内 桜木町 横浜 新横浜 センター北 あざみ野","https://www.city.yokohama.lg.jp/city-info/yokohamashi/gaiyo/kiroku/shiseikiroku2023.files/0268_20240214.pdf"],["西武池袋線","池袋と所沢を結ぶ西武池袋線。最寄り駅はその沿線？","池袋 江古田 東久留米 所沢 小手指 狭山ケ丘","https://www.seiburailway.jp/company/youran/file/2025youran.pdf"]];
+for (const [name,text,stations] of rail){
+ const stops=stations.split(' ').map(v=>v+'駅');
+ question('rail'+name,'rail',text,s=>stops.includes(s.loc),2.85,1.32,name);
+}
+const genres={
+ 家系:'海苔をスープに浸して、ご飯を巻きたい！ 家系ラーメンのお店？',
+ 二郎系:'「ニンニク入れますか？」が似合う、二郎系のお店？',
+ 豚骨:'豚骨の白く濁ったスープが看板？（家系・二郎系は除くよ）',
+ 醤油:'看板の一杯といえば、\n王道の醤油ラーメン？',
+ 塩:'最初の一杯に塩ラーメンを推したくなるお店？',
+ 味噌:'寒い日に恋しくなる、\n味噌ラーメンが看板？',
+ つけ麺:'麺をつけ汁にくぐらせる、つけ麺が主役のお店？',
+ 煮干し:'店に入った瞬間から魚の香り。煮干しが主役のお店？',
+ 鶏白湯:'鶏の旨みがぎゅっと詰まった、鶏白湯が看板？',
+ 豚骨魚介:'動物と魚のダブルパンチ。豚骨魚介のラーメンが看板？',
+ 担々麺:'辛さと香りがクセになる、担々麺で有名なお店？'
+};
+for(const [g,text] of Object.entries(genres))question('g'+g,'genre',text,s=>s.g===g,3.1,1.07,g);
+const features=[
+ ['濃厚','スープはどちらかというと、\n濃厚でコクのあるタイプ？',2.5],
+ ['太麺','すするより、噛んで楽しみたい。太麺の印象が強い？',2.25],
+ ['細麺','麺を持ち上げたとき、きれいに揃う細麺が印象的？',1.75],
+ ['魚介','ひと口目から、魚介のだしがしっかり香る？',1.8],
+ ['鶏','スープの決め手のひとつは、鶏の旨み？',1.6],
+ ['豚','スープのコクを支えるのは、豚の骨やお肉？',1.5],
+ ['煮干し','あのほろ苦さがたまらない。煮干しを使った一杯がある？',2.1],
+ ['貝','しじみ、蛤、牡蠣など、貝のだしが得意なお店？',2.4],
+ ['ワンタン','特製にするか、ワンタンにするか。券売機の前で迷うお店？',2.05],
+ ['手打ち','打ったり、揉んだり。手打ちや手揉みの麺が自慢？',2.3],
+ ['自家製麺','製麺までお店で手がける、自家製麺の印象がある？',1.4],
+ ['つけ麺','麺とスープが別々に登場。つけ麺も人気？',1.75],
+ ['汁なし','麺とタレを底から混ぜる、汁なしや油そばも評判？',1.8],
+ ['生姜','食べ進めると体が温まる、生姜がいい仕事をしてる？',1.7],
+ ['辛い','食べると額に汗がにじむような、辛い一杯がある？',1.7],
+ ['丼もの','お腹に余裕がなくても、サイドの丼ものを頼みたくなる？',1.2],
+ ['チャーシュー','厚さや種類、盛り付けで、チャーシューが主役級？',1.2],
+ ['和え玉','替え玉のつもりがもう一品！ 味付きの和え玉が名物？',2.15],
+ ['塩','スープをじっくり味わいたい人に、塩のメニューも人気？',1.7],
+ ['味噌','看板の一杯以外にも、味噌を使ったメニューがある？',1.5]
+];
+for(const [f,t,p] of features)question('t'+f,'tag',t,s=>s.t.includes(f),p,0.87+p*.08,f);
+for(const [id,t,pattern,focus] of [
+ ['abc','看板の店名に、アルファベットが入っている？',/[a-z]/i,'アルファベット'],
+ ['noodle','店名の文字に「麺」か「麵」が隠れてる？',/[麺麵]/,'「麺」'],
+ ['soba','ラーメンなのに、店名には「そば」か「蕎麦」と書いてある？',/そば|蕎麦/,'「そば」'],
+ ['ramen','店名にカタカナで「ラーメン」と入ってる？',/ラ[ー－]メン/,'「ラーメン」'],
+ ['mild','店名にひらがなで「らーめん」や「らぁめん」が入ってる？',/ら[ーぁあ]めん/,'「らーめん」'],
+ ['hira','看板を思い出してみて。店名にひらがなはある？',/[ぁ-ん]/,'ひらがな'],
+ ['branch','本店や支店のように、店名の最後は「店」で終わる？',/店$/,'「店」'],
+ ['home','のれんに「家」の一文字が入るお店？',/家/,'「家」'],
+ ['china','「中華」の２文字が店名に入ってる？',/中華/,'「中華」'],
+ ['jiro','看板に大きく「二郎」と書いてある？',/二郎/,'「二郎」']
+])question('n'+id,'name',t,s=>pattern.test(s.name.normalize('NFKC')),3.25,.86,focus);
+question('first','award','2026年に食べログのラーメン百名店に初選出されたお店？',s=>s.new,2.4,1,'初選出');
+question('prev','award','2025年と2026年、２年続けてラーメン百名店に選ばれた？',s=>s.prev,2,1,'２年続けて');
+for(const s of stores){
+ question('secret'+s.id,'secret',s.q,x=>x===s,8);
+ if(!bank.has('city'+s.city))question('city'+s.city,'city','お店があるのは、\n'+s.city+'かな？',x=>x.city===s.city,5.3,1,s.city);
+ if(s.loc.endsWith('駅')&&!bank.has('st'+s.loc))question('st'+s.loc,'station','食べに行くなら、\n'+s.loc+'で降りると近い？',x=>x.loc===s.loc,5.7,1,s.loc);
+ if(s.award){
+  let [cat,r]=s.award;
+  question('try'+s.id,'award','第26回TRYラーメン大賞で「'+cat+'」の'+r+'位に輝いたお店？',x=>x.award?.[0]===cat&&x.award[1]===r,4.4,1,cat);
+ }
+}
+
+const broadClues=[
+ ['魚の香りを追いかけたくなる、煮干しや貝が印象的な一杯？','煮干し 貝'],
+ ['今日は麺を主役にしたい！ つけ麺や汁なしも選べる？','つけ麺 汁なし'],
+ ['麺を食べ終えても、丼ものや和え玉でもうひと楽しみできる？','丼もの 和え玉'],
+ ['肉好きなら、チャーシューやワンタンを追加したくなるお店？','チャーシュー ワンタン'],
+ ['麺の食感が楽しみ。手打ち麺や太麺の印象がある？','手打ち 太麺'],
+ ['スープに生姜や辛味のアクセントを効かせた一杯もある？','生姜 辛い'],
+ ['湯気の向こうに麺が透けて見えるような、淡麗なスープがある？','淡麗'],
+ ['醤油と塩、どっちを先に食べようか迷うお店？','醤油 塩',true],
+ ['鶏の旨みに魚介のだしを重ねた味が思い浮かぶ？','鶏 魚介',true],
+ ['豚のコクと魚介の香りを、一杯で楽しめる？','豚 魚介',true],
+ ['麺からお店で作っていて、つけ麺でも味わえる？','自家製麺 つけ麺',true],
+ ['白いご飯をお供にしたくなる家系や味噌、豚骨が看板？','家系 味噌 豚骨'],
+ ['細い麺に、透き通ったスープを合わせるイメージ？','細麺 淡麗',true],
+ ['麺をすすると濃いスープがついてくる、濃厚スープと太麺の組み合わせ？','濃厚 太麺',true],
+ ['皮の食感まで楽しめるワンタンや手打ち麺で知られてる？','ワンタン 手打ち']
+];
+broadClues.forEach(([msg,tags,both],i)=>{
+ const fields=tags.split(' ');
+ const q=question('wide'+i,'wide',msg,s=>fields[both?'every':'some'](t=>i===11?s.g===t:s.t.includes(t)),1.85,1.16);
+ q.fields=fields;q.both=both;
+})
+const geographic=k=>['pref','area','city','station'].includes(k);
+function rank(history,excluded=[],pool=stores){
+ let list=pool.filter(s=>!excluded.includes(s.id)).map(s=>({s,score:0}));
+ for(const {id,a} of history){
+  const q=bank.get(id);
+  if(!q||!a)continue;
+  if(Math.abs(a)===2&&(geographic(q.kind)||q.kind==='genre'&&a>0)){
+    const valid=list.filter(v=>q.hit.has(v.s.id)===(a>0));
+    if(valid.length)list=valid;
+  }
+  let w=(Math.abs(a)===2?1:.38)*Math.sign(a)*q.power;
+  for(const v of list)if(q.hit.has(v.s.id))v.score+=w;else if(q.kind==='rail'&&!v.s.loc.endsWith('駅'))v.score+=w*.28;
+ }
+ list.sort((a,b)=>b.score-a.score||a.s.id-b.s.id);
+ let total=0;
+ for(let v of list){v.w=Math.exp(v.score-list[0].score);total+=v.w}
+ for(let v of list)v.w/=total;
+ return list;
+}
+function next(history,excluded=[],pool=stores,start=0){
+ const list=rank(history,excluded,pool),lead=list[0],s=lead.s;
+ const n=history.length,round=n-start,seen=new Map(history.map(h=>[h.id,h.a]));
+ const has=id=>seen.has(id), yes=id=>seen.get(id)>0;
+ const answered=history.filter(x=>x.a).length;
+ const recent=history.slice(-2).map(x=>bank.get(x.id).kind);
+ const kindCount=k=>history.filter(x=>bank.get(x.id)?.kind===k).length;
+ const limit=start?5:20;
+ const secret='secret'+s.id, city='city'+s.city,station='st'+s.loc;
+ const solid=yes(secret)||yes(station)||yes(city)||yes('try'+s.id);
+ const strong=lead.w>.7 && solid && has(secret);
+ if(round>=limit||(round>=(start?3:10)&&strong&&answered>=3)){
+  return {list,done:true,uncertain:answered<2||lead.w<.15};
+ }
+ function use(id){return {list,q:bank.get(id)}}
+ const fixedArea=pool.every(x=>x.pref===pool[0].pref);
+ if(!fixedArea){
+ if(!start&&n===0)return use('pref0');
+ if(n===1&&!yes('pref0'))return use('pref1');
+ if(n===1&&seen.get('pref0')===2)return use('area0');
+ if(n===2&&!yes('pref0')&&!yes('pref1')&&(seen.get('pref0')===0||seen.get('pref1')===0))return use('pref2');
+ }
+ const freq=q=>list.reduce((p,x)=>p+(q.hit.has(x.s.id)?x.w:0),0);
+ 
+ let genreConfirmed=history.some(h=>h.a===2&&bank.get(h.id).kind==='genre');
+ function best(allowed){
+  let v=-1,pick;
+  for(const q of general){
+   if(has(q.id)||!allowed.includes(q.kind))continue;
+   if(q.kind==='genre'&&genreConfirmed)continue;
+   if(q.kind==='wide'&&q.fields.some(f=>has('t'+f)||yes('g'+f)||history.some(h=>bank.get(h.id).fields?.includes(f))))continue;
+   if(q.kind==='tag'&&history.some(h=>{let prev=bank.get(h.id);return prev.fields?.includes(q.id.slice(1))&&(Math.abs(h.a)===2&&(prev.both?h.a>0:h.a<0)||h===history.at(-1))}))continue;
+   if(q.id==='t濃厚'&&has('wide6')||q.id==='wide6'&&has('t濃厚'))continue;
+   if(q.kind==='area'&&kindCount('area')>=1)continue;
+   if(q.kind==='rail'&&kindCount('area')&&n<6)continue;
+   if(q.kind==='tag'&&yes('g'+q.id.slice(1)))continue;
+   if(q.id==='t細麺'&&yes('t太麺')||q.id==='t太麺'&&yes('t細麺'))continue;
+   if(q.id==='t味噌'&&s.g==='味噌')continue;
+   if(q.kind==='area'&&[0,1,2].some(i=>q.id==='area'+i&&seen.get('pref'+i)<0))continue;
+   const p=freq(q);
+   if(p<.000001||p>.9999999)continue;
+   let score=4*p*(1-p)*q.priority;
+   if(q.kind==='area'&&recent.includes('area'))score*=.33;
+   if(q.kind==='tag'&&recent.every(t=>t==='tag')&&recent.length===2)score*=.5;
+   if(q.kind==='name'&&kindCount('name')>0)score*=.6;
+   if(q.kind==='name'&&recent.includes('name'))score*=.1;
+   if(q.kind==='genre'&&recent.includes('genre'))score*=.3;
+   if(score>v){pick=q;v=score}
+  }
+  return pick;
+ }
+ if(n<4&&!fixedArea){
+  if(!has('t濃厚'))return use('t濃厚');
+  let broad=best(['genre','wide']);if(broad)return use(broad.id);
+ }
+ const late=(start||n>=7);
+ const tries=history.slice(start).filter(h=>h.id.startsWith('secret')).length;
+ let extras=[city,station].filter(id=>bank.has(id)&&!has(id)&&list.some(x=>!bank.get(id).hit.has(x.s.id))&&kindCount('station')+kindCount('city')<1);
+ if(late){
+  if(!has(secret)&&(lead.w>.29||n>=10&&lead.w>.11||start&&round>0||round===limit-1)&&!recent.includes('secret'))return use(secret);
+  if(has(secret)&&seen.get(secret)>=0){
+   if(s.award&&!has('try'+s.id)&&!s.q.includes('TRY'))return use('try'+s.id);
+   if(!kindCount('award')&&!s.q.includes('TRY')&&(s.new||s.prev)&&n<13&&!start)return use(s.new?'first':'prev');
+   if(extras.length)return use(extras.at(-1));
+  }
+  if(!has(secret)&&lead.w>.60&&!tries)return use(secret);
+  if((n>=9||start)&&extras.length&&lead.w>.14&&!recent.some(k=>k==='city'||k==='station'))return use(extras[0]);
+  if(n>=9&&!kindCount('award')&&answered>4&&!start)return use(s.new?'first':'prev');
+ }
+ if(n>=5&&n<8&&!genreConfirmed&&genres[s.g]&&!has('g'+s.g)&&freq(bank.get('g'+s.g))>.33)return use('g'+s.g);
+ if(n>=9&&extras.includes(city)&&freq(bank.get(city))>.4&&!recent.includes('area'))return use(city);
+ let options=['tag','genre'];if(kindCount('wide')<4&&!recent.slice(-1).includes('wide'))options.push('wide');
+ if(!recent.includes('area')&&kindCount('area')<1)options.push('area');
+ if(kindCount('rail')===0&&n>=4&&n<11)options.push('rail');
+ if(n>=8&&kindCount('name')<2)options.push('name');
+ if((n===6||fixedArea&&n===0)&&kindCount('area')===0&&best(['area','rail']))return use(best(['area','rail']).id);
+ let pick=best(options);
+ if(pick)return use(pick.id);
+ if(extras.length)return use(extras[0]);
+ if(!has(secret))return use(secret);
+ if(!kindCount('award'))return use(s.new?'first':'prev');
+ if(n<10&&!start){
+  let extra=general.find(q=>!has(q.id)&&q.kind==='tag'&&q.hit.has(s.id))||general.find(q=>!has(q.id)&&q.kind==='name');
+  if(extra)return use(extra.id);
+ }
+ for(let v of list)if(!has('secret'+v.s.id))return use('secret'+v.s.id);
+ return {list,done:true,uncertain:!solid};
+}
+function broth(history,list,done){
+ if(done)return list[0].s.g;
+ if(!history.length)return '';
+ let g=history.findLast(x=>x.a>0&&bank.get(x.id).kind==='genre');
+ let counts={};
+ for(let {s,w} of list)counts[s.g]=(counts[s.g]||0)+w;
+ let probable=Object.keys(counts).sort((a,b)=>counts[b]-counts[a])[0];
+ return counts[probable]>.71?probable:g?.id.slice(1)||'';
+}
