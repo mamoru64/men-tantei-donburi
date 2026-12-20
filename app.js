@@ -87,7 +87,11 @@ function render(){
  if(taste==='その他')taste=({13:'油そば',21:'がんこ系',86:'スパイス',97:'清湯',113:'カレー',180:'牡蠣',205:'和えそば',289:'トマト'})[lead.id]||'';
  const colors=soups[taste]||({'油そば':['#d1941e','#ffca48','#ffe087'],'スパイス':soups.担々麺,'がんこ系':['#905020','#b8763a','#fbc671'],'清湯':soups.塩,'和えそば':['#d57924','#ffca39','#ffe7aa'],'カレー':['#6d3210','#9d521a','#eeb331'],'牡蠣':soups.煮干し,'トマト':soups.担々麺})[taste]||soups.その他;
  colors.forEach((c,i)=>art.style.setProperty('--s'+(i+1),c));
- $('#flavour').textContent=taste;$('#flavour').hidden=!taste;
+ if(art.dataset.taste!==taste){
+  art.dataset.taste=taste;
+  art.querySelector('#garnish').innerHTML=toppings(taste);
+  art.querySelector('svg').setAttribute('aria-label','ラーメン探偵どんぶりくん'+(taste?'、'+taste+'の姿':''));
+ }
  intro.innerHTML=tip;
  art.classList.remove('react');void art.offsetWidth;if(steps.length)art.classList.add('react');
  if(state.q&&state.q.kind==='secret')areaUI.querySelector?.('.ask')?.setAttribute('aria-label',state.q.text);
@@ -129,7 +133,7 @@ function openDialog(title,html){
 function help(){
  openDialog('遊び方',`<p>東京・神奈川・埼玉・千葉のラーメン百名店と食べログ全ジャンルTOP5000以上、東京以外の3県で3.50以上を確認したお店の計${stores.length}店から、知っているお店を１軒思い浮かべてね。</p>
  <h3>どんぶりくんの質問に答えよう</h3><p>まずは場所や味から。限定より、普段の看板メニューを思い出してね。迷ったら「たぶん」、知らない話は「わからない」で大丈夫。ひとつ戻って答えを直せるよ。</p>
- <h3>10〜20問でお店を推理</h3><p>味の見当がつくとスープが変わるよ。推理が外れたり、迷ったりしたら、もう少し質問してもいいか聞くよ。「いいよ」で最大５問追加。「ダメ」ならぼくの負け！</p>
+ <h3>10〜20問でお店を推理</h3><p>味の見当がつくとスープとトッピングが変わるよ。推理が外れたり、迷ったりしたら、もう少し質問してもいいか聞くよ。「いいよ」で最大５問追加。「ダメ」ならぼくの負け！</p>
  <h3>お店図鑑を埋めよう</h3><p>正解したお店には「発見済」がつくよ。記録と効果音の設定はこのブラウザに保存されます。</p>
  <details><summary>出題データと参照先</summary><p>食べログ ラーメン 百名店 2026の東京・神奈川・埼玉各100店とEASTの千葉38店に、全ジャンルTOP5000以上のバッジを確認したラーメン・つけ麺店を重複を除いて${stores.filter(s=>s.top).length}店追加。さらに神奈川・埼玉・千葉の3.50以上を確認した${stores.filter(s=>s.score).length}店を追加。味の詳細が未確認の場合は「ラーメン」と表示します。2026年12月時点の調査で、ランキングには自動追従しません。営業状況やメニューは変わる場合があります。味は代表例で、記載がないメニューもあります。</p>
  <p>${prefectures.map(p=>link(awardLink(p),p)).join('　')}</p>

@@ -44,7 +44,7 @@ main{position:relative;width:100%;min-height:calc(100svh - var(--cap));display:f
 #art{position:absolute;inset:0}
 .detective{width:100%;height:100%;overflow:visible;animation:float 4.3s ease-in-out infinite}
 .shadow{position:absolute;bottom:-1.3%;width:66%;height:9%;left:20%;background:#99390435;filter:blur(1px);border-radius:50%}
-#flavour{position:absolute;right:0;top:3%;font-weight:900;background:#fff5c7;border:2.5px solid var(--ink);border-radius:18px;padding:.26em .88em;transform:rotate(8deg);box-shadow:0 3px var(--ink);font-size:1rem}
+
 #art :is(.regular,.smug,.nervous,.unsure,.pensive,.happy){display:none}
 #art[data-face="regular"] .regular,#art[data-face="smug"] .smug,#art[data-face="nervous"] .nervous,#art[data-face="unsure"] .unsure,#art[data-face="pensive"] .pensive,#art[data-face="happy"] .happy{display:inline}
 .eyes{animation:blink 5s infinite;transform-origin:center;transform-box:fill-box}
@@ -168,7 +168,7 @@ details[open] summary{color:var(--red)}
  .condiments{display:none}
  #hero{width:min(34.2svh,78vw,375px);transform:translateY(-1%);flex-shrink:0}
  #console{width:100%;--gap:clamp(10px,1.6svh,17px)}
- #flavour{font-size:.8rem;padding:.2em .65em;right:-6%;border-width:2px}
+ 
  .bubble{border-radius:21px;padding:clamp(11px,1.65svh,17px) 6%;border-width:3px;box-shadow:0 4px var(--ink);margin-bottom:3px}
  .bubble:before,.bubble:after{clip-path:polygon(0 100%,35% 0,100% 100%);top:-19px;left:44%;width:34px;height:20px;transform:none}
  .bubble:after{top:-13px;left:calc(44% + 5px);height:15px;width:24px}

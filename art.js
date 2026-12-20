@@ -2,7 +2,8 @@
 // The broth, face, steam, hands and loupe are independent game sprites.
 const ink='#3d211c';
 const soups={
-  '醤油':['#9b3811','#ee811c','#ffcc53'],'塩':['#e6a531','#ffe581','#fff6c0'],
+  '油そば':['#bf6e12','#ecab27','#ffe087'],
+  '醤油':['#542015','#a8420d','#ef9824'],'塩':['#e6a531','#ffe581','#fff6c0'],
   '味噌':['#aa4512','#da6b1b','#fcb442'],'豚骨':['#d6ae7c','#ffedc9','#fff8e6'],
   '鶏白湯':['#e0af45','#ffe595','#ffffd6'],'二郎系':['#ba6b2c','#dc9652','#ffdc82'],
   '家系':['#985321','#d48a44','#ffce7b'],'煮干し':['#736658','#a59a7a','#ebd89b'],
@@ -20,10 +21,58 @@ function nori(x,y,a){return `<g transform="translate(${x} ${y}) rotate(${a})">
  <path d="M12 14h9m12 -4h8M10 30l7 -3m9 -5h4m22 -10h8M40 44l19 -9M14 54l8 -4" fill="none" stroke="#7a9258" stroke-width="4"/>
  </g>`}
 const steam=d=>'<path stroke="#fffefa" stroke-width="12" fill="none" stroke-linecap="round" d="'+d+'"/>';
-function bowlSVG(){
+function toppings(taste){
 let naruto=repeat(16,i=>{let a=i*Math.PI/8;return 'Q '+(47*Math.cos(a+Math.PI/16))+' '+(47*Math.sin(a+Math.PI/16))+' '+(36*Math.cos(a+Math.PI/8))+' '+(36*Math.sin(a+Math.PI/8))});
-let keys=repeat(13,i=>{let x=-204+i*34,y=282-x*x*.00138,s=Math.sqrt(Math.max(.2,1-x*x/50500));return `<path transform="translate(${298+x} ${y}) rotate(${-x*.175}) scale(${s} .88)" d="M-14 12v-25H11v19H-5v-10H3M-14 14h30v-28"/>`});
 let green=repeat(19,i=>`<g transform="translate(${312+Math.sin(i*7)*37} ${183+Math.cos(4*i)*20-i%3*6}) rotate(${i*51})"><path d="M-10 6v-7h20v8c0 8-20 8-20-1Z" fill="#41974a" stroke="#344219" stroke-width="2"/><ellipse rx="10" ry="6" fill="#a3d944" stroke="#344219" stroke-width="2.5"/><ellipse rx="5" ry="3" fill="#f4f8a5" stroke="none"/></g>`);
+const pork=` <!-- rolled pork -->
+ <g transform="translate(218 167) rotate(-20)" stroke-width="5">
+ <ellipse rx="70" ry="54" cy="13" fill="#9f4024"/>
+ <ellipse rx="70" ry="54" fill="#e28450"/>
+ <ellipse rx="60" ry="46" fill="#ffd194" stroke="#9d4926" stroke-width="4"/>
+ <path d="M-43 24C-77 -22 -13 -60 32 -31C72 -6 39 38 -2 31C-48 25 -39 -18 -4 -17C27 -15 25 13 3 12Q-8 12 -9 5" stroke="#c25a37" stroke-width="15"/>
+ <path d="M-48 5c-3 -20 29 -39 50 -36M42 -10q6 12 -2 22" stroke="#ffb17b" stroke-width="5"/>
+ <path d="M-58 -16l9 -9M-34 -38l9 -3M47 -30l6 7" stroke="#fff1be"/>
+ </g>`, egg=` <g transform="translate(395 153) rotate(32)">
+ <path d="M-54 10C-54 -31 -29 -74 1 -74C37 -74 60 -26 60 9C60 83 -54 79 -54 10Z" fill="#ffcc74" stroke-width="6"/>
+ <path d="M-54 8C-54 -33 -28 -73 0 -73C27 -73 50 -32 50 5C50 73 -54 72 -54 8Z" fill="#fffee5" stroke-width="5"/>
+ <path d="M-33 5Q-30 -28 -2 -27Q28 -27 30 4Q30 35 -2 36Q-35 35 -33 5" fill="#ff9a10" stroke="#b75414" stroke-width="4"/>
+ <path d="M-27 -2Q-8 -30 15 -14" stroke="#ffca24" stroke-width="7"/>
+ <ellipse rx="9" ry="5" cx="-13" cy="-10" fill="#fff8c6" stroke="none"/></g>`, swirl=` <g transform="translate(267 209) rotate(-8) scale(1 .82)">
+ <path d="M36 0 ${naruto}Z" stroke-width="5" fill="#fff8e5"/>
+ <path d="M-13 22C-38 6 -19 -28 6 -23C34 -17 28 16 4 18C-14 20 -20 -6 -3 -8Q11 -10 8 4" stroke="#fb7180" stroke-width="7"/></g>`;
+const at=(x,y,s,shape,r=0)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})" stroke-width="5">${shape}</g>`;
+const meat=(x,y,s)=>at(x-218*s,y-167*s,s,pork);
+const half=(x,y,s)=>at(x-395*s,y-153*s,s,egg);
+const onion=(x,y,s)=>at(x-312*s,y-183*s,s,green);
+const leaf=repeat(6,i=>at(0,0,1,'<path d="M0 0Q-54 -88 -13 -105Q27 -124 0 0" fill="'+(i%2?'#529526':'#94c83b')+'" stroke="#26431c"/><path d="M0 0L-12 -74" stroke="#d3ee70"/>',i*20-48));
+const heap=(x,y,rows,color,line,w=29)=>repeat(rows,r=>repeat(r+3,i=>at(x+(i-1-r/2)*w,y+r*19,1,'<rect x="-16" y="-14" width="33" height="29" rx="10" fill="'+color+'" stroke="'+line+'" stroke-width="3"/><path d="M-8 -6h8" stroke="#fff" opacity=".6"/>',i*17%37-18)));
+const noodles=repeat(10,i=>at(0,0,1,'<path d="M162 202Q260 '+(18+i*16)+' 380 205" stroke="#a75916" stroke-width="19"/><path d="M162 202Q260 '+(18+i*16)+' 380 205" stroke="#ffdc75" stroke-width="12"/>'));
+const yolk='<circle cx="298" cy="170" r="49" fill="#ff8405"/><path d="M265 161q8 -23 31 -24" stroke="#fff191" stroke-width="12"/>';
+const bamboo=repeat(3,i=>at(257+i*26,200,1,'<rect y="-105" width="25" height="107" rx="6" fill="#d98a37"/><path d="M8 -90v63" stroke="#ffce74"/>',12+i*9));
+const spice=repeat(7,i=>at(0,0,1,'<path d="M326 157q30 -40 84 -5t-22 55" stroke="#981c10" stroke-width="10"/><path d="M326 157q30 -40 84 -5t-22 55" stroke="#ff5440" stroke-width="6"/>',0).replace('translate(0 0)','translate('+(i*7-18)+' '+(i*6-22)+')'));
+const fish='<path d="M-55 0Q-23 -43 43 -4L70 -29V30L42 6Q-18 42 -55 0Z" fill="#92acbe"/><path d="M-43 6Q0 14 40 0" stroke="#f0ffff" stroke-width="10"/><circle cx="-28" cy="-6" r="5" fill="#222"/>';
+const citrus='<circle r="51" fill="#95c438"/><circle r="42" fill="#ffe65a" stroke="#fffbd2"/>'+repeat(8,i=>at(0,0,1,'<path d="M0 0V-40" stroke="#fffee1"/>',45*i));
+switch(taste){
+case '家系':return nori(133,100,-17)+nori(203,55,-4)+nori(292,61,10)+half(404,166,.8)+meat(220,175,1)+at(336,225,.96,leaf);
+case '二郎系':return '<path d="M159 204L290 56L429 204Z" fill="#fff6c9"/>'+repeat(8,r=>repeat(2+r,i=>at(290+(i-(r+1)/2)*30,62+r*19,.88,'<path d="M-34 8Q-17 -19 7 1T35 0" stroke="#af8640" stroke-width="22"/><path d="M-34 8Q-17 -19 7 1T35 0" stroke="#fff6ce" stroke-width="15"/><ellipse cx="33" rx="10" ry="7" fill="#ffda41" stroke="#cc9534" stroke-width="3"/>',((i+r)%3-1)*32)))+meat(190,183,.85)+meat(397,181,.85)+heap(291,177,3,'#fff2a9','#b77835',24);
+case '味噌':return meat(204,163,.91)+onion(386,164,1.32)+heap(313,140,5,'#ffc507','#ac570e')+at(287,111,1,'<path d="M-56 -20L19 -35L57 -15V26L-20 39L-56 19Z" fill="#ffda54"/><path d="M-56 -20L-20 0L57 -15L19 -35Z" fill="#fff5ae"/>',-9);
+case '豚骨':return meat(202,167,.91)+at(-66,-15,1,spice)+onion(397,178,1.35)+repeat(6,i=>at(264+i*10,200,.8,'<path d="M-27 0q12 -100 50 -45" stroke="#38201a" stroke-width="10"/>',i*8));
+case '担々麺':return at(224,217,1.27,leaf,-15)+heap(340,122,6,'#ab4820','#702916',23)+onion(306,145,.8)+at(25,-47,1,spice);
+case '煮干し':return nori(154,106,-11)+meat(211,175,.84)+heap(374,159,4,'#fff7ed','#bf9283',23)+at(314,122,1.15,fish,-20)+at(303,167,.95,fish,8);
+case 'つけ麺':return noodles+meat(184,179,.65)+at(399,151,1,'<path d="M-73 0Q-66 87 0 86T73 0" fill="#bf3221"/><ellipse rx="74" ry="33" fill="#fff6df"/><ellipse rx="62" ry="23" fill="#703417"/>')+onion(400,151,.62);
+case '油そば':case '和えそば':return noodles+meat(194,165,.78)+onion(382,169,1.24)+yolk;
+case '鶏白湯':return at(288,204,1.13,leaf)+repeat(3,i=>at(213+55*i,151+i*17,1,'<ellipse rx="46" ry="64" fill="#fff3dc" stroke="#bd7148"/><ellipse rx="32" ry="51" fill="#f7c7af" stroke="none"/>',28))+half(408,162,.79);
+case '塩':case '清湯':return bamboo+meat(214,178,.91)+at(379,147,1.17,citrus)+onion(299,199,.86);
+case '醤油':case 'がんこ系':return nori(149,93,-10)+bamboo+meat(219,168,.93)+half(399,164,.81)+swirl;
+case '豚骨魚介':return meat(199,169,.86)+half(404,160,.88)+nori(269,111,5)+heap(303,157,4,'#be854b','#734123',21);
+case 'カレー':case 'スパイス':return meat(218,155,1)+at(375,210,.97,leaf)+yolk;
+case 'トマト':return at(345,202,1,leaf)+at(238,157,1.4,citrus.replace('#95c438','#c02115').replace('#ffe65a','#ff4222'));
+case '牡蠣':return at(316,205,1,leaf)+at(211,161,1,citrus)+half(393,165,.83);
+default:return nori(118,112,-15)+nori(174,84,-5)+pork+egg+green+swirl;
+}
+}
+function bowlSVG(){
+let keys=repeat(13,i=>{let x=-204+i*34,y=282-x*x*.00138,s=Math.sqrt(Math.max(.2,1-x*x/50500));return `<path transform="translate(${298+x} ${y}) rotate(${-x*.175}) scale(${s} .88)" d="M-14 12v-25H11v19H-5v-10H3M-14 14h30v-28"/>`});
 return `<svg class="detective" viewBox="0 0 560 485" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="虫眼鏡を持つラーメン探偵、どんぶりくん" role="img">
  <defs>
  <linearGradient id="china" x2=".65" y2="1"><stop stop-color="#fff7d8"/><stop offset=".37" stop-color="#fffdf1"/><stop offset=".7" stop-color="#fff7de"/><stop offset="1" stop-color="#ffc57a"/></linearGradient>
@@ -60,27 +109,7 @@ return `<svg class="detective" viewBox="0 0 560 485" fill="none" xmlns="http://w
  <path fill="#ffb84b" d="M357 171L493 35q5 -5 14 5q6 6 1 11L365 179Z"/>
  <path stroke="#ffec9b" d="M438 21l-29 42m86 -17 -35 33" stroke-width="4"/>
  <path stroke-width="8" d="M422 35l12 8m42 14 10 11M414 46l12 8m40 13 9 10"/></g>
- ${nori(118,112,-15)}${nori(174,84,-5)}
- <!-- rolled pork -->
- <g transform="translate(218 167) rotate(-20)" stroke-width="5">
- <ellipse rx="70" ry="54" cy="13" fill="#9f4024"/>
- <ellipse rx="70" ry="54" fill="#e28450"/>
- <ellipse rx="60" ry="46" fill="#ffd194" stroke="#9d4926" stroke-width="4"/>
- <path d="M-43 24C-77 -22 -13 -60 32 -31C72 -6 39 38 -2 31C-48 25 -39 -18 -4 -17C27 -15 25 13 3 12Q-8 12 -9 5" stroke="#c25a37" stroke-width="15"/>
- <path d="M-48 5c-3 -20 29 -39 50 -36M42 -10q6 12 -2 22" stroke="#ffb17b" stroke-width="5"/>
- <path d="M-58 -16l9 -9M-34 -38l9 -3M47 -30l6 7" stroke="#fff1be"/>
- </g>
- <!-- egg -->
- <g transform="translate(395 153) rotate(32)">
- <path d="M-54 10C-54 -31 -29 -74 1 -74C37 -74 60 -26 60 9C60 83 -54 79 -54 10Z" fill="#ffcc74" stroke-width="6"/>
- <path d="M-54 8C-54 -33 -28 -73 0 -73C27 -73 50 -32 50 5C50 73 -54 72 -54 8Z" fill="#fffee5" stroke-width="5"/>
- <path d="M-33 5Q-30 -28 -2 -27Q28 -27 30 4Q30 35 -2 36Q-35 35 -33 5" fill="#ff9a10" stroke="#b75414" stroke-width="4"/>
- <path d="M-27 -2Q-8 -30 15 -14" stroke="#ffca24" stroke-width="7"/>
- <ellipse rx="9" ry="5" cx="-13" cy="-10" fill="#fff8c6" stroke="none"/></g>
- ${green}
- <g transform="translate(267 209) rotate(-8) scale(1 .82)">
- <path d="M36 0 ${naruto}Z" stroke-width="5" fill="#fff8e5"/>
- <path d="M-13 22C-38 6 -19 -28 6 -23C34 -17 28 16 4 18C-14 20 -20 -6 -3 -8Q11 -10 8 4" stroke="#fb7180" stroke-width="7"/></g>
+ <g id="garnish">${toppings("")}</g>
  <!-- face -->
  <g transform="translate(299 347)">
  <g stroke="none"><ellipse fill="#ff937b" cx="-98" cy="9" rx="23" ry="12"/><ellipse fill="#ff937b" cx="98" cy="9" rx="23" ry="12"/></g>
