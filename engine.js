@@ -95,7 +95,7 @@ for(const [id,t,pattern,focus] of [
  ['china','「中華」の２文字が店名に入ってる？',/中華/,'「中華」'],
  ['jiro','看板に大きく「二郎」と書いてある？',/二郎/,'「二郎」']
 ])question('n'+id,'name',t,s=>pattern.test(s.name.normalize('NFKC')),3.25,.86,focus);
-question('hundred','award','食べログのラーメン百名店 2026に選ばれた？',s=>!s.top,4,1,'百名店 2026');
+question('hundred','award','食べログのラーメン百名店 2026に選ばれた？',s=>!s.top&&!s.score,4,1,'百名店 2026');
 question('first','award','2026年に食べログのラーメン百名店に初選出されたお店？',s=>s.new,2.4,1,'初選出');
 question('prev','award','2025年と2026年、２年続けてラーメン百名店に選ばれた？',s=>s.prev,2,1,'２年続けて');
 for(const s of stores){
@@ -152,6 +152,12 @@ broadClues.forEach(([msg,tags,both],i)=>{
  const q=question('wide'+i,'wide',msg,s=>fields[both?'every':'some'](t=>i===11?s.g===t:s.t.includes(t)),1.85,1.16);
  q.fields=fields;q.both=both;
 })
+// Missing menu details must not eliminate a regional entry.
+for(const q of bank.values()){
+ if(['genre','tag','wide'].includes(q.kind)){
+  q.known=new Set(stores.filter(s=>!s.score||q.hit.has(s.id)||q.kind==='genre'&&s.g!=='ラーメン').map(s=>s.id));
+ }
+}
 const geographic=k=>['pref','area','city','station'].includes(k);
 // Search spelling variants consistently across the catalogue.
 function normalizeShopName(value){
@@ -167,7 +173,7 @@ function rank(history,excluded=[],pool=stores){
   const q=bank.get(id);
   if(!q||Math.abs(a)!==2)continue;
   if(geographic(q.kind)||q.kind==='secret'||q.kind==='genre'&&a>0){
-   const valid=list.filter(v=>q.hit.has(v.s.id)===(a>0));
+   const valid=list.filter(v=>(q.known&&!q.known.has(v.s.id))||q.hit.has(v.s.id)===(a>0));
    if(valid.length)list=valid;
   }
  }
@@ -236,6 +242,13 @@ function next(history,excluded=[],pool=stores,start=0){
  }
  if(!start&&n<4){
   const q=best(['genre','wide','tag']);if(q)return use(q.id);
+ }
+ if(n>=4&&!recent.includes('city')&&count('city')<4){
+  const cities=new Map();
+  for(const v of list)cities.set(v.s.city,(cities.get(v.s.city)||0)+v.w);
+  const choices=[...cities].filter(([c,p])=>p>.075&&p<.99999&&!has('city'+c)&&bank.has('city'+c));
+  choices.sort((a,b)=>Math.abs(a[1]-.5)-Math.abs(b[1]-.5));
+  if(choices.length)return use('city'+choices[0][0]);
  }
  const secret='secret'+s.id;
  // When similar shops remain in the same city, ask a fact that separates

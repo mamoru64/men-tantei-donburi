@@ -120,27 +120,27 @@ function fact(s){
  const local=factByName.get(s.name);
  const source=/wanderlog|restaurantguru|susurulab/.test(host)?'Google口コミ掲載（'+host+'）':host;
  const tryurl=s.award?'https://tokyoramenoftheyear.com/ja/article/26th-try-ramen-award-'+String(s.award[2]).padStart(3,'0'):'';
- return '<p>'+encode(address(s))+'</p>'+(routes?'<p>'+routes+'</p>':'')+'<p>'+s.t.slice(0,7).map(encode).join(' ・ ')+'</p><h3>どんぶりくんの手がかり</h3><p>'+encode(s.q)+'</p><p>'+link(s.url,source)+'</p><h3>収録基準・受賞歴</h3>'+(s.top?link(s.url,'食べログ 全ジャンル TOP'+s.top)+'（2026年12月確認）':link(awardLink(s.pref),'ラーメン百名店 2026'+(s.pref==='千葉県'?' EAST':'')+(s.new?'（初選出）':'')))+(s.prev?'<br>'+link(awardLink(s.pref,2025),'ラーメン百名店 2025'):'')+(local?'<br>'+link(local.source,'系譜・製麺の参照先'):'')+(s.award?'<br>'+link(tryurl,'第26回TRY '+s.award[0]+' '+s.award[1]+'位'):'');
+ return '<p>'+encode(address(s))+'</p>'+(routes?'<p>'+routes+'</p>':'')+'<p>'+s.t.slice(0,7).map(encode).join(' ・ ')+'</p><h3>どんぶりくんの手がかり</h3><p>'+encode(s.q)+'</p><p>'+link(s.url,source)+'</p><h3>収録基準・受賞歴</h3>'+(s.score?link(s.url,'食べログ '+s.score.toFixed(2)+'（2026年12月調査）'):s.top?link(s.url,'食べログ 全ジャンル TOP'+s.top)+'（2026年12月確認）':link(awardLink(s.pref),'ラーメン百名店 2026'+(s.pref==='千葉県'?' EAST':'')+(s.new?'（初選出）':'')))+(s.prev?'<br>'+link(awardLink(s.pref,2025),'ラーメン百名店 2025'):'')+(local?'<br>'+link(local.source,'系譜・製麺の参照先'):'')+(s.award?'<br>'+link(tryurl,'第26回TRY '+s.award[0]+' '+s.award[1]+'位'):'');
 }
 function openDialog(title,html){
  $('#dialogTitle').textContent=title;bodyUI.innerHTML=html;bodyUI.scrollTop=0;
  if(!popup.open)popup.showModal()
 }
 function help(){
- openDialog('遊び方',`<p>東京・神奈川・埼玉・千葉のラーメン百名店と食べログ全ジャンルTOP5000以上の計${stores.length}店から、知っているお店を１軒思い浮かべてね。</p>
+ openDialog('遊び方',`<p>東京・神奈川・埼玉・千葉のラーメン百名店と食べログ全ジャンルTOP5000以上、東京以外の3県で3.50以上を確認したお店の計${stores.length}店から、知っているお店を１軒思い浮かべてね。</p>
  <h3>どんぶりくんの質問に答えよう</h3><p>まずは場所や味から。限定より、普段の看板メニューを思い出してね。迷ったら「たぶん」、知らない話は「わからない」で大丈夫。ひとつ戻って答えを直せるよ。</p>
  <h3>10〜20問でお店を推理</h3><p>味の見当がつくとスープが変わるよ。推理が外れたり、迷ったりしたら、もう少し質問してもいいか聞くよ。「いいよ」で最大５問追加。「ダメ」ならぼくの負け！</p>
  <h3>お店図鑑を埋めよう</h3><p>正解したお店には「発見済」がつくよ。記録と効果音の設定はこのブラウザに保存されます。</p>
- <details><summary>出題データと参照先</summary><p>食べログ ラーメン 百名店 2026の東京・神奈川・埼玉各100店とEASTの千葉38店に、全ジャンルTOP5000以上のバッジを確認したラーメン・つけ麺店を重複を除いて${stores.filter(s=>s.top).length}店追加。2026年12月時点の調査で、ランキングには自動追従しません。営業状況やメニューは変わる場合があります。味は代表例で、記載がないメニューもあります。</p>
+ <details><summary>出題データと参照先</summary><p>食べログ ラーメン 百名店 2026の東京・神奈川・埼玉各100店とEASTの千葉38店に、全ジャンルTOP5000以上のバッジを確認したラーメン・つけ麺店を重複を除いて${stores.filter(s=>s.top).length}店追加。さらに神奈川・埼玉・千葉の3.50以上を確認した${stores.filter(s=>s.score).length}店を追加。味の詳細が未確認の場合は「ラーメン」と表示します。2026年12月時点の調査で、ランキングには自動追従しません。営業状況やメニューは変わる場合があります。味は代表例で、記載がないメニューもあります。</p>
  <p>${prefectures.map(p=>link(awardLink(p),p)).join('　')}</p>
  <p>各店の手がかりは媒体記事、食べログ、個人ブログ、Google口コミの掲載記事などが出典です。各店舗の図鑑を開くと確認できます。</p><p>参考記事　${link('https://magazine.tabelog.com/articles/507668','食べログマガジン「横浜市の家系ラーメン5選」')}</p><p>本ゲームは個人制作の非公式作品です。</p></details>`+btn('close','ゲームに戻る','answer yes main'));
 }
 function filters(){
  let opts=arr=>arr.map(x=>'<option>'+encode(x)+'</option>').join('');
- return '<div class="filters"><select id="pref" aria-label="都県"><option value="">全エリア</option>'+opts(prefectures)+'</select><select id="genre" aria-label="看板の味"><option value="">全ジャンル</option>'+opts([...new Set(stores.map(s=>s.g))])+'</select></div><select id="basis" aria-label="収録基準"><option value="">すべての収録店</option><option value="award">百名店 2026</option><option value="top">TOP5000以上で追加</option></select>'
+ return '<div class="filters"><select id="pref" aria-label="都県"><option value="">全エリア</option>'+opts(prefectures)+'</select><select id="genre" aria-label="看板の味"><option value="">全ジャンル</option>'+opts([...new Set(stores.map(s=>s.g))])+'</select></div><select id="basis" aria-label="収録基準"><option value="">すべての収録店</option><option value="award">百名店 2026</option><option value="top">TOP5000以上で追加</option><option value="regional">3県の3.50以上で追加</option></select>'
 }
 function matchFilter(s){
- return (!$('#basis').value||$('#basis').value===(s.top?'top':'award'))&&(!$('#pref').value||s.pref===$('#pref').value)&&(!$('#genre').value||s.g===$('#genre').value)
+ return (!$('#basis').value||$('#basis').value===(s.score?'regional':s.top?'top':'award'))&&(!$('#pref').value||s.pref===$('#pref').value)&&(!$('#genre').value||s.g===$('#genre').value)
 }
 function catalogue(byRank=false){
  let deck=byRank?state.list.map(v=>v.s):stores;
@@ -150,7 +150,7 @@ function catalogue(byRank=false){
   const query=clean($('#find').value);
   const matches=deck.filter(s=>matchFilter(s)&&(!$('#only').checked||won.has(s.id))&&[s.name,s.alias||'',s.city,s.loc,s.pref,...s.t].some(value=>clean(value).includes(query)));
   $('#shown').innerHTML=matches.length+'店　<b>発見済 '+won.size+' / '+stores.length+'</b>';
-  $('.list').innerHTML=matches.map(s=>'<details data-shop="'+s.id+'"><summary>'+encode(s.name)+'<span>'+(won.has(s.id)?'★ 発見済　':'')+encode(s.loc)+' ・ '+s.g+' ・ '+(s.top?'TOP5000':'百名店')+'</span></summary><div></div></details>').join('')||'<p>該当するお店がありません。</p>';
+  $('.list').innerHTML=matches.map(s=>'<details data-shop="'+s.id+'"><summary>'+encode(s.name)+'<span>'+(won.has(s.id)?'★ 発見済　':'')+encode(s.loc)+' ・ '+s.g+' ・ '+(s.score?'★'+s.score.toFixed(2):s.top?'TOP5000':'百名店')+'</span></summary><div></div></details>').join('')||'<p>該当するお店がありません。</p>';
   $('.list').scrollTop=0
  }
  $('#find').oninput=$('#pref').onchange=$('#genre').onchange=$('#basis').onchange=$('#only').onchange=update;
